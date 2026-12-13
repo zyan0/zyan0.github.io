@@ -383,7 +383,34 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 
 **这个“他”，指的是李寿增。** 马德禄有没有也教过这段，还得另找证据。郭荣起列的《八扇屏》少个“反”字，也没说这两段上台要连着说。
 
-[马三立数联兴茶社的同行][malian]，有郭荣起，没见李寿增。再看名单末尾，李德林！[郭荣起在第 208 页就说了][guoli]，李德林辞了铁路的差事，专说相声，才改叫李寿增。
+**李寿增又跟谁学的《夸住宅》？** 翻他的师承，竟绕回了那张《拴娃娃》唱片。
+{: #lishouzeng }
+
+[田立禾记得][tianli]，师父张寿臣代拉的师弟里，有个李寿增。[师承表][lipu]上，师兄弟俩都在焦德海门下。再往下看，张寿臣的徒弟里有[刘宝瑞][liuzhang]。
+
+还记得[那几炉烧饼](#three-openings)吗？师爷焦德海在《拴娃娃》里说，徒孙刘宝瑞在《夸住宅》里说。夹在中间那一辈，李寿增教郭荣起的《夸住宅》，开头也说烧饼吗？郭荣起在这儿只留了段名。
+
+再往上追，[马三立在《艺海飘萍录》第 234 页][majiao]说，焦德海“师承我的外祖父恩绪”。翻到[《江湖丛谈》第 45 页][jiaoxu]，连阔如却把焦德海列在徐永福的徒弟里。哪怕两位都教过他，教的又是哪段呢？**顺着郭荣起这条线，能把《夸住宅》追到李寿增。谁教的李寿增，还没有着落。**
+
+<details class="source-leaf" markdown="1" id="li-list">
+  <summary>谁把《夸住宅》和《反八扇》分列在李寿增名下？</summary>
+
+李寿增给赵佩茹捧过哏。北方网写李寿增，举了两人合演的 20 段代表作。在百科列的 84 项里，这 20 段全找得着，连次序都一样。试着从《戏魔》往下读。
+
+{% include kua-li-list.html %}
+
+最想找的两个段名，都在中间多出来的五段里。去查赵佩茹的节目，能不能补上？
+
+有个现成的例子。《福寿全》明明列在李、赵合演的 20 段里。可[赵佩茹自己回忆][zhaopeng]，这段给他捧得最好的，是常宝堃。就算查到赵佩茹演过哪一段，也还得问，那天谁给他捧？
+
+**把《夸住宅》《反八扇》分列在李寿增名下的，目前只查到百科这份长表。** 它据的是哪份底册，还没查到。
+</details>
+
+把马三立的回忆录往前翻到[第 207 页][malian]，刘宝瑞和李寿增挨得更近了。马三立数联兴茶社的同行，名单末尾是——
+
+> 赵佩茹、刘宝瑞、李德林等人。
+
+李寿增呢？[翻回郭荣起那篇回忆的第 208 页][guoli]，李德林辞了铁路的差事，专说相声，才改叫李寿增。
 
 李寿增还带马三立去过秦皇岛。[马三立在 1968 年写道][ma68]，自己没路费，李寿增把他领上了火车头。开火车的就是李寿增。
 
@@ -407,6 +434,8 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 1958 年[《五红图》][jilin]里，跟王宝童一起记下那四番的马敬伯，正是马桂元的儿子。[马三立说][family]，1946 年收侄子为徒，特意“按乃父、乃祖的路子”教他。[马敬伯自己回忆][jingbo]，刚开始学的时候，连动作、语气都照搬三叔的。
 
 叔叔照着父兄的路子教，侄子照着叔叔的样子学。难怪说得像。可从侄子这份本子里，还是分不出哪几句能算在马桂元名下。
+
+再看两位姓王的。跟马敬伯记下这段的王宝童，跟马三立说这段的王凤山，[同在朱阔泉门下][zhupu]。[王凤山的小传][wangxue]把《夸住宅》列在他早年跟汤金成、彦寿臣学的十来段里，没分哪位教了哪段。原来开头问“这是我们家？”的那个人，自己早就学过《夸住宅》。
 
 至于[马志明说的“我爷爷他们这一代编的”][zhi]，当时问的是《夸住宅》。爷爷是马德禄。“他们这一代”也还没点出是哪一位。
 </details>
@@ -562,6 +591,14 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 [mabrother]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%96%87%E5%AD%A6%E6%80%A7
 [ma23]: https://www.cuwen.com/page/595037.html
 [guoli]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%9D%8E%E5%AF%BF%E5%A2%9E
+[tianli]: https://www.yshqianming.com.cn/yishuxinshang/2023010360505.html
+[lipu]: https://happy.enorth.com.cn/xsmj/
+[majiao]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E5%BC%A0%E5%AF%BF%E8%87%A3
+[jiaoxu]: https://upload.wikimedia.org/wikipedia/commons/0/09/NLC416-13jh002065-46798_%E6%B1%9F%E6%B9%96%E5%8F%A2%E8%AB%87.pdf#page=46
+[liuzhang]: https://www.cnr.cn/zgzb/dwt167/zbzy/20151227/t20151227_520940809.shtml
+[zhaopeng]: https://www.sohu.com/a/164582945_778712
+[zhupu]: https://history.xikao.com/mentoring/朱阔泉
+[wangxue]: https://history.xikao.com/person/王凤山
 [mafamily200]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E9%A9%AC%E6%A1%82%E5%85%83
 [malian]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%9D%8E%E5%BE%B7%E6%9E%97
 [mapractice]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E8%B4%AF%E5%8F%A3%E6%B4%BB
