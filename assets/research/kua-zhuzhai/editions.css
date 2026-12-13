@@ -76,6 +76,7 @@
 .research .turns [data-sheet] p { line-height:1.82; }
 .research .source-leaf { margin:1.35em 0; }
 .research .source-leaf[open] summary { margin-bottom:.85em; }
+#baohexuan .leaf span { left:22.8%; top:70.9%; width:4.1%; height:10.1%; }
 @media(max-width:580px) {
   .research .turns table { font-size:clamp(.8rem,3.7vw,.94rem); }
   .research .turns th:first-child { width:29%; }

@@ -328,7 +328,7 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 
 铜雀台！[马志明讲家里怎么分这两个段子][zhi]，举《反八扇》的例子，举的正是大观园、铜雀台。
 
-**要追马桂元这段，我会先往父亲马德禄那边找。** 马三立讲父兄的《夸住宅》，已经讲到了铜雀台。至于父子俩各说几番，马桂元有没有从师父那里再学几番，他没往下分。八篇文章也不能直接数成八扇。
+**要追马桂元这段，我会先往父亲马德禄那边找。** [马三立在第 200 页说兄弟俩都跟父亲学相声][mafamily200]。讲到父兄的《夸住宅》，又提到铜雀台。至于父子俩各说几番，马桂元有没有从师父那里再学几番，他没往下分。八篇文章也不能直接数成八扇。
 
 <details class="source-leaf" markdown="1" id="ma-essays">
   <summary>马三立点名的三篇古文，台词里还找得着吗？</summary>
@@ -349,9 +349,9 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 
 [阎笑儒的回忆有一段很容易读串][yanfull]。上文写《八扇屏》《地理图》《开粥厂》《报菜名》，说的是高桂清。下一段才转到马桂元，说他逗哏常演《学四相》《卖棺材》《拉洋片》，又讲他怎么给人捧《大上寿》。
 
-在这儿学艺的[郭荣起拜马德禄为师][guoshi]。[一篇郭荣起小传][guobio]列出师父亲口教的《夸住宅》《拴娃娃》《铃铛谱》。这回教的人、学的人、段名都齐了。可学生是郭荣起，文里也没说这个《夸住宅》前面带不带《反八扇》。郭荣起自己的《我的学艺经过》，我还没核到原页。
+**北京西单启明茶社。** [郭荣起记得马桂元也在启明演过][guogui]。[《中国相声史》][qiming]把他列在常来献艺的演员里。[《北京晚报》回顾启明的名段][qimingbao]，给他点出的是《贼鬼夺刀》。
 
-**北京西单启明茶社。** [《中国相声史》][qiming]把马桂元列在常来献艺的演员里。[《北京晚报》回顾启明的名段][qimingbao]，给他点出的是《贼鬼夺刀》。
+[郭荣起列马桂元的节目][guogui]，还特别夸他演《吃元宵》《醋点灯》《学四省话》时动作传神，接着又数出[《贾行家》《三近视》][guojia]。[马三立讲完哥哥的《反八扇屏》和《文章会》][mabrother]，紧跟着举了五段，正好就是这五段。偏偏最想核的《反八扇屏》，在郭荣起这份单子里没见着。
 
 **天津谦德庄元合茶社。** [央广网记刘宝瑞在天津的经历][yuanhe]，写到 1940 年一同演出的有马桂元、于佑福等人，没记段名。
 
@@ -360,13 +360,44 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 再查[《曲艺》从创刊到 1966 年的总目录][quyimu]，有一篇名字很近，1957 年第 3 期刘宝瑞整理的《八扇屏》，也少了个“反”。马家这一路，能从铜雀台一直读到钟表铺搬家的，我找到最早的还是 [1958 年《五红图》的转录][jilin]。
 </details>
 
-马三立又是怎么学的？[他在 1968 年写道][ma68]，十二岁就跟父亲学相声了，半天上学，半天撂地。到了 2008 年，[马志明告诉记者][uncle]——
+同在联兴茶社学艺的郭荣起，跟谁学的《夸住宅》？
+{: #guorongqi }
+
+我原先引过[一篇小传][guobio]，说这段是师父马德禄亲口教的。小传还顺带提了一句，有一回下大雨，郭荣起蹚着齐腰深的水给师哥家里送钱。哪位师哥？[郭荣起的《我的学艺经过》][guotitle]里有名字。
+
+<figure class="edition-pair" id="guo-pages">
+  <a href="https://books.google.com/books?id=2fE1AQAAIAAJ&amp;jscmd=SearchWithinVolume2&amp;q=%E6%88%91%E5%B8%88%E7%88%B6">
+    <small>第 208 页 · 拜师</small>
+    <strong>马德禄</strong>
+    <small>父亲选的师父 ↗</small>
+  </a>
+  <a href="https://books.google.com/books?id=2fE1AQAAIAAJ&amp;jscmd=SearchWithinVolume2&amp;q=%E6%9D%8E%E5%AF%BF%E5%A2%9E">
+    <small>第 211 页 · 学活</small>
+    <strong>李寿增</strong>
+    <small>教这段的师哥 ↗</small>
+  </a>
+  <figcaption>《天津文史资料选辑》第 14 辑，1981 年 3 月。点开“李寿增”，看第 211 页。郭荣起说，师哥很感动，给他说了几段活儿。紧接着就是这句。</figcaption>
+</figure>
+
+> 如我演出的《八扇屏》、《夸住宅》就是跟他学的。
+
+**这个“他”，指的是李寿增。** 马德禄有没有也教过这段，还得另找证据。郭荣起列的《八扇屏》少个“反”字，也没说这两段上台要连着说。
+
+[马三立数联兴茶社的同行][malian]，有郭荣起，没见李寿增。再看名单末尾，李德林！[郭荣起在第 208 页就说了][guoli]，李德林辞了铁路的差事，专说相声，才改叫李寿增。
+
+李寿增还带马三立去过秦皇岛。[马三立在 1968 年写道][ma68]，自己没路费，李寿增把他领上了火车头。开火车的就是李寿增。
+
+马三立在秦皇岛说的《反八扇》，也跟李寿增学过吗？这回只知道谁带他去的。要找教他的人，还是得回头看哥哥。
+
+{% include kua-ma-titles.html %}
+
+写哥哥，多一个“屏”字。写自己，两回都省了。**三处还都提到了《文章会》。** 兄弟俩的拿手活儿这么近，可光凭段名，还听不出两人夸的是哪几座宅子。
+
+[马三立自己说][ma68]，十二岁就跟父亲学相声了，半天上学，半天撂地。到了 2008 年，[马志明告诉记者][uncle]——
 
 > 当初主要是我大爷马桂元教我父亲说相声。
 
-[马三立数哥哥的拿手节目][family]，把《反八扇屏》和《文章会》写在一块儿。再看他自己回忆在[秦皇岛耀华玻璃公司][qin]演出，点名的三段是《西江月》《文章会》《反八扇》。这两段又凑到了一起。
-
-**谁当面教的马三立，我会先想到哥哥马桂元。** 可马志明说的是父亲学艺，没点段名。马三立还记得，小时候好不容易背下一段贯口，父兄一听，气口不行，动作也不对，重练。偏偏没说练的是哪一段。
+**谁当面教的马三立，我会先想到哥哥马桂元。** 可马志明说的是父亲学艺，没点段名。[马三立还记得][mapractice]，小时候好不容易背下一段贯口，父兄一听，气口不行，动作也不对，重练。偏偏没说练的是哪一段。
 
 往下传一辈，倒有了准话。[马三立列过自己教儿子马志明练的节目][family]，里头明明白白有《夸住宅》。
 
@@ -441,7 +472,7 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 <div class="notes" markdown="1">
 **版本说明**　常宝方述本、马敬伯与王宝童整理本分见《中国传统相声大全》第一、二本（文化艺术出版社，2011）。文中 57 字和 30 字均据所链转录逐字比对，不计标点。马三立、王凤山用[长版][long]和[央视原声动画][cctv]对读，时间取约数。据[《中老年时报》所记搭档时间与王凤山卒年][wang]，两人合作的录音约在上世纪七十年代末到 1992 年之间。具体场次待考。刘宝瑞本据中央广播说唱团 1960 年《传统相声记录稿》第二集的[重制本转录][record]，另参[《大全》所收刘宝瑞述本][liu]。孙玉奎本据《新西江月》网络转录。以上相声转录尚未据原印本校字。《雍正剑侠图》据今见七十五回本，未核初刊。小说回数依文中所链版本。引文标点酌加。
 
-马三立 1968 年的自述据[《外滩画报》2003 年刊出的《我这一辈子》][ma68]，记者在天津档案馆见到原件。文中所引《艺海飘萍录》据网络转录，篇末署 1982 年 9 月。[《社会》所列书目][memoir]作《艺海飘萍录》，载《天津文史资料选辑》第 23 辑，1983 年，第 196 至 243 页。网页题作《艺海漂萍录》。[第一篇][family]说父兄教他，[第二篇][qin]记十二岁起学艺的经过。[蒋慧明访陈涌泉原载《中国文艺评论》][chen-original]，上文另链转载。陈子贞亦作陈子珍，恩绪又名恩培。
+马三立 1968 年的自述据[《外滩画报》2003 年刊出的《我这一辈子》][ma68]，记者在天津档案馆见到原件。《艺海飘萍录》见[《天津文史资料选辑》第 23 辑扉页和目录][ma23]，1983 年 3 月，[第 196 至 243 页][memoir]。Google 图书的书目年份误作 1978。郭荣起、马三立两篇回忆的页码链接都指向书内检索片段，未见全部印页。马文另参题作《艺海漂萍录》的网络转录，[第一篇][family]说父兄教他，[第二篇][qin]记十二岁起学艺的经过，[末篇][yi]提到《铜雀台赋》，篇末署 1982 年 9 月。铜雀台这一处尚未核到原刊文字。[蒋慧明访陈涌泉原载《中国文艺评论》][chen-original]，上文另链转载。陈子贞亦作陈子珍，恩绪又名恩培。
 
 这篇考据从我和 ChatGPT 的一次对话开始，查书、对读、写作和建模也有 AI 参与。
 </div>
@@ -525,7 +556,15 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 [yanlian]: https://happy.enorth.com.cn/system/2009/06/15/004092237.shtml
 [yanfull]: https://www.jendow.com.tw/wiki/閻麻子
 [quyimu]: https://chengyan.wagang.jp/publish/cy12-1.pdf#page=60
-[guoshi]: https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_fromV2_=&_from_=&courseId=83271285&knowledgeId=83271312&rtag=
+[guogui]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E9%A9%AC%E6%A1%82%E5%85%83
+[guojia]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E8%B4%BE%E8%A1%8C%E5%AE%B6
+[guotitle]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%88%91%E7%9A%84%E5%AD%A6%E8%89%BA%E7%BB%8F%E8%BF%87
+[mabrother]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%96%87%E5%AD%A6%E6%80%A7
+[ma23]: https://www.cuwen.com/page/595037.html
+[guoli]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%9D%8E%E5%AF%BF%E5%A2%9E
+[mafamily200]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E9%A9%AC%E6%A1%82%E5%85%83
+[malian]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E6%9D%8E%E5%BE%B7%E6%9E%97
+[mapractice]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E8%B4%AF%E5%8F%A3%E6%B4%BB
 [guobio]: https://people.isgoodgood.com/tianjinren/guorongqi.html
 [qiming]: https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_from_=&courseId=83271285&knowledgeId=83271316&rtag=
 [qimingbao]: https://xinwen.bjd.com.cn/content/s6530dd20e4b0a9019c757561.html
