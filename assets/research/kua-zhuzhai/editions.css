@@ -166,3 +166,21 @@
   .research .folio.qin-leaf { gap:.85rem; }
   .research .splice [data-picker] button { font-size:clamp(.8rem,3.7vw,1rem); }
 }
+
+/* Two extracts from the same 1937 printing. */
+.research .folio.wan-pair {
+  grid-template-columns: min(19%,7rem) min(19%,7rem) minmax(0,1fr);
+  gap:1.15em; margin:1.2em 0;
+}
+.wan-pair>div { text-align:center; font-size:.84em; }
+.wan-pair .leaf { margin-bottom:.45em; }
+.wan-pair>div:first-child .leaf span { left:30%; top:27.8%; width:11.3%; height:10%; }
+.wan-pair>div:nth-child(2) .leaf span { left:43.4%; top:10.6%; width:11.8%; height:24.7%; }
+.wan-pair figcaption p:last-child { margin-bottom:0; }
+@media(max-width:580px) {
+  .research .folio.wan-pair {
+    grid-template-columns:repeat(2,min(43%,6.65rem)); justify-content:center;
+    gap:.8em 1.2em;
+  }
+  .wan-pair figcaption { grid-column:1 / -1; }
+}
