@@ -307,7 +307,7 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 
 {% include kua-shenbao.html %}
 
-偏巧，李德钖又是[马德禄的搭档][qin]、[马桂元的师父][family]。这就把两家人连起来了。至于李德钖有没有从陈子贞那里听过《暗八扇》，又教给马桂元，两家的回忆都没说。
+李德钖和马家又有多熟？[连阔如在《江湖丛谈》里写“万人迷”][jianghu]，说马德禄给他捧过哏。[马三立还记得][family]，正是李德钖看中了哥哥马桂元，劝父亲让他学相声，后来又收他为徒。两家人就这样连起来了。至于李德钖有没有从陈子贞那里听过《暗八扇》，又教给马桂元，两家的回忆都没说。
 
 再看表里最后一行。马三立拜的是周德山，可他[十二岁就跟父兄学艺][qin]了。他说[父兄都擅长《夸住宅》][yi]，还特地点出哥哥马桂元的[《反八扇屏》][family]。到了 2008 年，[马志明告诉记者][uncle]——
 
@@ -370,7 +370,7 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 <div class="notes" markdown="1">
 **版本说明**　常宝方述本、马敬伯与王宝童整理本分见《中国传统相声大全》第一、二本（文化艺术出版社，2011）。文中 57 字和 30 字均据所链转录逐字比对，不计标点。马三立、王凤山用[长版][long]和[央视原声动画][cctv]对读，时间取约数。据[《中老年时报》所记搭档时间与王凤山卒年][wang]，两人合作的录音约在上世纪七十年代末到 1992 年之间。具体场次待考。刘宝瑞本据中央广播说唱团 1960 年《传统相声记录稿》第二集的[重制本转录][record]，另参[《大全》所收刘宝瑞述本][liu]。孙玉奎本据《新西江月》网络转录。以上相声转录尚未据原印本校字。《雍正剑侠图》据今见七十五回本，未核初刊。小说回数依文中所链版本。引文标点酌加。
 
-马三立的回忆据网络转录，篇末署 1982 年 9 月。[《社会》所列书目][memoir]作《艺海飘萍录》，载《天津文史资料选辑》第 23 辑，1983 年，第 196 至 243 页。网页题作《艺海漂萍录》。陈子贞亦作陈子珍，恩绪又名恩培。
+马三立的回忆据网络转录，篇末署 1982 年 9 月。[《社会》所列书目][memoir]作《艺海飘萍录》，载《天津文史资料选辑》第 23 辑，1983 年，第 196 至 243 页。网页题作《艺海漂萍录》。[第一篇][family]说父兄教他，[第二篇][qin]记十二岁起学艺的经过。[蒋慧明访陈涌泉原载《中国文艺评论》][chen-original]，上文另链转载。陈子贞亦作陈子珍，恩绪又名恩培。
 
 这篇考据从我和 ChatGPT 的一次对话开始，查书、对读、写作和建模也有 AI 参与。
 </div>
@@ -404,7 +404,9 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 [zhong]: https://m.bjnews.com.cn/detail/162363944114049.html
 [yujia]: https://www.secretchina.com/news/gb/2007/05/03/193706.html
 [chen]: https://www.sohu.com/a/196293348_231014
-[chen-interview]: https://www.zgwypl.com/content/details79_48684.html
+[chen-interview]: https://k.sina.cn/article_1620786781_609b3e5d00100ykue.html?from=cul
+[chen-original]: https://www.zgwypl.com/content/details79_48684.html
+[jianghu]: https://zh.wikisource.org/zh-hans/江湖叢談/第三編
 [family]: https://www.llxiqu.com/ylwc/2006/200605/543.htm
 [pedigree]: https://ent.sina.cn/other/2007-06-24/detail-iavxeafr8744313.d.html?vt=4
 [daila]: https://mooc1.chaoxing.com/mooc-ans/ztnodedetailcontroller/visitnodedetail?_from_=&courseId=83271285&knowledgeId=83271346&rtag=
