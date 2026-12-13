@@ -95,6 +95,26 @@
 .research .two-names td em,.research .two-names td b { background:#f0dcc5; color:#743c1d; font-weight:600; padding:.1em .4em; font-style:normal; }
 .research .two-names td em { background:#dfe9eb; color:#224d5b; }
 .two-names td:empty:after { content:"—"; color:#7b7e70; }
+/* Same cue, different answers in the three performances. */
+.research .shulu table { table-layout:fixed; width:100%; border:0; margin-bottom:.65em; border-collapse:collapse; }
+.research .shulu :is(th,td) { background:var(--paper); text-align:center; vertical-align:middle; color:var(--ink); font:500 1em/1.7 var(--song); border:2px solid white; padding:.45em .1em; }
+.research .shulu th { background:#e8e7dc; font-weight:700; font-size:1.1em; }
+.research .shulu th small { font:400 .82rem/1.45 system-ui,sans-serif; display:block; margin:.3em 0; }
+.research .shulu th a { font:600 .87rem/1.5 system-ui,sans-serif; display:inline-block; padding:.35em 0; font-variant-numeric:tabular-nums; }
+.research .shulu td[colspan] { background:#dceae2; color:#214c43; font-weight:600; }
+.research .shulu tbody tr:nth-child(4) td { background:var(--pine); color:white; font-size:1.1em; }
+.research .shulu tbody tr:last-child td { background:#f1e0ca; color:#773f21; font-weight:600; }
+.research .imprint { border-top:1px solid var(--line); padding-top:1em; margin:1em 0; }
+.imprint>a { display:block; position:relative; cursor:zoom-in; margin-bottom:.8em; }
+.imprint img { display:block; width:100%; height:auto; }
+.imprint>a::after { content:""; position:absolute; top:0; right:1.4%; height:17%; width:8%; background:#eda73740; outline:1px solid #ba6326ad; }
+.imprint+.imprint>a::after { top:54%; left:27.5%; width:13%; height:44%; }
+@media(max-width:580px) {
+  .research .shulu :is(th,td) { font-size:clamp(.85rem,3.85vw,1rem); }
+  .research .shulu th :is(a,small) { font-size:clamp(.75rem,3.4vw,.85rem); }
+  .research .shulu th a { padding-block:.55em; }
+  .research .shulu tbody tr:nth-child(4) td { font-size:1em; }
+}
 /* Aligned samples of the same three seconds in two releases. */
 .research .splice strong { font:700 1.07em/1.6 var(--song); }
 .splice .clips { margin:.9em 0 1em; }
