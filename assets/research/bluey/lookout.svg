@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">
+<title id="title">观景台上的一枚硬币</title>
+<desc id="desc">一架投币望远镜朝向远方的群山和小屋。金色硬币落向投币孔。</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#98c7cf"/><stop offset=".72" stop-color="#ffe7ba"/>
+  </linearGradient>
+  <linearGradient id="ground" x2=".35" y2="1"><stop stop-color="#83aa95"/><stop offset="1" stop-color="#306568"/></linearGradient>
+  <g id="house">
+    <path d="M0 0h54v21H0z" fill="#ffe4a7"/><path d="M37 0h17v21H37" fill="#d8a474"/>
+    <path d="M-5 1l13-13h37l14 13z" fill="#c76444"/><path d="M34 1l11-13L57 1" fill="#edaf74"/>
+    <path d="M6 7h6v8H6zm12 0h6v8h-6zm11 0h5v14h-5zm13 0h7v8h-7z" fill="#47686b"/>
+  </g>
+  <g id="tree">
+    <path d="M0 0l-3-37 5 3L3 0" fill="#325861"/>
+    <path d="M-3-21C-27-20-25-43-14-47q-6-13 7-22c21-10 22 13 21 19 18 13 6 32-17 29z" fill="currentColor"/>
+  </g>
+  <g id="cluster"><use href="#tree" transform="translate(22 0) scale(.9 1.47)" color="#246364"/>
+    <use href="#tree" transform="translate(0 2) scale(1.4 1.15)" color="#3e7b6f"/>
+    <use href="#tree" transform="translate(43 9) scale(.6 .95)" color="#49806a"/>
+  </g>
+</defs>
+<path fill="url(#sky)" d="M0 0h960v356H0z"/>
+<circle cx="694" cy="103" r="64" fill="#fff4cb"/>
+<path fill="#fff7de" opacity=".75" d="M390 81q11-11 33-10c11-29 57-31 74-7q31-11 55 13zm410-11q13-14 39-11c13-25 48-24 56-4q14-1 32 12zM10 106q19-11 39-9c15-33 56-29 65-10q32-13 43 12z"/>
+<path d="M0 161Q144 97 300 155t246-18q46-27 135 15T960 112V356H0" fill="#92b3ac"/>
+<path d="M0 189Q156 122 295 177t241-4Q640 139 698 168t122-3 140 1V356H0" fill="#79a39d"/>
+<path d="M0 237Q117 162 311 211t415-8 234-10V356H0" fill="url(#ground)"/>
+<g opacity=".84">
+<use href="#house" transform="translate(358 197) scale(.64)"/><use href="#house" transform="translate(417 209) scale(.55)"/>
+<use href="#house" transform="translate(522 202) scale(.7)"/><use href="#house" transform="translate(881 184) scale(.57)"/>
+<use href="#house" transform="translate(652 212) scale(.65)"/><use href="#house" transform="translate(691 203) scale(.55)"/>
+<use href="#house" transform="translate(809 194) scale(.7)"/>
+</g>
+<path d="M0 236q140-36 326 26t358-10q104-39 276-34v138H0" fill="#508676"/>
+<use href="#cluster" transform="translate(378 265) scale(.53)"/><use href="#cluster" transform="translate(722 244) scale(.58)"/>
+<use href="#house" transform="translate(554 247) scale(1.17)"/><use href="#house" transform="translate(802 249) scale(1.4)"/>
+<use href="#cluster" transform="translate(638 278) scale(.72)"/><use href="#cluster" transform="translate(456 277) scale(.65)"/>
+<path d="M0 241Q93 201 238 239T500 286Q586 257 712 278T960 240V356H0" fill="#255761"/>
+<use href="#cluster" transform="translate(890 311) scale(1.6)"/><use href="#cluster" transform="translate(21 310) scale(2)"/>
+<path d="M0 292l960 34v30H0" fill="#153746"/>
+<path d="M0 253l960 65" stroke="#153746" stroke-width="14"/><path d="M0 246l960 66" stroke="#dfa875" stroke-width="5"/>
+<path d="M133 264v92m305-71v71m358-46v46" stroke="#193e4b" stroke-width="16"/>
+<path d="M248 200h37v156h-37z" fill="#0f354a"/><path d="M268 200h11v156h-11z" fill="#36717e"/>
+<rect x="238" y="297" width="59" height="16" rx="6" fill="#132d3e"/>
+<g transform="rotate(8 261 160)">
+  <path d="M149 119h59l107-26h49q22 0 22 28v59q0 14-18 15h-67l-91-19h-61z" fill="#183f52"/>
+  <path d="M163 118h45l107-26h49q17 0 21 21l-58 4-98 30h-66z" fill="#407a89"/>
+  <path d="M148 131h40v24h-40z" fill="#0b2e42"/>
+  <rect x="135" y="119" width="26" height="50" rx="8" fill="#123347"/>
+  <path d="M202 114v65m118-87v99" stroke="#112f41" stroke-width="11"/>
+  <path d="M207 115v58m119-81v95" stroke="#d4974f" stroke-width="4"/>
+  <ellipse cx="369" cy="143" rx="25" ry="52" fill="#102d40"/>
+  <ellipse cx="373" cy="143" rx="18" ry="42" fill="#369298"/>
+  <path d="M363 151q-1-39 13-41" fill="none" stroke="#a5dbce" stroke-width="6" stroke-linecap="round"/>
+</g>
+<rect x="222" y="155" width="88" height="92" rx="17" fill="#0e3043"/>
+<rect x="229" y="161" width="73" height="77" rx="12" fill="#347080"/>
+<rect x="236" y="169" width="60" height="60" rx="9" fill="#225365"/>
+<rect x="245" y="181" width="42" height="8" rx="3" fill="#081e30" stroke="#e2ae6d" stroke-width="2"/>
+<circle cx="266" cy="210" r="7" fill="#0e3243"/>
+<g transform="translate(262 56) rotate(-18)">
+  <ellipse rx="20" ry="23" fill="#be7030"/><ellipse cx="4" rx="19" ry="23" fill="#ffd175" stroke="#996125" stroke-width="2"/>
+  <ellipse cx="4" rx="14.5" ry="18" fill="none" stroke="#e29b47" stroke-width="2"/>
+  <path d="M4-13l3 9 8 3-7 4 1 9-6-6-7 3 2-8-5-6 8 1Z" fill="#df8732"/>
+</g>
+<path d="M227 39l-12-8m74 2 6-10m3 35 12 1" stroke="#fff5d4" stroke-width="4" stroke-linecap="round"/>
+<path d="M259 83l5 87" fill="none" stroke="#ffe298" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M531 66q10-5 19 5 8-10 18-6m-2-21q7-3 12 4 6-8 13-4" fill="none" stroke="#3e6a72" stroke-width="3" stroke-linecap="round"/>
+</svg>
