@@ -155,3 +155,14 @@
   .research .playbill { grid-template-columns:1fr; gap:.35em; }
   .research .playbill .leaf { max-width:10rem; }
 }
+
+.research .folio.qin-leaf { grid-template-columns:min(29%,7rem) minmax(0,1fr); }
+.qin-leaf .leaf span:nth-of-type(1) { left:50.7%; top:65.5%; width:22%; height:31.7%; }
+.qin-leaf .leaf span:nth-of-type(2) { left:28%; top:2.3%; width:21.2%; height:31.6%; }
+.research .readings tr>:first-child { width:24%; }
+.research .readings th:last-child { width:46%; }
+.readings td b { padding:.08em .14em; }
+@media (max-width:520px) {
+  .research .folio.qin-leaf { gap:.85rem; }
+  .research .splice [data-picker] button { font-size:clamp(.8rem,3.7vw,1rem); }
+}
