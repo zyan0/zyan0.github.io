@@ -69,3 +69,40 @@
   .research .compare { break-inside:auto; }
   .research .compare [data-sheet] { break-inside:avoid; }
 }
+
+/* Keep the two readings aligned so only the word boundary moves. */
+.research .word-cut .split {
+  display:grid;
+  grid-template-columns:1fr 2fr 1fr;
+  align-items:center;
+  text-align:center;
+  padding:.8em 0;
+  background:var(--paper);
+  border-block-start:1px solid var(--line);
+}
+.research .word-cut .split:last-of-type { border-bottom:1px solid var(--line); color:#24544a; font-weight:600; }
+.word-cut .split small { font:inherit; font-size:clamp(.82rem,3.8vw,.98rem); }
+.word-cut .split span { font:600 clamp(1.08rem,5.4vw,1.6rem)/1.6 ui-monospace,Menlo,monospace; }
+.word-cut .split mark { background:#f4e3b9; color:#80381c; }
+.word-cut .split i { display:inline-block; height:1.2em; border-left:2px solid #934124; margin:0 .23em; vertical-align:-.25em; }
+.research .word-cut figcaption { margin-top:.65rem; text-align:center; }
+
+.research .door-texts {
+  display:grid;
+  grid-template-columns:min(32%,8rem) 1fr;
+  gap:clamp(1rem,4vw,2.2rem);
+  align-items:center;
+  padding:1.2em 0;
+  border-block:1px solid var(--line);
+}
+.door-texts img { width:100%; height:auto; display:block; }
+.door-texts figcaption { text-wrap:pretty; }
+.door-texts strong { color:var(--ink); }
+.door-texts dl { margin:.85em 0; display:grid; grid-template-columns:auto 1fr; gap:.65em 1em; }
+.door-texts dt { color:var(--pine); font-weight:600; }
+.door-texts dd { margin:0; }
+.door-texts :is(dt,dd):nth-of-type(3) { color:var(--seal); font-weight:600; }
+@media(max-width:580px) {
+  .door-texts dl { display:block; }
+  .door-texts dd { margin:0 0 .5em; }
+}
