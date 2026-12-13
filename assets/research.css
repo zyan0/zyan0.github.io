@@ -12,7 +12,7 @@
   line-height: 1.4;
   text-wrap: balance;
 }
-.post-title { font-size: clamp(1.95rem, 5vw, 2.55rem); margin-bottom: .25em; }
+.post-title { font-size: clamp(1.5rem, 7.07vw, 2.18rem); text-wrap: pretty; margin-bottom: .25em; }
 .research {
   font-size: clamp(1rem, 1.8vw, 1.1rem);
   line-height: 1.92;
@@ -64,46 +64,53 @@
 .folio .leaf span:nth-of-type(4) { left: 45.3%; top: 8.4%; height: 12.6%; }
 .folio figcaption strong { display: block; color: var(--seal); }
 .folio figcaption p { margin: .7em 0; }
-.inscriptions { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; }
-.inscriptions section { text-align: center; }
-.inscriptions .panels {
-  display: flex;
-  padding: .65em;
-  background: #23493c;
-  border: 4px double #af995f;
-  margin-bottom: .55em;
-}
-.inscriptions b {
-  display: grid;
-  flex: 1;
-  place-items: center;
+.courtyard iframe {
   position: relative;
-  padding-block: 1.15em;
-  color: #ffebbb;
-  font: bold 1.25em/1.3 var(--song);
-  box-shadow: inset 0 0 0 1px #183c30, inset 0 0 0 2px #67806d;
-  background: #305c4a;
-  isolation: isolate;
+  display: block;
+  width: min(960px, 100vw - 40px);
+  left: 50%;
+  transform: translateX(-50%);
+  height: clamp(555px, 68vw, 665px);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background-color: #f7f4eb;
+  box-sizing: border-box;
 }
-.inscriptions b::before {
-  content: "";
-  position: absolute;
-  width: 58%;
-  aspect-ratio: 1;
-  background: #8b3020;
-  border: 1px solid #d0ae6e;
-  transform: rotate(45deg);
-  z-index: -1;
+.courtyard figcaption, .collation figcaption { margin-top: .7em; }
+.research .collation table { margin-bottom: 0; color: var(--ink); border: none; }
+.research .collation th, .research .collation td {
+  font-weight: 500;
+  text-align: center;
+  border: 2px solid white;
+  padding: .25em 0;
+  background: #f6f4ef;
 }
-.inscriptions small { font-size: .9em; }
-.inscriptions figcaption { grid-column: 1 / -1; }
+.research .collation th { width: 44%; font-size: .93em; }
+.research .collation td {
+  font: bold 1.24em/1.5 var(--song);
+  letter-spacing: .24em;
+  text-indent: .24em;
+}
+.research .collation td b { color: #9b3421; }
+.research .collation td.a { background: #dbe9e0; color: #194136; }
+.research .collation td.b { background: #f3e3ce; color: #6d3b20; }
+.research .source-leaf summary { color: #246058; cursor: pointer; font-size: .95em; }
 .research .notes { border-top: 1px solid var(--rule); margin-top: 2.25em; padding-top: 1.2em; }
 @media (max-width: 640px) {
-  .research .folio, .inscriptions { grid-template-columns: 1fr; gap: .9em; }
+  .research .folio { grid-template-columns: 1fr; gap: .9em; }
   .folio .leaf { max-width: 19rem; margin: auto; }
-  .inscriptions section { width: min(100%, 21rem); margin: auto; }
+  .courtyard iframe { width: calc(100vw - 24px); height: 530px; }
 }
 @media print {
-  .inscriptions .panels { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .courtyard iframe { display: none; }
+  .courtyard::before {
+    content: "";
+    display: block;
+    width: 100%;
+    aspect-ratio: 1600/1080;
+    background: center / contain no-repeat url("./research/kua-zhuzhai/scene/views/0.jpg");
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
   .research h2 { break-after: avoid; }
 }

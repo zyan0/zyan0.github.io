@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>跟着《夸住宅》逛一趟四合院 · zheng.im</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="stage" aria-label="三维院落">
+    <img id="poster" src="views/0.jpg" alt="一座坐北朝南的宅院，街外立影壁，沿中轴从大门过二门，到五间正房。">
+    <div id="names"></div>
+    <div id="head"><span>夸住宅</span><b>循声入院</b></div>
+    <a id="open" href="./" target="_blank" rel="noopener">大图 ↗</a>
+    <div id="tools" hidden>
+      <button id="plus" title="放大" aria-label="放大">＋</button>
+      <button id="minus" title="缩小" aria-label="缩小">−</button>
+      <button id="reset" title="还原当前视角" aria-label="还原当前视角">↺</button>
+    </div>
+    <div id="toggles" hidden>
+      <button id="labels" aria-pressed="true">标注</button>
+      <button id="awning" aria-pressed="false">搭天棚</button>
+    </div>
+    <div id="guide">按台词搭建的示意模型</div>
+  </section>
+  <nav id="tour" aria-label="按贯口看宅院"></nav>
+  <section id="card" aria-live="polite" aria-atomic="true">
+    <button id="prev" aria-label="上一处">‹</button>
+    <div><h1 id="title">跟着贯口走一趟</h1><p id="copy">从街门进来，穿过二门，看看正房和东西跨院。尺寸、样式和布局均为示意。</p></div>
+    <button id="next" aria-label="下一处">›</button>
+  </section>
+</main>
+<noscript>启用 JavaScript 可以切换视角。</noscript>
+<script src="tour.js"></script>
+</body></html>

@@ -1,0 +1,93 @@
+(() => {
+  const $ = id => document.getElementById(id);
+  // Eye, point of interest, vertical field of view, minimum horizontal field, annotations.
+  const stops = [
+    ['全景','跟着贯口走一趟','宅子在路北。沿着正中的大路，从影壁走到正房。点「二门」，再点「回头」，对读两面的题字。',
+      [28,41,57],[0,0,11.5],43,56,[['正房',0,6,-12],['二门',2.28,5,9],['大门',-2.25,5.1,18],['八字影壁',0,3,27]]],
+    ['影壁','先站在大门里，往街对过儿看','“八字”说的是形状。影壁两头向门口拢，正中一段平直。转过身来，街这边才是大门。',
+      [0,2.9,20.2],[0,1.38,26.65],61,115,[['八字影壁',0,3.3,27]]],
+    ['大门','四棵门槐，两条懒凳','门外有上马石、下马石和拴马桩。顺着两盏电灯往下看，门洞里留着两条长凳。',
+      [1.38,2.58,26.3],[0,2.58,19.54],58,96,[['懒凳',-2.09,.78,19.28],['拴马桩',5.89,1.7,21.39]]],
+    ['二门','二门正面，斋庄中正','四扇绿屏风，洒着金星。斗方从右往左读。《小八义》写作“齐庄中正”，第一字也读 zhāi。',
+      [.55,1.84,14.14],[0,1.92,9.17],48,67,[]],
+    ['回头','走到屏风背后，严肃整齐','再从右往左念一遍。《大八义》里，客店也挂着这么四个字，念出来却是“整齐严肃”。',
+      [-.44,1.9,3.78],[0,1.91,8.94],48,67,[]],
+    ['内院','方砖墁地，花木成双','两边是茶叶末色养鱼缸，再往里是石榴树。正北五间上房，东西两边各有厢房。',
+      [-.15,2.46,7.38],[0,1.5,-5.54],51,110,[['石榴树',5.12,3.4,-4.87],['养鱼缸',-3.37,.96,3.6],['正房',0,5.79,-12.2]]],
+    ['俯看','东跨院和西跨院，哪边是厨房？','初始视角上北下南，右东左西。按马敬伯、王宝童本，东边是厨房，西边是茅房。南边朝北开门的，是倒座书房。',
+      [0,59,6.3],[0,0,5.8],47,50,[['正房五间',0,5,-12],['西厢房',-11.27,4,-1],['东厢房',11.27,4,-1],['茅房',-19.7,3.9,-1],['厨房',19.7,3.9,-1],['倒座书房',-10.24,4.8,16],['二门',0,4,9],['街门',0,5,18]]]
+  ];
+  const canopy = ['天棚','夏景天，高搭天棚','说到“吉星高照”，院子上空又多了一层。这里把天棚画成苇席，取“三丈六”的高敞之意，高度未按尺折算。',
+      [10,13.5,22],[0,5,1],42,60,[['吉星高照',0,9.18,4.8]]];
+  const params = new URLSearchParams(location.search);
+  const initial=Number(params.get('view'));
+  let index = stops[initial] ? initial : 0, roof=false, labels=true, model;
+  const embedded = window.self !== window.top;
+  $('open').hidden=!embedded;
+  const buttons = stops.map(([name],i)=>{
+    const btn = document.createElement('button');
+    btn.textContent=name;
+    btn.onclick=()=>go(i);
+    $('tour').append(btn);
+    return btn;
+  });
+  function go(i, showRoof=false) {
+    index=(i+stops.length)%stops.length;
+    roof=showRoof;
+    const view=roof?canopy:stops[index];
+    $('open').href='./?view='+index+(roof?'&awning=1':'');
+    if(!model) $('poster').src='views/'+(roof?7:index)+'.jpg';
+    $('poster').alt=view[1]+'。'+view[2];
+    $('title').textContent=view[1];
+    $('copy').textContent=view[2];
+    buttons.forEach((btn,i)=>{
+      if(i===index && !roof) btn.setAttribute('aria-current','step');
+      else btn.removeAttribute('aria-current');
+    });
+    $('awning').setAttribute('aria-pressed',roof);
+    $('awning').textContent=roof?'收天棚':'搭天棚';
+    if (model) model.show(view,roof,labels);
+  }
+  $('next').onclick=()=>go(index+1);
+  $('prev').onclick=()=>go(index-1);
+  window.addEventListener('keydown', e=>{
+    if(e.key==='ArrowLeft') go(index-1);
+    if(e.key==='ArrowRight') go(index+1);
+  });
+  function fallback(){
+    model=null;
+    $('stage').querySelector('canvas')?.remove();
+    $('names').replaceChildren();
+    $('tools').hidden=$('labels').hidden=true;
+    $('toggles').hidden=false;
+    $('poster').hidden=false;
+    $('guide').textContent='静态视图 · 点下方切换';
+    go(index,roof || params.get('awning')==='1');
+  }
+  $('awning').onclick=()=>go(index,!roof);
+  go(index);
+  import('./viewer.js').then(({createViewer})=>{
+    const links = {'正房':5,'正房五间':5,'二门':3,'大门':2,'街门':2,'八字影壁':1};
+    const jump = {};
+    for (const [name,id] of Object.entries(links)) jump[name]=()=>{
+      go(id);
+      buttons[id].focus({preventScroll:true});
+    };
+    model=createViewer($('stage'),$('names'),embedded,fallback,jump);
+    $('tools').hidden=$('toggles').hidden=false;
+    $('plus').onclick=()=>model.zoom(.8);
+    $('minus').onclick=()=>model.zoom(1.25);
+    $('reset').onclick=()=>go(index,roof);
+    $('labels').onclick=()=>{
+      labels=!labels;
+      $('labels').setAttribute('aria-pressed',labels);
+      $('names').hidden=!labels;
+    };
+    $('guide').textContent=matchMedia('(pointer:coarse)').matches?'拖动旋转 · 双指缩放':'拖动旋转 · 点按缩放';
+    go(index,params.get('awning')==='1');
+    $('poster').hidden=true;
+  }).catch(error=>{
+    console.warn('3D view unavailable',error);
+    fallback();
+  });
+})();

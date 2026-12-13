@@ -1,0 +1,65 @@
+* { box-sizing:border-box }
+:root { --ink:#253d38; --seal:#923726; --line:#d9d3c7; --paper:#faf8f1; --song:"Songti SC","Noto Serif CJK SC",serif }
+html,body,main { margin:0; width:100%; height:100% }
+body { color:var(--ink); font:15px/1.5 system-ui,sans-serif; background:var(--paper) }
+main { display:flex; flex-direction:column; min-height:330px }
+button,a { font:inherit; color:inherit; cursor:pointer; border:none; background:none; padding:0; text-decoration:none; touch-action:manipulation }
+button:focus-visible,a:focus-visible,canvas:focus-visible { outline:3px solid #b65a34; outline-offset:-3px }
+button:hover,a:hover { color:var(--seal) }
+#stage { flex:1; min-height:140px; position:relative; overflow:hidden; background:radial-gradient(ellipse at 50% 57%,#faf7ed 30%,#ebe6da) }
+#poster,canvas,#names { position:absolute; width:100%; height:100%; inset:0 }
+#poster { object-fit:contain }
+canvas { cursor:grab }
+canvas:active { cursor:grabbing }
+#names { pointer-events:none; z-index:1 }
+#names :is(span,button) { position:absolute; white-space:nowrap; padding:3px 8px; border-radius:2px; color:#fff; background:#20332eeb; font:600 14px/1.5 var(--song); transform:translate(-50%,calc(-100% - 9px)); box-shadow:0 1px 4px #26201630 }
+#names :is(span,button):after { content:""; position:absolute; left:50%; top:100%; width:1px; height:9px; background:#233631 }
+#names :is(span,button):before { content:""; position:absolute; left:calc(50% - 3px); top:calc(100% + 6px); border-radius:50%; width:5px; height:5px; background:#ffdc8e; border:1px solid #47331f }
+#names button { pointer-events:auto; text-decoration:underline; text-decoration-color:#ffdc8eb5; text-underline-offset:.15em }
+#names button:hover,#names button:focus-visible { background:var(--seal) }
+#head,#open,#tools,#toggles,#guide { position:absolute; display:flex; align-items:center; gap:10px; z-index:2; font-size:13px }
+#head { gap:0; left:15px; top:14px; font:bold 17px var(--song); letter-spacing:.14em; pointer-events:none }
+#head b { padding:3px 7px; border-radius:2px; background:#fbf7ebde }
+#head span { color:white; background:var(--seal); padding:5px 5px 5px 7px; border-radius:2px; font-size:14px }
+#open,#tools,#toggles,#guide { background:#fffdf5ed; border:1px solid #5143282e; border-radius:5px }
+#open { right:15px; top:13px; padding:5px 10px }
+#tools { right:15px; bottom:48px; flex-direction:column; gap:0; font-size:22px }
+#tools button { width:36px; height:36px }
+#tools button+button { border-top:1px solid var(--line) }
+#toggles { left:15px; bottom:12px; gap:0; padding:2px }
+#toggles button { padding:4px 9px; border-radius:3px }
+#toggles button[aria-pressed=true] { color:white; background:var(--ink) }
+#guide { right:15px; bottom:14px; pointer-events:none; font-size:12px; padding:3px 7px }
+#tour { display:flex; margin:0 auto; width:100%; max-width:980px; border-bottom:1px solid var(--line) }
+#tour button { flex:1; min-height:46px; letter-spacing:.08em; border-bottom:3px solid transparent; padding-top:3px }
+#tour button[aria-current] { color:var(--seal); border-color:var(--seal); font-weight:650 }
+#card { display:flex; align-items:center; gap:20px; padding:16px; max-width:980px; width:100%; margin:0 auto; min-height:110px }
+#card div { flex:1 }
+#card button { border-radius:50%; border:1px solid var(--line); font:28px/1 Georgia,serif; min-width:40px; height:40px; padding-bottom:5px }
+#card button:hover { border-color:var(--seal) }
+h1 { font:700 19px/1.45 var(--song); margin:0 0 4px }
+p { font-size:15px; line-height:1.65; margin:0 }
+[hidden] { display:none!important }
+@media(max-width:620px) {
+  #head b { display:none }
+  #tools,#guide,#open { right:7px }
+  #toggles,#head { left:7px }
+  #head,#open { top:8px }
+  #guide,#toggles { bottom:7px }
+  #tools button { width:32px; height:34px }
+  #tour button { font-size:14px; letter-spacing:0; min-height:44px }
+  #names :is(span,button) { font-size:12px; padding:2px 5px }
+  #card { gap:8px; padding:10px 6px; min-height:142px }
+  #card button { min-width:33px; height:36px }
+  h1 { font-size:17px }
+  p { font-size:14px; line-height:1.6 }
+}
+@media(max-height:470px) {
+  #card { min-height:0; padding-block:5px }
+  #card h1 { display:none }
+  #card p { font-size:13px }
+  #tour button { min-height:35px }
+  #tools { flex-direction:row }
+  #tools button+button { border-top:none }
+}
+@media print { #tools,#toggles,#guide,#open { display:none } }
