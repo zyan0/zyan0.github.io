@@ -1,7 +1,7 @@
 import * as T from './lib/three.module.min.js';
 import { OrbitControls } from './lib/OrbitControls.js';
 import { buildHouse, buildAwning } from './architecture.js';
-import { addGarden } from './garden.js';
+import { addGarden } from './garden.js?v=2';
 
 export function createViewer(stage,names,embedded,failed,jump) {
   const renderer = new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});

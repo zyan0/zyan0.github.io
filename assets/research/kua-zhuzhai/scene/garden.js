@@ -378,7 +378,7 @@ export function addGarden(THREE, root, seed = 7) {
     locust(13 * side, 22)
     pomegranate(planter(V(side * 5.11, 0, -4.87)))
     oleander(planter(V(side * 5.68, 0, 4.38)))
-    fishJar(V(side * 3.38, 0, 3.59))
+    fishJar(V(side * 4.25, 0, -0.24))
     rockery(V(side * 7.04, 0, -3.07), side)
   }
 
