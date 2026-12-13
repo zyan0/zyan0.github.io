@@ -70,7 +70,8 @@
 .turns[data-step="0"] .cue:nth-child(3) td:not(:empty),
 .turns[data-step="1"] .cue:nth-child(4) td:not(:empty),
 .turns[data-step="2"] .cue:nth-child(5) td:not(:empty),
-.turns[data-step="3"] .cue:nth-child(7) td:not(:empty) { background:#22584e; color:white; }
+.turns[data-step="3"] .cue:nth-child(6) td:not(:empty),
+.turns[data-step="4"] .cue:nth-child(7) td:not(:empty) { background:#22584e; color:white; }
 .research .turns [data-sheet] strong { display:block; margin-bottom:.32em; font:700 1.1em/1.5 var(--song); }
 .research .turns [data-sheet] p { line-height:1.82; }
 .research .source-leaf { margin:1.35em 0; }
@@ -80,6 +81,39 @@
   .research .turns th:first-child { width:29%; }
   .research .turns th { font-size:1em; }
   .research .turns th small { font-size:.73rem; }
-  .research .turns header { font-size:1.06rem; }
+  .research .turns header { font-size:1.02rem; text-wrap:balance; }
+  .research .turns [data-picker] button { padding-inline:1px; font-size:clamp(.8rem,3.6vw,.94rem); }
   .research .turns [data-sheet] strong { font-size:1.02em; }
+}
+/* Compare the stage routines by column. The shared rows span both witnesses. */
+.research .two-names table { width:100%; table-layout:fixed; margin-bottom:.6em; border:0; border-collapse:collapse; }
+.research .two-names :is(th,td) { width:50%; text-align:center; border:2px solid white; padding:.4em; font:500 .95em/1.75 var(--song); color:var(--ink); background:var(--paper); }
+.research .two-names th { font:700 1.18em/1.6 var(--song); background:#e8e7dc; padding:.55em .1em; }
+.research .two-names th small { display:block; font:400 .83rem/1.6 system-ui,sans-serif; margin-top:.2em; }
+.research .two-names td[colspan] { background:#dceae2; color:#214c43; font-weight:600; }
+.research .two-names tr:last-child td { background:#f1e0ca; color:#773f21; }
+.research .two-names td em,.research .two-names td b { background:#f0dcc5; color:#743c1d; font-weight:600; padding:.1em .4em; font-style:normal; }
+.research .two-names td em { background:#dfe9eb; color:#224d5b; }
+.two-names td:empty:after { content:"—"; color:#7b7e70; }
+/* Aligned samples of the same three seconds in two releases. */
+.research .splice strong { font:700 1.07em/1.6 var(--song); }
+.splice .clips { margin:.9em 0 1em; }
+.splice .sample { display:grid; align-items:center; grid-template-columns:2.4em 1fr 25% 1fr; gap:1%; text-align:center; color:var(--pine); }
+.splice .sample+.sample { border-top:1px solid var(--line); margin-top:.55em; padding-top:.55em; color:var(--seal); }
+.splice .sample span { font:bold 1em/1.55 var(--song); }
+.research .splice .sample a { display:block; color:inherit; text-decoration:none; }
+.splice .sample a b { text-decoration:underline; text-underline-offset:.2em; }
+.splice .sample a:hover b { color:#151b17; }
+.splice .sample b { font:600 .89em/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums; }
+.splice .sample small { font-size:.91em; line-height:1.5; }
+.splice .sample small:before { content:""; display:block; height:1px; margin:0 .35em .4em; background:currentColor; opacity:.5; }
+.research .splice .source-leaf { font-size:.92em; margin:.55em 0; }
+.research .splice .source-leaf p { line-height:1.85; margin-bottom:.7em; }
+@media(max-width:580px) {
+  .research .two-names :is(th,td) { padding-inline:.22em; }
+  .research .two-names td { font-size:clamp(.84rem,3.85vw,.96rem); }
+  .research .two-names th small { font-size:.77rem; text-wrap:balance; }
+  .splice .sample small { font-size:clamp(.74rem,3.45vw,.87rem); }
+  .splice .sample { grid-template-columns:2.15em 1fr 26% 1fr; }
+  .research .splice strong { font-size:1.01em; }
 }
