@@ -1,0 +1,58 @@
+/* Each fork compares two witnesses. Deliberately undirected. */
+.research .links-map [data-sheet] { padding:1.35rem 1rem; }
+.links-map .root-book { margin:auto; width:fit-content; text-align:center; font:700 1.18em/1.55 var(--song); background:#284e45; color:#fffbea; border-radius:3px; padding:10px 22px; }
+.links-map small { display:block; font:400 .85rem/1.55 system-ui,sans-serif; color:#4d574f; }
+.links-map .root-book small { color:#e6e6ce; margin-bottom:.25em; }
+.links-map .root-book span { color:#dfb575; padding:0 .35em; }
+.links-map .branches { display:grid; grid-template-columns:1fr 1fr; position:relative; padding-top:32px; text-align:center; }
+.links-map .branches:before, .links-map .branches:after,.links-map .branches>div:before {
+  content:""; position:absolute; border-color:#a88a56; border-style:solid;
+}
+.links-map .branches:before { top:0; left:50%; height:15px; border-width:0 0 0 1px; }
+.links-map .branches:after { top:15px; width:50%; left:25%; border-width:1px 0 0; }
+.links-map .branches>div { position:relative; padding:0 5%; }
+.links-map .branches>div:before { top:-17px; left:50%; height:14px; border-width:0 0 0 1px; }
+.links-map .words { display:flex; justify-content:center; align-items:center; letter-spacing:.12em; font:bold 1.42em/1.75 var(--song); }
+.links-map .words b,.links-map .words em { color:#9a3d26; font-style:normal; }
+.links-map .words i { color:#1c685f; font-style:normal; }
+.links-map .match { display:block; width:fit-content; margin:.3em auto .6em; padding:1px 10px; color:#70451c; border:1px solid #d6bc8d; background:#fcf2dd; border-radius:2px; font-size:.85rem; }
+.links-map .letters .match { margin:.15em auto; }
+.links-map .branches strong { display:block; font:700 1.08em/1.65 var(--song); }
+.research .links-map .branches p { margin:10px auto 0; max-width:16em; font-size:.94em; text-align:left; }
+.research .chron { background:#f8f6ef; border-top:2px solid #284e45; padding:1.25rem 1.4rem; }
+.chron .legend { display:flex; gap:16px; align-items:center; margin-bottom:1.15em; font-size:.88rem; }
+.chron .legend span { display:flex; gap:6px; align-items:center; }
+.chron .legend span:before,.chron li:after { content:""; width:10px; height:10px; border:2px solid #256153; border-radius:50%; background:#f8f6ef; }
+.chron .legend .words:before,.chron li.words:after { background:#993c28; border-color:#993c28; border-radius:2px; }
+.chron .date-list { list-style:none; margin:0; font-size:.98rem; line-height:1.65; }
+.chron .date-list li { display:grid; grid-template-columns:7.6rem 1fr; position:relative; padding-bottom:1.15em; }
+.chron .date-list li:last-child { padding-bottom:0; }
+.chron li:before { content:""; position:absolute; top:.85em; bottom:-.85em; left:6.25rem; width:1px; background:#bcb5a6; }
+.chron li:last-child:before { display:none; }
+.chron li:after { position:absolute; left:calc(6.25rem - 6.5px); top:calc(.85em - 7px); }
+.chron .year { color:#20594b; font:700 1.12em/1.5 Georgia,var(--song); }
+.chron .words .year { color:#963c29; }
+.chron .entry strong { display:block; }
+.research .chron figcaption { margin-top:1em; border-top:1px solid #c9c5b8; padding-top:.8em; }
+.research .edition-pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.research .edition-pair>a { display:block; text-decoration:none; background:#f8f6ef; padding:14px; color:var(--ink); border-top:2px solid var(--pine); }
+.research .edition-pair strong { font:700 1.07em/1.6 var(--song); display:block; margin:.6em 0; }
+.research .edition-pair small { display:block; color:var(--pine); font-size:.86rem; line-height:1.65; }
+.research .edition-pair>a:hover small { text-decoration:underline; }
+.research .edition-pair figcaption { grid-column:1/-1; }
+@media(max-width:580px){
+  .research .links-map [data-sheet] { padding:1em .3em; }
+  .research .links-map button { font-size:.88rem; padding-inline:.3em; }
+  .links-map .branches>div { padding-inline:4%; }
+  .links-map small { font-size:.78rem; }
+  .links-map .root-book { padding:9px 15px; }
+  .links-map .match { font-size:.8rem; padding-inline:6px; }
+  .research .chron { padding:1em .8em; }
+  .chron .date-list li { display:block; padding-left:24px; }
+  .chron li:before { left:7px; }
+  .chron li:after { left:.5px; }
+  .chron .legend { font-size:.8rem; }
+  .research .edition-pair { gap:8px; }
+  .research .edition-pair>a { padding:10px; }
+  .research .edition-pair strong { font-size:.96em; }
+}
