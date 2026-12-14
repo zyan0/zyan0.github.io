@@ -21,12 +21,6 @@
 .research .compare [data-sheet] strong { color:var(--accent); }
 .research .compare header { padding:14px 22px; color:var(--accent); font:bold 1.2rem/1.5 var(--song); }
 .research .compare .eyebrow { font:500 .9rem/1.5 system-ui,sans-serif; letter-spacing:.05em; }
-.research .fable { --accent:#215774; --paper:#f3f7f8; --line:#ccdbdf; }
-.research .fable button small { display:block; margin-bottom:2px; letter-spacing:.1em; font:500 .73rem/1.25 system-ui,sans-serif; }
-.research .fable [data-sheet]>div { display:grid; grid-template-columns:5.6em minmax(0,1fr); gap:.6em; }
-.research .fable [data-sheet]>div+div { border-top:1px solid var(--line); margin-top:.75em; padding-top:.75em; }
-.fable [data-sheet] span { font-weight:600; color:var(--accent); }
-.fable [data-sheet] b { color:var(--seal); }
 .research .links-map .painting-order { padding:1.1rem clamp(.65rem,3vw,1.35rem); }
 .painting-order>div+div { margin-top:1em; padding-top:1em; border-top:1px solid var(--line); }
 .research .painting-order small { margin-block:.2em; }

@@ -1,34 +1,59 @@
-<figure class="compare fable" data-compare data-start="3">
+<figure class="compare fable" id="farmer" data-compare data-start="1">
   <div class="paper">
-    <header>同一个故事，三种讲法</header>
-    <div data-picker hidden role="group" aria-label="选择故事中的一件事，对照三个版本">
-      <button type="button"><small>01</small>失马</button>
-      <button type="button"><small>02</small>得马</button>
-      <button type="button"><small>03</small>伤腿</button>
-      <button type="button"><small>04</small>免兵役</button>
+    <header>古书里的三问，动画里的四答</header>
+    <div data-picker hidden role="group" aria-label="选一件事，在《淮南子》书影中找老人的回答">
+      <button type="button"><small>初时</small>失马</button>
+      <button type="button"><small>数月后</small>得马</button>
+      <button type="button"><small>后来</small>伤腿</button>
+      <button type="button"><small>又一年</small>免战</button>
     </div>
-    <div aria-live="polite" aria-atomic="true">
-      <section data-sheet>
-        <div><span>《淮南子》</span><p>马跑到塞外。老人问，<b>“此何遽不为福乎！”</b></p></div>
-        <div><span>2008 · IOL</span><p>马跑了，邻居说倒霉。农夫答，<b>再看看吧。</b></p></div>
-        <div><span>《布鲁伊》</span><p>马跑了，邻居说倒霉。农夫答，<b>再看看吧。</b></p></div>
-      </section>
-      <section data-sheet>
-        <div><span>《淮南子》</span><p>几个月后，马带回胡地的骏马，没说几匹。老人问，<b>“此何遽不能为祸乎！”</b></p></div>
-        <div><span>2008 · IOL</span><p>第二天，跟回来<b>三匹野马</b>。再看看吧。</p></div>
-        <div><span>《布鲁伊》</span><p>第二天清早，跟回来<b>三匹野马</b>。再看看吧。</p></div>
-      </section>
-      <section data-sheet>
-        <div><span>《淮南子》</span><p>儿子骑马摔断了大腿。老人又问，<b>“此何遽不为福乎！”</b></p></div>
-        <div><span>2008 · IOL</span><p>第三天，儿子骑野马，<b>摔断了腿</b>。再看看吧。</p></div>
-        <div><span>《布鲁伊》</span><p>第三天，儿子试骑野马，<b>伤了腿</b>。再看看吧。</p></div>
-      </section>
-      <section data-sheet>
-        <div><span>《淮南子》</span><p>一年后，父子保全性命。<b>老人没再开口。</b></p></div>
-        <div><span>2008 · IOL</span><p>第四天，儿子没被征走。邻居道喜。<b>再看看吧。</b></p></div>
-        <div><span>《布鲁伊》</span><p>第四天，儿子没被征走。邻居道喜。<b>再看看吧。</b></p></div>
-      </section>
+    <div class="fable-page">
+      <div class="fable-scan">
+        <svg viewBox="0 0 1100 1820" role="img" aria-label="《淮南子》卷十八第六叶局部，从右往左读。老人三问依次落在福、祸、福，最后叙述父子相保。">
+          <svg x="440" width="660" height="1820" viewBox="0 385 660 1820">
+            <image width="1384" height="2424" href="/assets/research/bluey/huainanzi-18-6a.jpg"/>
+            <g class="answer-one"><rect x="375" y="1715" width="88" height="451"/><rect x="282" y="425" width="88" height="174"/></g>
+            <rect class="answer-two" x="188" y="1472" width="88" height="694"/>
+          </svg>
+          <svg x="0" width="410" height="1820" viewBox="910 385 410 1820">
+            <image width="1384" height="2424" href="/assets/research/bluey/huainanzi-18-6b.jpg"/>
+            <rect class="answer-three" x="1211" y="425" width="88" height="608"/>
+            <rect class="answer-four" x="1028" y="1642" width="88" height="356"/>
+          </svg>
+        </svg>
+        <div><a href="/assets/research/bluey/huainanzi-18-6b.jpg">六叶背面 ↗</a><a href="/assets/research/bluey/huainanzi-18-6a.jpg">六叶正面 ↗</a></div>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <section data-sheet>
+          <h3>马跑了，大家来安慰。</h3>
+          <strong>此何遽不为福乎？</strong>
+          <p>古书里，马越过边塞，一直跑到胡地。老人问，怎么知道这不会是福？</p>
+          <p>动画里，农夫丢了心爱的马。邻居们都说倒霉。</p>
+          <b>We’ll see.　再看看吧。</b>
+        </section>
+        <section data-sheet>
+          <h3>马回来了，大家来道喜。</h3>
+          <strong>此何遽不能为祸乎？</strong>
+          <p>几个月后，马带回了胡地的骏马。古书没说几匹。老人问，怎么知道这不会是祸？</p>
+          <p>动画里，第二天早晨，跟回来三匹野马。邻居们都说走运。</p>
+          <b>We’ll see.　再看看吧。</b>
+        </section>
+        <section data-sheet>
+          <h3>儿子摔伤了，大家又来安慰。</h3>
+          <strong>此何遽不为福乎？</strong>
+          <p>儿子爱骑马，摔断了大腿。老人把第一次问过的话又问了一遍。</p>
+          <p>动画里，第三天，儿子试骑一匹野马，被摔下来，伤了腿。邻居们又说倒霉。</p>
+          <b>We’ll see.　再看看吧。</b>
+        </section>
+        <section data-sheet>
+          <h3>儿子留了下来，老人怎么说？</h3>
+          <strong>父子相保。</strong>
+          <p>一年后，边塞打起仗来，壮丁死伤惨重。儿子因腿伤得以幸免。老人没再说话。</p>
+          <p>动画里，第四天，士兵来征兵，留下了腿伤的儿子。邻居们又来道喜，农夫又答了一回。</p>
+          <b>We’ll see.　再看看吧。</b>
+        </section>
+      </div>
     </div>
   </div>
-  <figcaption>切到“得马”看马的数目，切到“伤腿”看两种英文讲法还有哪一点不同。两篇英文的回答都是 <i>We’ll see</i>。</figcaption>
+  <figcaption>从右往左读。上排时间据古书，色框标出老人的三问和父子的结局。<a href="https://upload.wikimedia.org/wikipedia/commons/e/e4/SSID-12368548_%E6%B7%AE%E5%8D%97%E5%AD%90_6.pdf#page=12">《淮南子》册六，第 12、13 页</a>局部。英文对照<a href="https://www.bluey.tv/make/bluey-the-sign-the-farmer-puppet-printouts/">官网《农夫》</a>。</figcaption>
 </figure>

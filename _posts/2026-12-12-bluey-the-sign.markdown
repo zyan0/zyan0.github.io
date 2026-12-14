@@ -1,82 +1,113 @@
 ---
 layout: research
-title: 《布鲁伊》里的“塞翁失马”，第四声从哪儿来？
+farmer: true
+title: 《布鲁伊》怎样讲“塞翁失马”？
 date: 2026-12-12 20:43:00 -0800
 lang: zh-CN
 categories: research
 permalink: /research/bluey-the-sign/
 image: https://zheng.im/assets/research/bluey/lookout.png
-excerpt: 《淮南子》里的老人答了三次，《布鲁伊》里的农夫答了四次。顺着第四声“再看看”找下去，先翻到一篇 2008 年的英文专栏，最后又回到山上的望远镜。
+excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容易被忘掉的第二问，《布鲁伊》用两个英文单词留住了。
 ---
 
-《布鲁伊》有一集叫[《The Sign》][sign]。老师给孩子们读了一则寓言，马跑了，倒霉。马带回几匹野马，走运。儿子骑马摔伤了腿，倒霉。偏又因为腿伤，不用去打仗，走运。
+马跑了，邻居们都来安慰。听到这儿，我已经在替《布鲁伊》里的农夫接下半句了。
 
-我听着耳熟，这不就是“塞翁失马”吗？可我对着[《淮南子·人间训》][huai]和动画官网的[《农夫》剧本][farmer]数了一遍，发现老人只反问了三次，农夫却答了四次。
+> 塞翁失马，焉知非福。
+
+可要是马回来了，还带回三匹野马呢？
+
+邻居们又来了，这回是来道喜的。[《布鲁伊》第三季的《The Sign》][sign]里，老师读到这儿，农夫的回答跟丢马那天一模一样。
 
 > We’ll see.　再看看吧。
 
-头三次说完，都能接着往下听，看这件事到底是福是祸。第四次说完，故事就结束了。
+**我到这儿才认出了塞翁。** 我记得他丢了马不着急，倒忘了他得了马也不忙着高兴。
 
-## 古书里，谁说了最后一句？
+## 最容易忘掉的是第二问
 
-马跑了，邻居来安慰。《淮南子》里的老人反问“此何遽不为福乎！”丢了马，怎么就断定不会有好事呢？马回来了，他把福换成祸。儿子摔伤了，他再换回来。
+把[《淮南子·人间训》][huai]翻到卷十八第六叶。第一回，老人问，丢了马，怎么知道不会是福？第二回，那匹马带着好马回来了，他把那个“福”字换成了“祸”。
 
-等到儿子躲过战事，书里写“父子相保”。**老人没再开口。** 接下去是作者的一句议论。
+> 此何遽不能为祸乎？
 
-> 故福之为祸，祸之为福，化不可极，深不可测也。
-
-福能变成祸，祸也能变成福，往后的变化谁也说不准。
-
-动画省掉了这句议论，却让邻居又来道了一回喜。农夫还是说，再看看吧。**古书里由作者讲明的意思，农夫多答一声就够了。**
-
-## 是编剧想到的改法吗？
-
-早在 2008 年，[南非媒体 IOL 的一篇专栏][iol]里，农夫就答了四声 *We’ll see*。还有两处和动画一样。《淮南子》没说带回来几匹马，两边都说**三匹**。古书里一年多的事，两边都压成了**四天**。
+怎么就知道这不会惹祸呢？果然，家里有了好马，儿子喜欢上骑马，从马上摔了下来。再往下，正是这条伤腿，让他躲过了一场仗。
 
 {% include bluey-time.html %}
 
-[2015 年另一篇英文短文][also]也有三匹野马、四声回答，马却是过了一星期才回来。**第四声早于动画。** 编剧究竟参考了哪个版本，我没查到。
+只记住“焉知非福”，很容易把故事讲成一句安慰人的话，倒霉事说不定会变成好事。把中间那一问放回去，**好事也得再等等看。** 动画里，来安慰和来道喜的人听到同一句回答，两层意思就都在了。
 
-## 《布鲁伊》把“再看看”拍出来了
+## 第四声“再看看”从哪儿来？
+{: #note14 }
 
-第四声说完，教室里马上有人追问，后来呢？这就得说到这一集的结局了。
+有一处怎么也对不上。古书写到“父子相保”，老人就没再开口了。[动画官网的《农夫》][farmer]却让邻居们又来道了一次喜。农夫第四次说，*We’ll see.*
 
-布鲁伊家要卖房子，她不想搬。她捡到一枚据说会带来好运的硬币，偏偏卡在山上的投币望远镜里。妹妹嘟囔，也没多走运嘛。
+这回多说的一声，正好落在古书作者出面议论的地方。《淮南子》接着说“福之为祸，祸之为福”，往后的变化没有尽头。农夫说一声“再看看”，也就把以后的事留给了听故事的人。
 
-布鲁伊学农夫说，*We’ll see.* 再看看吧。趴在望远镜前的小朋友急了，*No, we won’t see!* 看不见呀！
+我在一本英文书里也数到了第四声。更有意思的是，第四声旁边印着一个小小的 **14**。
+
+[1975 年出版的《Tao: The Watercourse Way》][book]第二章里，艾伦·瓦茨和黄忠良讲到一个农夫。马跑了，带回六匹野马，儿子摔断腿，征兵的人没带走他。农夫回答了四次，都是 *May be.* 也许吧。
+
+翻到[这一章的注 14][note]，头一句就报出了书名和页码。
+
+> Popular folktale, Huai Nan Tzu 18, p. 6a.
+
+《淮南子》卷十八，第六叶正面。**就是上面书影里，马跑出去的那一页。**
+
+<details class="source-leaf" markdown="1">
+  <summary>这条注还指向了林语堂，他怎么讲？</summary>
+
+翻到林语堂的英文书[《生活的艺术》第 160 页][lin]，小标题是“什么是运气？”主人公还住在边堡，老人反问了三回。前后两回问你怎么知道是坏运气，中间那回偏问你怎么知道是好运气。
+
+林语堂把故事归给列子，没注篇名。今本[《列子·说符》][lie]里倒有一对父子也因身体出了毛病，免于上阵。那家的黑牛生了白犊，父子先后失明。巧的是，翻开[第六叶正面][leaf]，塞翁丢马之前，《淮南子》刚讲过这对父子。两篇连收尾的话都成双，一家“独以父子盲之故”，一家“独以跛之故”。
+</details>
+
+这条注把一种英文讲法指回了《淮南子》。另有一篇 [2008 年的英文专栏][iol]，连细节都和动画相同，三匹野马，前后四天，四声 *We’ll see*。
+
+至于《布鲁伊》编剧乔·布鲁姆听过或读过哪一版，我没找到他的说法。[接受采访时][pod]，他谈到自己为什么喜欢这个故事。我们眼下看得太少，哪能知道一件事往后会怎么样。
+
+## 一条伤腿，一枚硬币
+
+老师讲完，布鲁伊问，这是个开心的结局，还是个伤心的结局？老师说，[两样都是][both]。
+
+这时候，布鲁伊家的门口正插着售房牌。她不想搬家。她捡到一枚据说能带来好运的硬币，偏偏卡在山上的投币望远镜里。妹妹说，这也没多走运嘛。
+
+布鲁伊学农夫说，*We’ll see.* 再看看吧。旁边的小朋友急了，*No, we won’t see!* 看不见呀！
 
 <figure class="plate">
   <img src="/assets/research/bluey/lookout.svg" alt="一枚硬币和一架投币望远镜，远处山坡上散落着几栋房子。" width="960" height="356">
 </figure>
 
-布鲁伊说的是“往后才知道”。小朋友把那个 *see* 听成了拿眼睛看。
+搬家那天，布鲁伊学着老师的样子，给妹妹讲起了那匹马。讲到邻居们都说倒霉，[她刚说出“可农夫说……”][script]，镜头就切回了望远镜。
 
-搬家那天，为了哄妹妹，布鲁伊又讲起了那个故事。马跑了，邻居们都说倒霉。
+买下她家房子的那两位来了。一个说，*Let’s see if we can find our new home.* 咱们看看，能不能找到新家。布鲁伊没说出口的 *We’ll see*，让买家用 *Let’s see* 接上了。
 
-> 可农夫说……
+两人没带零钱，却抠出了卡在那儿的硬币。透过望远镜，他们看中了[另一栋带游泳池的房子][ending]，改了主意。布鲁伊不用搬了。
 
-[布鲁伊只讲到这里][script]。听过四遍，下一句我都能替她背了。可镜头一转，又是那架望远镜。走过来的是[买下她家房子的那两位][buyers]。
+《淮南子》把父子俩为什么能留在一起，写得再明白不过了。
 
-> Let’s see if we can find our new home.<br>
-> 咱们看看，能不能找到咱们的新家。
+> 此独以跛之故，父子相保。
 
-两人都没带零钱，却抠出了卡在那儿的硬币。透过望远镜，他们看中了[另一栋带游泳池的房子][ending]。买家改了主意。爸爸拔掉售房牌，全家不搬了。
+我最喜欢那个“故”字。要是儿子的腿早早好了呢？要是孩子们当时就把硬币抠出来了呢？**后来让他们留在家里的，恰恰是当初那件倒霉事。**
 
-古书里，儿子因为那条摔伤的腿留了下来。动画里，布鲁伊因为那枚卡住的硬币留了下来。
+布鲁伊总算如愿了。这下总可以道喜了吧？
 
-我原想找出编剧添了哪一句。找了一圈，最喜欢的却是编剧在这里省掉的那一句。
-
-农夫的 *We’ll see*，让买家用 *Let’s see* 接上了。
+我想起的却是马回来的那一天。邻居们也是来道喜的。
 
 <div class="notes" markdown="1">
-**对读说明**　农夫说话的次数，只数老师讲的那一遍。英文据[官网小剧本][farmer]和[全剧对白转录][script]，中文为本文意译。插图为示意。资料整理、写作和制图有 AI 参与。
+**对读说明**　古文据中华书局《淮南子》武进庄氏校本书影，标点和简体字为本文所加。注 14 的页次与此本相合，未认作同一印次。英文对白参照[官网《农夫》][farmer]和[全剧转录][script]，中文为意译。访谈里[提到道家故事的是主持人][host]，布鲁姆在[约 11:12][joe]谈自己的体会，又在[约 14:08][endtalk]谈寓言与本集结尾的分别。插图为示意。查证、写作和制图有 AI 参与。
 </div>
 
-[farmer]: https://www.bluey.tv/make/bluey-the-sign-the-farmer-puppet-printouts/
-[sign]: https://www.bluey.tv/watch/season-3/the-sign/
-[script]: https://www.blueyfriends.com/episode/the-sign/transcript/
-[huai]: https://zh.wikisource.org/zh-hans/淮南子/人間訓
 [iol]: https://iol.co.za/business-report/economy/2008-10-23-taoism-einstein-and-jordan-point-the-way-to-winning-even-during-crisis/
-[also]: https://advancedmediterranean.com/2015/07/10/atmc-misfortune-or-good-fortune-well-see/
-[buyers]: https://www.bluey.tv/blog/learn-more-about-the-new-characters-from-the-sign/
+[sign]: https://www.bluey.tv/watch/season-3/the-sign/
+[huai]: https://zh.wikisource.org/zh-hans/淮南子/人間訓
+[farmer]: https://www.bluey.tv/make/bluey-the-sign-the-farmer-puppet-printouts/
+[book]: https://books.google.com/books/about/Tao.html?id=DxsSAQAAIAAJ
+[note]: https://device.report/m/b59add5d8880175ddaed33d78efc7119744d1487f9bc75e8649c2c7e6237a823#:~:text=Popular%20folktale%2C%20Huai%20Nan%20Tzu%2018
+[lin]: https://www.nelligennet.com/downloads/linyutang.pdf#page=184
+[lie]: https://zh.wikisource.org/zh-hans/列子/說符篇
+[leaf]: https://upload.wikimedia.org/wikipedia/commons/e/e4/SSID-12368548_%E6%B7%AE%E5%8D%97%E5%AD%90_6.pdf#page=12
+[pod]: https://www.blueypod.com/e/bonus-ep-looking-for-signs-with-joe-brumm/
+[host]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=616
+[joe]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=672
+[both]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=695
+[endtalk]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=848
+[script]: https://www.blueyfriends.com/episode/the-sign/transcript/
 [ending]: https://www.slashfilm.com/1563735/bluey-the-sign-ending-explained-big-special-teaches-more-to-parents-than-kids/

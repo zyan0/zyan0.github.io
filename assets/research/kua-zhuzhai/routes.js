@@ -140,3 +140,23 @@
   explorer.hidden = false;
   root.querySelector('[data-hint]').hidden = false;
 })();
+
+// Open the enclosing source notes for links from the essay or older bookmarks.
+function revealKuaSource() {
+  let target;
+  try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); }
+  catch { return; }
+  if (!target || !target.closest('.kua-file')) return;
+  let leaf = target.closest('details');
+  let changed = false;
+  while (leaf) {
+    if (!leaf.open) {
+      leaf.open = true;
+      changed = true;
+    }
+    leaf = leaf.parentElement.closest('details');
+  }
+  if (changed) target.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange', revealKuaSource);
+revealKuaSource();
