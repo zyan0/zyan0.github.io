@@ -165,3 +165,27 @@
   .research .kua-voices { grid-template-columns:1fr; }
   .kua-voices>div { padding:.72em; }
 }
+
+/* Three performances, aligned on the front gate. */
+.research .kua-assembly { scroll-margin-top:1rem; }
+.research .kua-assembly table {
+  width:100%; table-layout:fixed; font:500 1rem/1.6 var(--song);
+  color:var(--ink); margin:0 0 .65rem; border-collapse:collapse;
+}
+.kua-assembly caption { font:bold 1.2em/1.45 var(--song); padding:.72em .5em; background:#234f45; color:white; }
+.research .kua-assembly :is(td,th) { text-align:center; padding:.65em .2em; background:var(--paper); border:1px solid var(--line); }
+.research .kua-assembly th { background:white; font-weight:700; }
+.kua-assembly th small { display:block; margin-top:.36em; font:400 .8em/1.5 system-ui,sans-serif; color:#526458; }
+.kua-assembly .paths span { display:block; color:#914126; font-weight:bold; padding-bottom:.18em; }
+.kua-assembly .paths td::after { display:block; content:"↓"; line-height:1.2; color:#9b5836; }
+.research .kua-assembly .threshold td,.research .kua-assembly .finish td { background:#d8eae3; font-weight:bold; color:#18463a; }
+.research .kua-assembly .shared td { background:#f2f7f4; }
+.research .kua-assembly .art ol { display:grid; grid-template-columns:repeat(5,1fr); list-style:none; margin:0; }
+.kua-assembly .art li { margin:0; font-weight:700; color:#234f45; }
+.kua-assembly .art li+li { border-left:1px solid #c3d6cc; }
+.kua-assembly .art span { display:block; font-weight:400; }
+.research .kua-assembly .sixth td { color:#7d391e; background:#faeddb; font-weight:bold; }
+@media(max-width:550px) {
+  .research .kua-assembly table { font-size:clamp(.84rem,3.8vw,1rem); }
+  .research .kua-assembly :is(td,th) { padding:.65em .1em; }
+}
