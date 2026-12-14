@@ -1,18 +1,17 @@
 /* Loaded only by the research layout. */
 .post {
-  --ink: #202720;
-  --seal: #993c28;
-  --rule: #d5dbd3;
-  --song: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  --ink: #222934;
+  --seal: var(--blue);
+  --rule: var(--line);
+  --song: var(--sans);
   color: var(--ink);
 }
-.post-title, .research h2 {
+.research h2 {
   font-family: var(--song);
   font-weight: 700;
   line-height: 1.4;
   text-wrap: balance;
 }
-.post-title { font-size: clamp(1.5rem, 7.07vw, 2.18rem); text-wrap: pretty; margin-bottom: .25em; }
 .research {
   font-size: clamp(1rem, 1.8vw, 1.1rem);
   line-height: 1.92;
@@ -24,22 +23,24 @@
   font-size: 1.45em;
   margin: 1.9em 0 .75em;
 }
-.research a { color: #246058; text-decoration: underline; text-underline-offset: .22em; }
+.research a { color: #2257bf; text-decoration: underline; text-decoration-color: #b8cbed; text-underline-offset: .22em; }
 .research a:hover, .research a:focus-visible { color: var(--seal); }
 .research blockquote {
   color: var(--ink);
-  font: 1.16em/1.85 var(--song);
+  font: 500 1.04em/1.8 var(--sans);
   letter-spacing: .025em;
   border-left: 3px solid var(--seal);
   margin: 1.4em 0;
-  padding-left: 1em;
+  padding: .75em 1.15em;
+  background: #f4f7fc;
+  border-radius: 0 10px 10px 0;
 }
 .research blockquote p { margin: 0; }
 .research figure { margin: 1.6em 0; break-inside: avoid; }
 .research figcaption, .research .notes {
   font-size: .88em;
   line-height: 1.8;
-  color: #505e55;
+  color: #526071;
 }
 .research .folio {
   display: grid;
@@ -94,7 +95,7 @@
 .research .collation td b { color: #9b3421; }
 .research .collation td.a { background: #dbe9e0; color: #194136; }
 .research .collation td.b { background: #f3e3ce; color: #6d3b20; }
-.research .source-leaf summary { color: #246058; cursor: pointer; font-size: .95em; }
+.research .source-leaf summary { color: #2257bf; cursor: pointer; font-size: .95em; }
 .research .notes { border-top: 1px solid var(--rule); margin-top: 2.25em; padding-top: 1.2em; }
 @media (max-width: 640px) {
   .research .folio { grid-template-columns: 1fr; gap: .9em; }

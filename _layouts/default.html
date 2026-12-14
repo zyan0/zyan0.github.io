@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf8f2">
+  <meta name="theme-color" content="#ffffff">
   {% seo %}
   {% feed_meta %}
-  <link rel="icon" href="{{ '/assets/seal.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/z.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=1">
+  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=2">
   <script defer src="{{ '/assets/journal.js' | relative_url }}?v=1"></script>
 </head>
 <body id="top">
   <a href="#main" class="skip" lang="zh-CN">跳至正文</a>
   <header class="masthead rail" lang="zh-CN">
-    <a class="brand" href="{{ '/' | relative_url }}" rel="author"><img width="35" height="35" src="{{ '/assets/seal.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
+    <a class="brand" href="{{ '/' | relative_url }}" rel="author"><img width="33" height="33" src="{{ '/assets/z.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
     <nav aria-label="主导航">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>首页</a>
       <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>归档</a>

@@ -1,4 +1,4 @@
 <div class="byline" lang="zh-CN">
-  <span>{{ include.topic | default: include.entry.topic | default: '随笔' | escape }}{% if include.entry.lang == 'en' %} · EN{% endif %}</span>
+  <span>{% if include.featured %}<svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 1h8a1.5 1.5 0 0 1 1.5 1.5v12a.5.5 0 0 1-.78.41L8 11.72l-4.72 3.19a.5.5 0 0 1-.78-.41v-12A1.5 1.5 0 0 1 4 1Z"/></svg>精选文章{% else %}{{ include.entry.topic | default: '随笔' | escape }}{% if include.entry.lang == 'en' %} · EN{% endif %}{% endif %}</span>
   <time datetime="{{ include.entry.date | date_to_xmlschema }}">{{ include.entry.date | date: '%Y.%m.%d' }}</time>
 </div>

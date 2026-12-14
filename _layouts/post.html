@@ -10,7 +10,7 @@ layout: default
     {% if page.plate %}
     {% assign illustration = page.plate %}
     {% if page.plate == 'court' %}{% assign illustration = 'court-small' %}{% endif %}
-    <img alt="" class="plate-art{% if page.plate == 'court' %} cover-art{% endif %}" src="{{ '/assets/plates/' | append: illustration | append: '.webp' | relative_url }}" width="896" height="485">{% endif %}
+    <img alt="" class="plate-art" src="{{ '/assets/covers/' | append: illustration | append: '.webp' | relative_url }}" width="896" height="505">{% endif %}
   </header>
   <div class="reading">
     <nav class="contents" aria-label="{% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}" hidden>

@@ -1,9 +1,9 @@
 /* Editorial figures for the Research posts. */
-.research { --paper:#f8f6ef; --pine:#22584e; --line:#d9d6c8; }
+.research { --paper:#f6f8fb; --pine:#204c8b; --line:#dfe5ee; }
 .research :is(.plate,.archive,.compare) img { width:100%; display:block; height:auto; }
 .research :is(.plate,.archive,.compare) figcaption { margin-top:.65rem; }
 .research .compare { --accent:var(--pine); font-size:1rem; line-height:1.65; }
-.research .compare .paper { background:var(--paper); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
+.research .compare .paper { background:var(--paper); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .research .compare svg { width:100%; height:auto; display:block; }
 .research .compare [data-picker] { display:flex; background:#fff; border-block:1px solid var(--line); }
 .research .compare [hidden] { display:none !important; }
@@ -12,7 +12,7 @@
   padding:12px 3px; border:0; background:transparent; min-height:48px; touch-action:manipulation;
 }
 .research .compare button+button { border-left:1px solid var(--line); }
-.research .compare button:hover { background:#efeee6; }
+.research .compare button:hover { background:#edf3ff; }
 .research .compare button[aria-pressed=true] { background:var(--accent); color:#fff; }
 .research .compare button:focus-visible { outline:3px solid #d68c2f; outline-offset:-4px; }
 .research .compare [data-sheet] { padding:18px 22px; }
