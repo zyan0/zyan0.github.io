@@ -1,4 +1,9 @@
 ---
+topic: 曲艺
+plate: court
+featured: true
+cover_break: '《夸住宅》'
+deck: 我拿《大八义》和《小八义》给《夸住宅》拼了一架屏门。八个字差不多凑齐了，门却装不上。
 layout: research
 editions: true
 title: 《夸住宅》是怎么拼起来的？

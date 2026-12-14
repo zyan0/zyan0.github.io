@@ -1,0 +1,4 @@
+<div class="byline" lang="zh-CN">
+  <span>{{ include.topic | default: include.entry.topic | default: '随笔' | escape }}{% if include.entry.lang == 'en' %} · EN{% endif %}</span>
+  <time datetime="{{ include.entry.date | date_to_xmlschema }}">{{ include.entry.date | date: '%Y.%m.%d' }}</time>
+</div>

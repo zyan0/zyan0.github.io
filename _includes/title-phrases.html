@@ -1,0 +1,8 @@
+{%- assign clauses = include.title | split: '，' -%}
+{%- if clauses.size == 2 -%}
+  {%- for clause in clauses -%}
+    <span class="clause">{{ clause | escape }}{% unless forloop.last %}，{% endunless %}</span>
+  {%- endfor -%}
+{%- else -%}
+  {{ include.title | escape }}
+{%- endif -%}

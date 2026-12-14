@@ -1,4 +1,9 @@
 ---
+lang: en
+topic: 技术
+plate: tape
+short_title: 从日语音频到中文字幕
+deck: Transcribe, translate and embed subtitles with Whisper, GPT-4 and FFmpeg.
 layout: post
 title:  "End-to-End Workflow: Transcribe, Generate SRT, and Translate Japanese Audio to Chinese Subtitles"
 date:   2024-12-31 17:56:54 -0800

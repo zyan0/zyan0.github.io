@@ -1,0 +1,25 @@
+---
+title: 归档
+permalink: /archive/
+layout: default
+---
+<div class="archive narrow">
+  <h1>文章归档</h1>
+  {% assign years = site.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+  {% for year in years %}
+  <section>
+    <h2>{{ year.name }}</h2>
+    <ul>
+      {% for item in year.items %}
+      <li>
+        <a href="{{ item.url | relative_url }}">
+          <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%m.%d' }}</time>
+          <span lang="{{ item.lang | default: site.lang }}">{% include title-phrases.html title=item.title %}</span>
+          <small>{{ item.topic | default: '随笔' | escape }}</small>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

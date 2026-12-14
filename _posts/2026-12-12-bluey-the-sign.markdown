@@ -1,4 +1,6 @@
 ---
+topic: 动画
+plate: horse
 layout: research
 farmer: true
 title: 《布鲁伊》里的农夫，真是塞翁吗？

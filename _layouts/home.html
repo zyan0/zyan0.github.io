@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% assign feature = site.posts | where: 'featured', true | first | default: site.posts.first %}
+<div class="rail front">
+  {% if feature %}
+  <article class="cover{% unless feature.plate %} cover-text{% endunless %}">
+    <div class="cover-copy">
+      {% include byline.html entry=feature topic='卷首' %}
+      <h1><a class="spread" href="{{ feature.url | relative_url }}">{% if feature.cover_break %}<span>{{ feature.cover_break | escape }}</span>{{ feature.title | remove_first: feature.cover_break | escape }}{% else %}{{ feature.title | escape }}{% endif %}</a></h1>
+      <p>{{ feature.deck | default: feature.excerpt | strip_html | strip | truncate: 78 }}</p>
+      <span class="read-on" aria-hidden="true">阅读全文 {% include arrow.html %}</span>
+    </div>
+    {% if feature.plate %}<img class="plate-art cover-art" src="{{ '/assets/plates/' | append: feature.plate | append: '.webp' | relative_url }}" alt="" width="1706" height="922" fetchpriority="high"
+        {% if feature.plate == 'court' %}srcset="{{ '/assets/plates/court-small.webp' | relative_url }} 896w, {{ '/assets/plates/court.webp' | relative_url }} 1706w" sizes="(max-width: 760px) 96vw, (max-width: 1180px) 58vw, 712px"{% endif %}>{% endif %}
+  </article>
+  {% endif %}
+  {% if site.posts.size > 1 %}
+  <section aria-labelledby="more">
+    <div class="section-cap"><h2 id="more">更多文章</h2><span></span><a href="{{ '/archive/' | relative_url }}">全部归档 {% include arrow.html %}</a></div>
+    <div class="stories">
+      {% assign others = site.posts | where_exp: 'p', 'p.url != feature.url' %}
+      {% for item in others limit:6 %}
+      <article class="story">
+        {% if item.plate %}
+        <img class="plate-art art-{{ item.plate }}" src="{{ '/assets/plates/' | append: item.plate | append: '.webp' | relative_url }}" width="896" height="485" alt="">
+        {% endif %}
+        <div>
+          {% include byline.html entry=item %}
+          <h3><a class="spread" href="{{ item.url | relative_url }}">{% assign heading = item.short_title | default: item.title %}{% include title-phrases.html title=heading %}</a></h3>
+          <p lang="{{ item.lang | default: site.lang }}">{{ item.deck | default: item.excerpt | strip_html | strip | truncate: 78 }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>

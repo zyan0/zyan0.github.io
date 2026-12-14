@@ -1,25 +1,11 @@
 ---
 permalink: /404.html
 layout: default
+title: 找不到这一页
 ---
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
+<div class="narrow lost">
+  <img class="plate-art" src="{{ '/assets/plates/horse.webp' | relative_url }}" alt="" width="896" height="485">
   <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+  <p>找不到这一页了。</p>
+  <a href="{{ '/' | relative_url }}">回首页</a>　<a href="{{ '/archive/' | relative_url }}">查看归档</a>
 </div>

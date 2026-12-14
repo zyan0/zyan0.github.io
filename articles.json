@@ -1,0 +1,16 @@
+---
+layout: null
+sitemap: false
+---
+[
+{% for p in site.posts %}
+  {
+    "url": {{ p.url | relative_url | jsonify }},
+    "title": {{ p.title | jsonify }},
+    "topic": {{ p.topic | default: '随笔' | jsonify }},
+    "alternate": {{ p.short_title | default: '' | jsonify }},
+    "date": {{ p.date | date: '%Y.%m.%d' | jsonify }},
+    "body": {{ p.content | strip_html | normalize_whitespace | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

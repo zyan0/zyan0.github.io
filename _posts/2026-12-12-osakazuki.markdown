@@ -1,4 +1,6 @@
 ---
+topic: 植物
+plate: maple
 layout: research
 title: 一百年前的日本枫「大盃」，和今天买到的一样吗？
 date: 2026-12-12 20:44:00 -0800

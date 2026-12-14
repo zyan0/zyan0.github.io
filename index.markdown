@@ -1,6 +1,6 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
+canonical_url: https://zheng.im/
+image: https://zheng.im/assets/plates/court.webp
+description: Zheng 的个人博客。写相声、动画、日本枫和软件工程。
 ---

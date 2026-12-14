@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<article class="post h-entry{% if page.lang == 'en' %} english{% endif %}" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="chapter{% unless page.plate %} no-art{% endunless %}">
+    <div>
+      {% include byline.html entry=page %}
+      <h1 class="post-title p-name" itemprop="name headline">{% include title-phrases.html title=page.title %}</h1>
+    </div>
+    {% if page.plate %}
+    {% assign illustration = page.plate %}
+    {% if page.plate == 'court' %}{% assign illustration = 'court-small' %}{% endif %}
+    <img alt="" class="plate-art{% if page.plate == 'court' %} cover-art{% endif %}" src="{{ '/assets/plates/' | append: illustration | append: '.webp' | relative_url }}" width="896" height="485">{% endif %}
+  </header>
+  <div class="reading">
+    <nav class="contents" aria-label="{% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}" hidden>
+      <details>
+        <summary>{% if page.lang == 'en' %}Contents{% else %}文章目录{% endif %}</summary>
+        <ol></ol>
+        <a href="#top">{% if page.lang == 'en' %}Back to top{% else %}回到篇首{% endif %} ↑</a>
+      </details>
+    </nav>
+    <div class="post-content e-content" itemprop="articleBody">{{ content }}</div>
+  </div>
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+  <nav class="afterword" aria-label="继续阅读" lang="zh-CN">
+    <a href="{{ '/archive/' | relative_url }}">← 全部文章</a>
+    <a href="#top">回到篇首 ↑</a>
+  </nav>
+</article>
