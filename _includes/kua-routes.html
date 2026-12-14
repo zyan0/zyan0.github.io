@@ -1,0 +1,44 @@
+<figure class="kua-routes" id="versions" aria-labelledby="routes-title">
+  <div class="plot">
+    <header><b id="routes-title">哪几番相同，哪几处挪了位置？</b><span>任选两份对读</span></header>
+    <div data-explorer hidden>
+      <div class="pairings" role="group" aria-label="选一组对照">
+        <button type="button" data-pair="fang long">连着五番</button>
+        <button type="button" data-pair="kun tong">反和暗</button>
+        <button type="button" data-pair="tong long">比茅房</button>
+        <button type="button" data-pair="jing long">怎么进门</button>
+        <button type="button" data-pair="bookKua long">王半街</button>
+        <button type="button" data-pair="jing jingLive">书与录音</button>
+      </div>
+      <div class="route-heads">
+        {% for side in (1..2) %}
+        <div>
+          <label><select aria-label="选择{% if side == 1 %}左{% else %}右{% endif %}栏版本">
+            {% for item in site.data.kua_routes %}<option value="{{ item.id }}">{{ item.name }}《{{ item.title }}》</option>{% endfor %}
+          </select><span aria-hidden="true"></span></label>
+          <a></a>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="route-lines">
+        <ol aria-label="左栏次序"></ol>
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <ol aria-label="右栏次序"></ol>
+      </div>
+      <div class="route-readout" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <details class="route-sources" open>
+      <summary>各本次序和出处</summary>
+      {% for item in site.data.kua_routes %}
+      <section id="route-{{ item.id }}" data-beats="{{ item.beats | jsonify | escape }}"{% if item.cues %} data-cues="{{ item.cues | jsonify | escape }}"{% endif %}>
+        <b>{{ item.name }}《{{ item.title }}》</b>
+        <a href="{{ item.url | escape }}">{{ item.source }}</a>
+        <p>{{ item.beats | join: " → " }}</p>
+        <span>{{ item.note }}</span>
+      </section>
+      {% endfor %}
+    </details>
+  </div>
+  <figcaption>各列从上往下读，选录几番和前后包袱。连线只比情节，虚线两端都说罚，罚法却不同。左右不分年代，也不表示师承。<span data-hint hidden>点一行看下文。选马三立长版或马敬伯录音，还能从这一句附近听起。</span></figcaption>
+</figure>
+<script defer src="{{ '/assets/research/kua-zhuzhai/routes.js' | relative_url }}?v=1"></script>

@@ -1,0 +1,73 @@
+# Rows are in performance order. Equal labels indicate parallel motifs, not verbatim text.
+- id: fang
+  title: 暗八扇
+  name: 常宝方
+  source: 常宝方述 · 《大全》第一本
+  url: https://www.nianzi.site/大全2011/第一本/对口相声/033_暗八扇/
+  beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 大观园, 吕蒙正夸官, 说罚, 花果山]
+  note: 吕蒙正之后，许诺下回说错就请客，钱却让对方出。这里取改编的结尾。
+- id: kun
+  title: 反八扇
+  name: 常宝堃
+  source: 常贵田整理 · 1981 年选本
+  url: https://www.nianzi.site/post/1bbecfd6/
+  beats: [关帝庙, 铜雀台, 阿房宫, 比茅房, 大观园, 撞气球, 卧龙岗, 爸爸的书房, 下葬]
+  note: 开头叫老爷庙。赌完咒还要夸错一回，两个人一块儿说破卧龙岗。
+- id: tong
+  title: 暗八扇
+  name: 佟有为
+  source: 佟有为、马树春 · 录音转写
+  url: https://nianzi.site/post/ac8fcb04/
+  beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 大观园, 比茅房, 撞气球, 爸爸的书房, 下葬]
+  note: 先说完卧龙岗，再到大观园。赌完咒改夸书香门第，爸爸却不认字。
+- id: bookAn
+  title: 暗八扇
+  name: 马三立选本
+  source: 2004 年《马三立表演相声精品集》
+  url: https://www.nianzi.site/post/2aec903f/
+  beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 大观园, 吕蒙正夸官, 花果山]
+  note: 夸到吕蒙正，又许诺这回准说你家，结果爸爸招呼猴儿兵回山。
+- id: long
+  title: 夸住宅
+  name: 马三立长版
+  source: 马三立、王凤山 · 19 分 51 秒录音
+  url: https://www.youtube.com/watch?v=mflrdjXyzEg&t=594s
+  cues: {王半街: 594, 铜雀台: 626, 阿房宫: 677, 卧龙岗: 727, 西湖主: 750, 比茅房: 779, 大观园: 791, 说罚: 968, 进宅子: 1061, 钟表铺搬家: 1177}
+  beats: [王半街, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 比茅房, 大观园, 说罚, 进宅子, 钟表铺搬家]
+  note: 大观园之后，王家花园说成了黄家花园。两个人抢着挨罚，闹完才到王家大门。
+- id: jing
+  title: 夸住宅
+  name: 马敬伯
+  source: 马敬伯、王宝童 · 1958 年《五红图》
+  url: https://nianzi.site/post/20695743/
+  beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 进宅子, 钟表铺搬家]
+  note: 这里写作卧龙冈。赌咒时把撞车换成坐车，接下来就用一块砖比宅子。
+- id: liu
+  title: 夸住宅
+  name: 刘宝瑞
+  source: 刘宝瑞忆记 · 1960 年《记录稿》
+  url: https://www.nianzi.site/记录稿1960/第二集/2_13_夸住宅/
+  beats: [干面胡同, 进宅子, 钟表铺搬家]
+  note: 报籍贯，找胡同，烙烧饼。从街上就走到了家门口。
+- id: bookKua
+  title: 夸住宅
+  name: 马三立选本
+  source: 2004 年选本 · 网页据录音补字
+  url: https://nianzi.site/post/9893e4cb/
+  beats: [王半街, 进宅子, 钟表铺搬家]
+  note: 爸爸外号王半街，房子占半条街。顺着这个外号就能进门。
+- id: zhi
+  title: 夸住宅
+  name: 马志明
+  source: 马志明、黄族民 · 2007 年《笑匠杂笈》
+  url: https://www.nianzi.site/post/f661e590/
+  beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 进宅子, 钟表铺搬家]
+  note: 这里也赌咒撞气球。转录里说到撞汽车，没写坐汽车。
+- id: jingLive
+  title: 夸住宅
+  name: 马敬伯录音
+  source: 马敬伯、王宝童 · 录音，年份待考
+  url: https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&t=244
+  cues: {铜雀台: 244, 阿房宫: 330, 卧龙岗: 407, 大观园: 515, 撞气球: 579, 玩具车: 626, 卡车: 635, 进宅子: 658, 钟表铺搬家: 892}
+  beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 玩具车, 卡车, 进宅子, 钟表铺搬家]
+  note: 坐汽车还不算完，又挑小孩玩的汽车去撞。说到卡车，还得挑车轱辘。
