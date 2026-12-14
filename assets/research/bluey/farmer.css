@@ -27,3 +27,17 @@
   .research .fable [data-picker] { display:none; }
   .fable[data-step] rect { visibility:visible; }
 }
+.research .horse-texts { scroll-margin-top:1rem; }
+.research .horse-texts table { width:100%; color:var(--ink); font:400 1rem/1.5 var(--song); margin:0 0 .65em; border:0; font-variant-numeric:tabular-nums; }
+.research .horse-texts :is(td,th) { padding:.6em .75em; border:0; border-block-end:1px solid #ccdbdf; background:white; text-align:left; }
+.research .horse-texts thead th { color:white; background:#215774; }
+.research .horse-texts tbody th { font-weight:500; }
+.research .horse-texts tbody tr:last-child>* { background:#f3f7f8; }
+.research .horse-texts b { color:#973722; }
+.research .horse-texts span { color:#526267; font-size:.9em; }
+.research .horse-texts td[lang=en] { white-space:nowrap; }
+@media(max-width:500px) {
+  .research .horse-texts table { font-size:clamp(.85rem,3.85vw,1rem); }
+  .research .horse-texts :is(td,th) { padding:.72em .3em; }
+}
+.research blockquote strong { color:#873313; background:#ffe3ae; }

@@ -1,13 +1,13 @@
 ---
 layout: research
 farmer: true
-title: 《布鲁伊》怎样讲“塞翁失马”？
+title: 《布鲁伊》里的农夫，真是塞翁吗？
 date: 2026-12-12 20:43:00 -0800
 lang: zh-CN
 categories: research
 permalink: /research/bluey-the-sign/
 image: https://zheng.im/assets/research/bluey/lookout.png
-excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容易被忘掉的第二问，《布鲁伊》用两个英文单词留住了。
+excerpt: 《淮南子》里的老人反问三次，《布鲁伊》里的农夫却答了四回。顺着多出来的那声 We’ll see，找到了 1999 年网页上的一行小注。
 ---
 
 马跑了，邻居们都来安慰。听到这儿，我已经在替《布鲁伊》里的农夫接下半句了。
@@ -20,11 +20,13 @@ excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容�
 
 > We’ll see.　再看看吧。
 
-**我到这儿才认出了塞翁。** 我记得他丢了马不着急，倒忘了他得了马也不忙着高兴。
+我记得塞翁丢了马不着急，倒忘了他得了马也不忙着高兴。
+
+**动画里没提中国，也没提边塞。怎么知道讲的就是塞翁？**
 
 ## 最容易忘掉的是第二问
 
-把[《淮南子·人间训》][huai]翻到卷十八第六叶。第一回，老人问，丢了马，怎么知道不会是福？第二回，那匹马带着好马回来了，他把那个“福”字换成了“祸”。
+[《淮南子·人间训》][huai]里，马跑到塞外，大家来安慰。老人问，怎么知道这不会是福？后来，马带着胡地的骏马回来了，大家来道喜。老人又问了一句。
 
 > 此何遽不能为祸乎？
 
@@ -32,24 +34,28 @@ excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容�
 
 {% include bluey-time.html %}
 
-只记住“焉知非福”，很容易把故事讲成一句安慰人的话，倒霉事说不定会变成好事。把中间那一问放回去，**好事也得再等等看。** 动画里，来安慰和来道喜的人听到同一句回答，两层意思就都在了。
+只记得“焉知非福”，这故事就成了一句宽心话。把中间那一问放回去，**好事也得再等等看。** 动画里，来安慰和来道喜的人听到同一句回答，两层意思就都在了。
+
+失马、得马、伤腿、免战，连儿子为什么能躲过这一仗都对得上。认出塞翁的还有别人。[《The Sign》首播][abc]当天，[BBC 文化版的劳拉·马丁][bbc]就点出了《淮南子》。再翻澳大利亚学者萨拉·劳森 [2025 年的论文][lawsonhtml]，第 68 页[最后一行写着 *Huainanzi*][lawson]，翻过一页，[第一行就有“塞翁失馬”][lawson69]。
+
+两人都是看完动画，认出了典故。**要查编剧听过哪一种讲法，倒得从两边对不上的地方找。**
 
 ## 第四声“再看看”从哪儿来？
 {: #note14 }
 
-有一处怎么也对不上。古书写到“父子相保”，老人就没再开口了。[动画官网的《农夫》][farmer]却让邻居们又来道了一次喜。农夫第四次说，*We’ll see.*
+古书里，儿子摔伤，众人来安慰，老人反问第三次。等到“父子相保”，老人没再开口。[动画官网的《农夫》][farmer]却让邻居们又来道了一次喜。农夫第四次说，*We’ll see.*
 
-这回多说的一声，正好落在古书作者出面议论的地方。《淮南子》接着说“福之为祸，祸之为福”，往后的变化没有尽头。农夫说一声“再看看”，也就把以后的事留给了听故事的人。
+这一声加得很巧。《淮南子》写完“父子相保”，接着说“福之为祸，祸之为福”，往后的变化没有尽头。动画把讲道理的这几句，交给了农夫自己说。
 
-我在一本英文书里也数到了第四声。更有意思的是，第四声旁边印着一个小小的 **14**。
+这第四声是《布鲁伊》添的吗？
 
 [1975 年出版的《Tao: The Watercourse Way》][book]第二章里，艾伦·瓦茨和黄忠良讲到一个农夫。马跑了，带回六匹野马，儿子摔断腿，征兵的人没带走他。农夫回答了四次，都是 *May be.* 也许吧。
 
-翻到[这一章的注 14][note]，头一句就报出了书名和页码。
+第四个 *May be* 旁边有个小小的 14。翻到[这一章的注 14][note]，头一句就报出了书名和页码。
 
 > Popular folktale, Huai Nan Tzu 18, p. 6a.
 
-《淮南子》卷十八，第六叶正面。**就是上面书影里，马跑出去的那一页。**
+《淮南子》卷十八，第六叶正面。**就是[上面书影](#farmer)里，马跑出去的那一页。**
 
 <details class="source-leaf" markdown="1">
   <summary>这条注还指向了林语堂，他怎么讲？</summary>
@@ -59,11 +65,39 @@ excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容�
 林语堂把故事归给列子，没注篇名。今本[《列子·说符》][lie]里倒有一对父子也因身体出了毛病，免于上阵。那家的黑牛生了白犊，父子先后失明。巧的是，翻开[第六叶正面][leaf]，塞翁丢马之前，《淮南子》刚讲过这对父子。两篇连收尾的话都成双，一家“独以父子盲之故”，一家“独以跛之故”。
 </details>
 
-这条注把一种英文讲法指回了《淮南子》。另有一篇 [2008 年的英文专栏][iol]，连细节都和动画相同，三匹野马，前后四天，四声 *We’ll see*。
+出处有了。可瓦茨书里跟回来的野马比动画多了三匹，农夫答的也还是 *May be*。*We’ll see* 呢？
 
-至于《布鲁伊》编剧乔·布鲁姆听过或读过哪一版，我没找到他的说法。[接受采访时][pod]，他谈到自己为什么喜欢这个故事。我们眼下看得太少，哪能知道一件事往后会怎么样。
+## 括号里的两个词
+{: #we-ll-see }
+
+[1999 年 2 月存下来的一个网页][suler]，题目就叫 *Maybe*。约翰·苏勒讲的农夫也答了四次 *May be*，跟回来的野马恰好三匹。故事讲完了，底下另起一行，加了个括号。
+
+他说，别的版本里，农夫也有别的答法，譬如 *we’ll see*。还有的干脆只笑笑，一声不吭。
+
+[2006 年，里克·马茨贴出同一个故事][matz]。我把两篇英文逐词排了一遍。两篇各 146 个词。把前一篇的四处 *May be* 换成 *We’ll see*，**从头一个词到最后一个词就全对上了。**
+
+{% include bluey-versions.html %}
+
+再拿[《布鲁伊》官网的小剧本][farmer]来比。从马跑了说到邻居来访，连着十五个词，竟和两篇旧文都对得上。
+
+> One day his horse ran away. Upon hearing the news, his neighbo**u**rs came to visit.
+
+“有一天他的马跑了。邻居们听说了，都来看他。”这十五个词里，官网只多了一个 **u**。旧文拼 *neighbors*，官网拼 *neighbours*。
+
+古书只说“人皆吊之”。译成英文，未必非得把“人”说成邻居，更不必加一句“听到消息”。偏偏这几个地方，三篇英文连用词和语序都一样。
+
+瓦茨的注释能指回《淮南子》。苏勒和马茨的措辞跟动画更近。哪一篇到过编剧手里呢？
+
+[播客《Gotta Be Done》的主持人问编剧乔·布鲁姆][pod]，他会特地去找故事放进动画里吗？[他答][reading]，平时看书、听讲、上课，有几个故事就这么记住了。说到农夫，他说[自己遇上事也会想起它][joe]。
+
+[谈到为什么挑中这个故事收尾][endtalk]，布鲁姆说，农夫的故事很特别，问它结局是喜是悲，它偏偏还要往结局以外去。
+
+**我的判断是，《布鲁伊》讲的就是“塞翁失马”，而且很可能沿用了流传已久的英文版本。** 布鲁姆特意选了这个故事。至于他从哪儿听来，知不知道源头在《淮南子》，这次访谈里都没说。
 
 ## 一条伤腿，一枚硬币
+{: #ending }
+
+[官网的分集介绍][sign]还说，接下来，布鲁伊得亲身过一遍农夫的故事。
 
 老师讲完，布鲁伊问，这是个开心的结局，还是个伤心的结局？老师说，[两样都是][both]。
 
@@ -89,12 +123,42 @@ excerpt: 马丢了，焉知非福。马回来了呢？《淮南子》里最容�
 
 布鲁伊总算如愿了。这下总可以道喜了吧？
 
-我想起的却是马回来的那一天。邻居们也是来道喜的。
+那期访谈到了[第 29 分 20 秒][last]，布鲁姆反问了一句。
+
+> You don’t know that the Heelers staying put is a happy ending, right?
+
+谁知道布鲁伊一家留下来，就一定是个好结局呢？他说，等两个星期，或者两年，再看看。
+
+我一下子想起了马回来的那一天。邻居们也是来道喜的。
+
+> 此何遽不能为祸乎？
 
 <div class="notes" markdown="1">
-**对读说明**　古文据中华书局《淮南子》武进庄氏校本书影，标点和简体字为本文所加。注 14 的页次与此本相合，未认作同一印次。英文对白参照[官网《农夫》][farmer]和[全剧转录][script]，中文为意译。访谈里[提到道家故事的是主持人][host]，布鲁姆在[约 11:12][joe]谈自己的体会，又在[约 14:08][endtalk]谈寓言与本集结尾的分别。插图为示意。查证、写作和制图有 AI 参与。
+<details class="source-leaf" markdown="1" id="sources">
+  <summary>查原件、核对词数，听编剧谈这个结局</summary>
+
+[1962 年 11 月 14 日《The Agnes Scott News》第 3 页][paper]第三栏，Anneke Schepman 的读者来信开头就说，故事发生在中国。四天里，朋友来了四回，主人也答了四回。[佐治亚数字图书馆的文字版][georgia]可检索信的题目 *A Zen Legend for Our Time*。这封信比瓦茨的书早十三年，谁最先添了第四声，仍没有定论。
+
+[苏勒网页][suler]按互联网档案馆的存档日排列。[马茨那篇][matz]只数正文，去掉标题、正文前的介绍和评论，从 *There is a Taoist story* 数到 *said the farmer*。忽略标点和大小写，*May be* 照原文算两词，*We’ll* 算一词。和官网对读时，合并 *neighbors* 和 *neighbours* 两种拼法。[2008 年的英文专栏][iol]也有三匹野马、四天和四声 *We’ll see*。
+
+[2024 年 4 月 17 日的访谈][pod]里，[最先提到道家故事的是主持人][host]。布鲁姆在[约 14:08][endtalk]谈为什么选农夫的故事来收尾，说这一集给了大家一个特别圆满的结局。到了[约 29:20][last]，他又问起了两年以后会怎样。
+
+</details>
+
+**对读说明**　古文据中华书局《淮南子》武进庄氏校本书影，标点和简体字为本文所加。注 14 的页次与此本相合，未认作同一印次。英文对白参照[官网《农夫》][farmer]和[全剧转录][script]，中文为意译。插图为示意。查证、写作和制图有 AI 参与。
 </div>
 
+[abc]: https://www.abc.net.au/about/media-centre/press-releases/28-minute-bluey-episode-global-premiere/103715166
+[bbc]: https://www.bbc.com/culture/article/20240412-the-ancient-philosophy-behind-blueys-blockbuster-episode-the-sign
+[lawsonhtml]: https://reference-global.com/article/10.2478/colloquium-2025-0006?tab=article#:~:text=The%20Old%20Man%20Lost%20His%20Horse
+[lawson]: https://reference-global.com/download/article/10.2478/colloquium-2025-0006.pdf#page=6
+[lawson69]: https://reference-global.com/download/article/10.2478/colloquium-2025-0006.pdf#page=7
+[paper]: https://archive.org/details/agnesscottnews196263/page/n22/mode/1up
+[georgia]: https://dlg.usg.edu/record/asc_iaasc_agnesscottnews196263#:~:text=A%20ZEN%20LEGEND%20FOR%20OUR
+[suler]: https://web.archive.org/web/19990218062315/http://www.rider.edu:80/users/suler/zenstory/maybe.html
+[matz]: https://cookdingskitchen.blogspot.com/2006/08/good-fortune-bad-fortune.html
+[last]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=1759
+[reading]: https://mcdn.podbean.com/mf/web/ebnauxgz6wb95ukz/GBD-JoeBrummIV.mp3#t=644
 [iol]: https://iol.co.za/business-report/economy/2008-10-23-taoism-einstein-and-jordan-point-the-way-to-winning-even-during-crisis/
 [sign]: https://www.bluey.tv/watch/season-3/the-sign/
 [huai]: https://zh.wikisource.org/zh-hans/淮南子/人間訓
