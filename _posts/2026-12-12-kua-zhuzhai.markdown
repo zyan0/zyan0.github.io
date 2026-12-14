@@ -347,7 +347,7 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 
 **天津南市联兴茶社。** [马三立回忆][qin]，他跟父亲、哥哥、周德山四人结伙说相声。这一段写在他讲 1933 年结婚之前。[阎笑儒也记得][yanlian]，后来他到联兴时，马家兄弟都在。
 
-[阎笑儒的回忆有一段很容易读串][yanfull]。上文写《八扇屏》《地理图》《开粥厂》《报菜名》，说的是高桂清。下一段才转到马桂元，说他逗哏常演《学四相》《卖棺材》《拉洋片》，又讲他怎么给人捧《大上寿》。
+[阎笑儒《往事回忆》里有一页很容易读串][yan57]。上文写《八扇屏》《地理图》《开粥厂》《报菜名》，说的是高桂清。另起一段才说“再说就是马桂元”，讲他从家里学相声，磕头师父是李德钖。往下读到[下一页][yan58]，还讲了他怎么给人捧《大上寿》。[对照全文][yanfull]，这里没说谁教过他《反八扇屏》。
 
 **北京西单启明茶社。** [郭荣起记得马桂元也在启明演过][guogui]。[《中国相声史》][qiming]把他列在常来献艺的演员里。[《北京晚报》回顾启明的名段][qimingbao]，给他点出的是《贼鬼夺刀》。
 
@@ -393,17 +393,22 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 再往上追，[马三立在《艺海飘萍录》第 234 页][majiao]说，焦德海“师承我的外祖父恩绪”。翻到[《江湖丛谈》第 45 页][jiaoxu]，连阔如却把焦德海列在徐永福的徒弟里。哪怕两位都教过他，教的又是哪段呢？**顺着郭荣起这条线，能把《夸住宅》追到李寿增。谁教的李寿增，还没有着落。**
 
 <details class="source-leaf" markdown="1" id="li-list">
-  <summary>谁把《夸住宅》和《反八扇》分列在李寿增名下？</summary>
+  <summary>赵佩茹和李寿增的合演目录里，《夸住宅》和《反八扇》算几项？</summary>
 
-李寿增给赵佩茹捧过哏。北方网写李寿增，举了两人合演的 20 段代表作。在百科列的 84 项里，这 20 段全找得着，连次序都一样。试着从《戏魔》往下读。
+**《夸住宅》和《反八扇》各算一项。** 最能看出区别的，倒是夹在中间的《三节会》。
+{: #li-archive}
+
+[北方网写李寿增][li20]，举了他和赵佩茹合演的 20 段。[百科列了 84 项][li84]，那 20 段全在里面，连次序都一样。后来我翻到[清平客 2004 年写的李寿增小传][li2004]，两份单子竟在同一页上，20 段在正文，84 项在附录。
 
 {% include kua-li-list.html %}
 
-最想找的两个段名，都在中间多出来的五段里。去查赵佩茹的节目，能不能补上？
+一段活儿有两个名字，附录会怎么写？《三节会》旁边就注了“即《开粥厂》”。再看《夸住宅》《八扇屏》《反八扇》，从头数，分别是第 27、30、31 项。至于赵佩茹演《夸住宅》时说没说铜雀台，李寿增在哪儿拦他，目录里没有台词。
 
-有个现成的例子。《福寿全》明明列在李、赵合演的 20 段里。可[赵佩茹自己回忆][zhaopeng]，这段给他捧得最好的，是常宝堃。就算查到赵佩茹演过哪一段，也还得问，那天谁给他捧？
+再往前翻，中华相声网在 2003 年 12 月 29 日单独刊过[《赵佩茹、李寿增上演相声目录》][li2003]，署陈笑暇。84 项和百科逐项对得上，连 16 处“不常演”都标在相同的地方。两处只能算一份材料。
 
-**把《夸住宅》《反八扇》分列在李寿增名下的，目前只查到百科这份长表。** 它据的是哪份底册，还没查到。
+清平客在 2003 年那一版末尾注明，目录摘自《从赵佩茹的相声目录谈起》第 46–49 页，**“有小增改”**。这四个字，次年的附录里没了。
+
+[1982 年 12 月《曲艺研究资料》第二辑][zhao82]的[原书目录][zhao44]上，这篇署“啸峡”，从第 44 页就开始了。开头两页有没有交代统计年份，三个段名在原书里是不是也这样排，还得看原页。
 </details>
 
 把马三立的回忆录往前翻到[第 207 页][malian]，刘宝瑞和李寿增挨得更近了。马三立数联兴茶社的同行，名单末尾是——
@@ -584,6 +589,14 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 [zui]: https://zh.wikisource.org/zh-hans/醉翁亭記
 [yanlian]: https://happy.enorth.com.cn/system/2009/06/15/004092237.shtml
 [yanfull]: https://www.jendow.com.tw/wiki/閻麻子
+[yan57]: https://www0.kfzimg.com/sw/kfz-cos/kfzimg/2301155/8c95f728a62fa974_b.jpg
+[yan58]: https://www0.kfzimg.com/sw/kfz-cos/kfzimg/dcadebee/4fab160a369dd2d9_b.jpg
+[li20]: https://happy.enorth.com.cn/system/2009/06/15/004092171.shtml
+[li84]: https://bkso.baidu.com/item/李寿增/6271312?fromModule=lemma_inlink
+[li2004]: https://web.archive.org/web/20070304162233/http://www.xiangsheng.org/asp/html/2004/05/20040511145900-1.htm
+[li2003]: https://web.archive.org/web/20070218165822/http://www.xiangsheng.org/asp/html/2003/12/20031229145400-1.htm
+[zhao82]: https://lib.zgysyjy.org.cn/book/detail/370961.html
+[zhao44]: https://www0.kfzimg.com/sw/kfzimg/1311/f550384a0791e46a_b.jpg
 [quyimu]: https://chengyan.wagang.jp/publish/cy12-1.pdf#page=60
 [guogui]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E9%A9%AC%E6%A1%82%E5%85%83
 [guojia]: https://books.google.com/books?id=2fE1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E8%B4%BE%E8%A1%8C%E5%AE%B6
@@ -596,7 +609,6 @@ excerpt: 马三立夸了五回，回回夸到别人家。刘宝瑞也说《夸�
 [majiao]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E5%BC%A0%E5%AF%BF%E8%87%A3
 [jiaoxu]: https://upload.wikimedia.org/wikipedia/commons/0/09/NLC416-13jh002065-46798_%E6%B1%9F%E6%B9%96%E5%8F%A2%E8%AB%87.pdf#page=46
 [liuzhang]: https://www.cnr.cn/zgzb/dwt167/zbzy/20151227/t20151227_520940809.shtml
-[zhaopeng]: https://www.sohu.com/a/164582945_778712
 [zhupu]: https://history.xikao.com/mentoring/朱阔泉
 [wangxue]: https://history.xikao.com/person/王凤山
 [mafamily200]: https://books.google.com/books?id=PfM1AQAAIAAJ&jscmd=SearchWithinVolume2&q=%E9%A9%AC%E6%A1%82%E5%85%83
