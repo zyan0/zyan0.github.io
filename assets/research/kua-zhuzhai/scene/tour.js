@@ -53,6 +53,8 @@
       if(i===index && !roof) btn.setAttribute('aria-current','step');
       else btn.removeAttribute('aria-current');
     });
+    // The static views work while the 3D module loads. Only the model has labels.
+    $('labels').hidden=!model;
     $('awning').hidden=view[0]==='屋里';
     $('toggles').hidden=$('awning').hidden && $('labels').hidden;
     $('awning').setAttribute('aria-pressed',roof);
@@ -69,8 +71,7 @@
     model=null;
     $('stage').querySelector('canvas')?.remove();
     $('names').replaceChildren();
-    $('tools').hidden=$('labels').hidden=true;
-    $('toggles').hidden=false;
+    $('tools').hidden=true;
     $('poster').hidden=false;
     $('guide').textContent='静态视图 · 点下方切换';
     go(index,roof);
@@ -85,7 +86,7 @@
       buttons[id].focus({preventScroll:true});
     };
     model=createViewer($('stage'),$('names'),embedded,fallback,jump);
-    $('tools').hidden=$('toggles').hidden=false;
+    $('tools').hidden=false;
     $('plus').onclick=()=>model.zoom(.8);
     $('minus').onclick=()=>model.zoom(1.25);
     $('reset').onclick=()=>go(index,roof);

@@ -201,6 +201,14 @@
 .print-pair > a:first-child i+i { left:43.6%; width:15%; top:2.5%; height:4%; }
 .print-pair > a:nth-child(2) i { left:18.2%; top:44%; width:14.5%; height:32.6%; transform:skewX(-1.6deg); }
 .research .print-pair figcaption { grid-column:1/-1; }
+.research .watch-pages { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:530px; margin-inline:auto; }
+.watch-pages > a > span { width:min(94%,98px); }
+.watch-pages > a > span::after {
+  content:""; position:absolute; background:#ffce3554; outline:1.4px solid #bf591e; mix-blend-mode:multiply;
+  left:35%; top:54%; width:25%; height:42%;
+}
+.watch-pages > a:nth-child(2) > span::after { left:38%; top:51%; height:40%; transform:skewX(1.5deg); }
+.watch-pages > a:nth-child(3) > span::after { left:36%; top:48%; height:21%; }
 @media(max-width:680px) {
   .research .house-walk [data-sheet] { display:block; }
   .research .house-walk [data-sheet] img { height:auto; aspect-ratio:1600/1080; }

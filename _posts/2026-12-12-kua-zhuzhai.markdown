@@ -9,7 +9,8 @@ lookup:
   - [inn, 醉仙楼, 酒保]
   - [bench, 张文亮, 张明, 祝铜山, 祝家河, 祝勇, 四方阵, 兵器架]
   - [tea, 断魂汤, 梁滚, 暖茶缸, 八扇围屏, 下联, 退婚文约, 孔雀尾, 两间书房]
-  - [same-road, 刘公案, 刘墉, 赵通, 徐五, 褡包, 子儿表, 瓦窖]
+  - [same-road, 刘公案, 刘墉, 赵通, 徐五, 褡包, 瓦窖]
+  - [watch-word, 子儿表, 纸儿表, 燕影剧, 李家瑞, 北平俗曲略, 自鸣钟]
   - [editions, 第三十三回, 中原书局, 苗庆, 梁士太, 梁太师]
   - [bayi-books, 古籍普查, 馆藏, 泰山堂, 仓海山房, 嘉兴, 开封, 一百二十回]
   - [find-phrases, 郑翠屏, 逐回查词, 词频, 一百四十六回]
@@ -41,7 +42,7 @@ cover_break: '《夸住宅》'
 deck: 《大八义》里有门口的懒凳，《小八义》里有屋里的钟表。巧了，都在第三十三回。再读一句，露了馅。
 layout: research
 editions: true
-last_modified_at: 2026-12-30 15:15:00 -0800
+last_modified_at: 2026-12-30 15:45:00 -0800
 title: 《夸住宅》是怎么拼起来的？
 date: 2026-12-12 12:00:00 -0800
 lang: zh-CN
@@ -292,7 +293,7 @@ excerpt: 把《大八义》和《小八义》都翻到第三十三回。一本�
   <summary><b>站在二门里，回头能看见什么？</b><small>三维宅院、倒座书房和《燕京岁时记》里的鱼缸</small></summary>
 
 <figure class="courtyard" id="courtyard">
-  <iframe title="跟着《夸住宅》逛一趟宅院，可旋转、缩放、切换视角" src="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}?view=3&amp;v=3" width="960" height="660" loading="lazy"></iframe>
+  <iframe title="跟着《夸住宅》逛一趟宅院，可旋转、缩放、切换视角" src="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}?view=3&amp;v=4" width="960" height="660" loading="lazy"></iframe>
   <figcaption>照马敬伯、王宝童本搭的<a href="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}" target="_blank" rel="noopener">三维宅院</a>。选“回头”看屏门背面，选“花木”看鱼缸，选“屋里”看字画和钟表。<a href="#eight">回到两本《八义》对读题字 ↑</a><br>房间数、跨院用途和题字依台词，鱼缸参照<a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NLC892-GBZX0301015772-297274_%E7%87%95%E4%BA%AC%E6%AD%B2%E6%99%82%E8%A8%98_%E4%B8%80%E5%8D%B7.pdf#page=38">《燕京岁时记》原页</a>摆在当中。方位、尺寸和样式有推想。条案前的桌椅照台词摆。两轴画按题材另绘，钟表的位置是我选的。<br>跟着马敬伯、王宝童听一遍　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=720">二门 12:00</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=731">天棚 12:11</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=764">鱼缸 12:44</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=839">字画 13:59</a></figcaption>
 </figure>
 
@@ -344,7 +345,7 @@ excerpt: 把《大八义》和《小八义》都翻到第三十三回。一本�
 
 * [第 9 页][deskpage]，梁忠领周顺去见岳父。[第 11 页][penpage]，周顺拿笔写退婚文约。下一回换成梁滚领他去花园，[第 15 页][gardenpage]又进了书房。[两段摆设逐项对照]({{ '/research/kua-zhuzhai/books/' | relative_url }}#desks)。
 * [第 16 页][teapage]，第三回。“八扇围屏在中央”往下两行有“三人去请诸葛亮”。紧跟着点明是“一副对联”。上联几个字我没读通，下联的“斋庄中正”和接下来的“梁滚端来断魂汤”，跟[网页][xiao03]相同。这里写的是书房陈设，凭这八扇围屏，也不能把相声《暗八扇》安到这本书头上。
-* [第 161 页][winepage]，美人图下面接“座钟挂钟纸儿表”。网页作“坐钟”。马敬伯、王宝童的[《大全》本][ma]报完座钟、挂钟，中间还隔着带刻钟，接下来说的是“子儿表”。“纸”和“子”是不是一回事，我没拿准。
+* [第 161 页][winepage]，美人图下面接“座钟挂钟纸儿表”。网页作“坐钟”。马敬伯、王宝童的[《大全》本][ma]报完座钟、挂钟，中间还隔着带刻钟，接下来说的是[“子儿表”](#watch-word)。
 * [第 280 页][gepage]，葛家是“齐庄中正”，下一行“门挂虾须细帘栊”。[网页][xiao55]这儿作“暇须细廉栊”。
 * 李家的斗方据[第一百零三回的转录][xiao103]。我手上的扫描件，[第 584 页][xiaogap]翻过去已经是 586 页。这一处我没见到印页。
 
@@ -354,6 +355,22 @@ excerpt: 把《大八义》和《小八义》都翻到第三十三回。一本�
 {: #find-phrases }
 
 两本书的回数碰巧对上，方便咱们翻书。要知道这一碗断魂汤、一壶茶是什么时候写下来的，还得找当年的书页。
+</details>
+
+<details class="source-leaf" markdown="1" id="watch-word">
+  <summary>两本书都写“子儿表”，算几条证据？</summary>
+
+醉仙楼里印的是[“纸儿表”][winepage]。我想查查[马敬伯说的“子儿表”][ma]在别处怎么写，倒碰上两本书，连数目都一样。
+
+[1915 年印的《燕影剧》](https://upload.wikimedia.org/wikipedia/commons/7/78/NDL926009_燕影劇_part1.pdf#page=4)，第六十六段，一个人梦见自己刨出一窖元宝。揭开大蒲包，数完猫眼珍珠，接着数“三十三架自鸣钟，六十六个子儿表”。[1933 年李家瑞编的《北平俗曲略》](https://upload.wikimedia.org/wikipedia/commons/7/7b/NLC511-03010307-70159_北平俗曲略.pdf#page=1)也有这六十六个表。
+
+{% include kua-watches.html %}
+
+这回谁用了谁的本子，倒能说准。李家瑞在题下写了四个字，**据燕影剧**。两本书，只能算一条。
+
+原来一百多年前，唱数来宝的报完钟，也会接着报“子儿表”。可那人一觉醒来，伸手一摸，摸着个蝎子。咱们等的那位爸爸，照旧没来。
+
+单凭这个梦，我还不敢把醉仙楼里的“纸”改成“子”。
 </details>
 
 <details class="source-leaf" markdown="1" id="liu-notes">
