@@ -8,7 +8,7 @@ lookup:
   - [walk, 李翠, 阮英, 懒凳]
   - [inn, 醉仙楼, 酒保]
   - [same-road, 刘公案, 刘墉, 赵通, 徐五, 褡包, 子儿表, 瓦窖]
-  - [editions, 第三十三回, 中原书局, 祝家河]
+  - [editions, 第三十三回, 中原书局, 祝家河, 苗庆]
   - [two-prints, 永庆升平, 高杰, 宝文堂, 大达本]
   - [screen, 斋庄中正, 齐庄中正, 严肃整齐, 整齐严肃, 屏门]
   - [tiles, 瓦窑四潲, 瓦遥四梢, 瓦窑]
@@ -17,6 +17,8 @@ lookup:
   - [versions, 对读, 台本, 常宝方, 常宝堃]
   - [recordings, 录音, 长版, 短版]
   - [wolonggang, 卧龙岗]
+  - [xiao-ad, 观澜阁, 图书集成局, 1895]
+  - [shenbao, 少卿, 陈子贞, 华子元]
   - [wuhongtu, 五红图]
   - [pictures, 孙玉奎, 自找罪受, 大木钟]
   - [lineage, 钟子良, 恩绪, 陈涌泉]
@@ -35,7 +37,7 @@ cover_break: '《夸住宅》'
 deck: 《大八义》里有门口的懒凳，《小八义》里有屋里的钟表。巧了，都在第三十三回。再读一句，露了馅。
 layout: research
 editions: true
-last_modified_at: 2026-12-30 13:30:00 -0800
+last_modified_at: 2026-12-30 14:16:00 -0800
 title: 《夸住宅》是怎么拼起来的？
 date: 2026-12-12 12:00:00 -0800
 lang: zh-CN
@@ -291,9 +293,23 @@ excerpt: 把《大八义》和《小八义》都翻到第三十三回。一本�
 <details class="source-leaf" markdown="1" id="editions">
   <summary>两个第三十三回，指的是哪两本书？</summary>
 
-这里的回数跟着[四十一回的《大八义》][dabook]和[一百零五回的《小八义》][xiaobook]走。祝家河在[这一本的第三十三回][da33]。换一本同名的书，未必找得到同一段。
+这里的回数跟着[四十一回的《大八义》][dabook]和[一百零五回的《小八义》][xiaobook]走。要是我只说“《大八义》第三十三回，苗庆喝酒那段”，您还真能翻错。
 
-譬如[上海中原书局本卷首的序][daserial]署“中華民國紀元仲秋”。翻到[第三回正文][daprint]，金公子要进京献宝，母子俩商量的是宝珠搁在哪儿。翻到[下一页][danext]已经是第四回。今读本里李翠在万顺老店挑房的那几句，不能拿这篇序去定年。
+<figure class="edition-pair">
+  <a href="https://zh.wikisource.org/zh-hans/大八義/33">
+    <small>四十一回本 · 三十三回</small>
+    <strong>苗庆由此往西，<br>看见街北有一个酒铺</strong>
+    <small>到祝家河找懒凳 ↗</small>
+  </a>
+  <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=9">
+    <small>中原书局本 · 三十三回</small>
+    <strong>苗庆自己独吃酒，<br>只听房上胡哨声</strong>
+    <small>看第三册原页 ↗</small>
+  </a>
+  <figcaption>四十一回本里，苗庆在祝家河找酒铺。中原书局本里，他在家等师兄。两人打了个赌，看师兄能不能在三天之内偷走一条裤子。<a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=10">翻一页看师兄怎么进屋</a>。</figcaption>
+</figure>
+
+[中原书局本的序][daserial]署“中華民國紀元仲秋”。再看[第三回][daprint]，金公子要进京献宝，母子俩商量的是宝珠搁在哪儿。[下一页][danext]已经是第四回。李翠在万顺老店挑房的那几句，也不能拿这篇序去定年。
 
 《小八义》我把[网页][xiao33]跟[昆仑出版社 2001 年本][xiaocip]对过几处。
 

@@ -35,7 +35,8 @@
 .chron .entry strong { display:block; }
 .research .chron figcaption { margin-top:1em; border-top:1px solid #c9c5b8; padding-top:.8em; }
 .research .edition-pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-.research .edition-pair>a { display:block; text-decoration:none; background:#f8f6ef; padding:14px; color:var(--ink); border-top:2px solid var(--pine); }
+.research .edition-pair>a { display:flex; flex-direction:column; text-decoration:none; background:#f8f6ef; padding:14px; color:var(--ink); border-top:2px solid var(--pine); }
+.research .edition-pair small:last-child { margin-top:auto; }
 .research .edition-pair strong { font:700 1.07em/1.6 var(--song); display:block; margin:.6em 0; }
 .research .edition-pair small { display:block; color:var(--pine); font-size:.86rem; line-height:1.65; }
 .research .edition-pair>a:hover small { text-decoration:underline; }
@@ -57,6 +58,9 @@
   .research .edition-pair strong { font-size:.96em; }
 }
 .research .source-leaf { margin:1.35em 0; }
+@media(max-width:374px) {
+  .research .edition-pair { grid-template-columns:1fr; }
+}
 .research .source-leaf[open] summary { margin-bottom:.85em; }
 #baohexuan .leaf span { left:22.8%; top:70.9%; width:4.1%; height:10.1%; }
 /* Compare the stage routines by column. The shared rows span both witnesses. */
