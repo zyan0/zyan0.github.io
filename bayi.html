@@ -1,0 +1,82 @@
+---
+layout: default
+title: 两部《八义》的版本与馆藏
+description: 《夸住宅》用本附表。比对两种回数，翻看中原书局本第三十三回和第四十八回，查 11 家机构的 17 条古籍普查著录。
+permalink: /research/kua-zhuzhai/books/
+lang: zh-CN
+categories: [research]
+image: /assets/research/kua-zhuzhai/da33.jpg
+---
+{% assign essay = '/research/kua-zhuzhai/' | relative_url %}
+{% assign files = '/assets/research/kua-zhuzhai/' | relative_url %}
+{% assign big = site.data.bayi | where: "book", "大八義" %}
+{% assign small = site.data.bayi | where: "book", "小八義" %}
+<link rel="stylesheet" href="{{ files }}books.css?v=1">
+<script defer src="{{ files }}books.js?v=1"></script>
+<article class="sources rail">
+  <div class="intro">
+    <a class="back" href="{{ essay }}#editions">← 《夸住宅》是怎么拼起来的？</a>
+    <h1>两部《八义》的版本与馆藏</h1>
+    <p>《大八义》有几回？我读的那本，四十一回。换一本，正集五十六回。再拿两本《小八义》来对，巧了，也差十五回。</p>
+    <figure class="lengths">
+      <div>
+        <h2>《大八义》</h2>
+        <a href="https://zh.wikisource.org/zh-hans/大八義"><span>正文所用 ↗</span><i style="--chapters:41"></i><b>41 回</b></a>
+        <a href="#b-110000-0101-0051795"><span>1899 年本 ↓</span><i style="--chapters:56"></i><b>56 回</b></a>
+      </div>
+      <div>
+        <h2>《小八义》</h2>
+        <a href="https://zh.wikisource.org/zh-hans/小八義"><span>正文所用 ↗</span><i style="--chapters:105"></i><b>105 回</b></a>
+        <a href="#b-330000-1710-0007272"><span>1895 年本 ↓</span><i style="--chapters:120"></i><b>120 回</b></a>
+      </div>
+      <figcaption>点蓝条看正文采用的目录，点灰条查清末印本。1899 年仓海山房本只计正集，另有四十四回续集。</figcaption>
+    </figure>
+    <h2>往后翻十五回，能找到那座宅子吗？</h2>
+    <p>四十一回本<a href="https://zh.wikisource.org/zh-hans/大八義/33">第三十三回</a>，苗庆在祝家河看见了广亮大门和两条懒凳。我没见到仓海山房本的书页，另找了一部<a href="https://upload.wikimedia.org/wikipedia/commons/c/cd/NCL-004758338_繡像正續英雄大八義_v.1.pdf#page=7">中原书局本</a>，正集也有五十六回。先按原回数找，再加十五试试。</p>
+    <figure class="find-page">
+      <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=9">
+        <span><img src="{{ files }}da33.jpg" width="478" height="286" alt="中原书局本第三册，第三十三回起首。"></span>
+        <strong>第三十三回 ↗</strong>
+        苗庆在家喝酒，听见房顶上有人打胡哨。
+      </a>
+      <a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NCL-004758341_繡像正續英雄大八義_v.4.pdf#page=9">
+        <span><img src="{{ files }}da48.jpg" width="478" height="286" alt="中原书局本第四册，第四十八回起首。"></span>
+        <strong>第四十八回 ↗</strong>
+        换成了孙玉凤。翻到下一页，第四十九回就开了头。
+      </a>
+      <figcaption>框线标出回数。两回都没走到祝家河。<a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NCL-004758341_繡像正續英雄大八義_v.4.pdf#page=10">翻到下一页 ↗</a></figcaption>
+    </figure>
+    <p>《小八义》也得小心。<a href="https://upload.wikimedia.org/wikipedia/commons/1/1e/Shenbao_1895-07-11.pdf#page=1">1895 年 7 月 11 日《申报》</a>说观澜阁主人请图书集成局用“新铅字排印”。<a href="#b-330000-1710-0007272">同年三条馆藏记录</a>都写上海观澜阁书局，版别一栏却都填了石印本。要看卷首、版心和正文才能进一步核对。醉仙楼里那串钟表，暂且只按<a href="https://upload.wikimedia.org/wikipedia/commons/0/0f/SSID-12697775_小八義.pdf#page=149">手上读到的印页</a>来引。</p>
+  </div>
+  <section class="holdings" aria-labelledby="holdings-title" id="holdings">
+    <div class="catalog-top">
+      <h2 id="holdings-title">古籍普查著录</h2>
+      <a href="{{ files }}bayi.csv" download="两部八义-古籍普查.csv">下载全部 CSV ↓</a>
+    </div>
+    <p>一条记录对应一个普查编号。同版书可以有好几条。书名、版别、馆名和存卷照原著录保留，未标明具体年份的排在最后。</p>
+    <div class="tools" hidden>
+      <div role="group" aria-label="按书名筛选">
+        <button type="button" data-book="" aria-pressed="true">全部 {{ site.data.bayi | size }}</button>
+        <button type="button" data-book="大八義" aria-pressed="false">大八义 {{ big.size }}</button>
+        <button type="button" data-book="小八義" aria-pressed="false">小八义 {{ small.size }}</button>
+      </div>
+      <input type="search" aria-label="在著录中查年份、馆名、版别或编号" placeholder="搜年份、馆名、版别或编号" autocomplete="off">
+    </div>
+    <p class="counter" role="status" hidden></p>
+    <div class="records">
+      {% for book in site.data.bayi %}
+        <div class="entry" data-title="{{ book.book }}" id="b-{{ book.id }}">
+          <div class="when"><b>{{ book.year | default: '未详' }}</b><small>{{ book.size }}</small></div>
+          <div class="imprint">
+            <h3>{{ book.title }}</h3>
+            <p>{% if book.credit and book.credit != '（□）□□撰' %}{{ book.credit }}　{% endif %}{{ book.edition }}{% if book.parts %} · {{ book.parts }}{% endif %}{% if book.section %} · {{ book.section | split: "/" | last }}{% endif %}</p>
+          </div>
+          <div class="shelf"><b>{{ book.library }}</b><span>索书号 {{ book.shelf }}</span><a href="#b-{{ book.id }}" aria-label="定位到普查编号 {{ book.id }}">{{ book.id }}</a></div>
+        </div>
+      {% endfor %}
+    </div>
+    <div class="clear-filter" hidden>没有找到匹配的著录。<button type="button">清除筛选</button></div>
+    <p class="basis">2026 年 12 月 30 日，查<a href="https://www.nlc.cn/pcab/zhgjsmsjk/">中国国家图书馆「全国古籍普查登记基本数据库」</a>，选馆外用户、高级检索，在“题名著者”栏分查“大八義”和“小八義”。共 {{ site.data.bayi | size }} 条，涉及 {{ site.data.bayi | map: 'library' | uniq | size }} 家收藏单位。表中不列只用别名著录的书。书目能证明馆藏情况，具体唱词还须逐页比读。</p>
+    <a class="back" href="{{ essay }}#editions">← 回到《夸住宅》的用本说明</a>
+  </section>
+</article>

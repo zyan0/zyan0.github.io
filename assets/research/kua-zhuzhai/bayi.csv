@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+﻿题名著者检索词,普查编号,索书号,题名著者,版本,馆藏单位,册数,存卷注记,分类,来源,访问日期,按题名著者复查
+{% for r in site.data.bayi -%}
+{{ r.book }},{{ r.id }},{{ r.shelf }},{{ r.title }}{% if r.credit %} {{ r.credit }}{% endif %},{{ r.edition }},{{ r.library }},{{ r.size }},{{ r.parts }},{{ r.section }},中国国家图书馆 全国古籍普查登记基本数据库,2026-12-30,{% if r.book == "小八義" %}http://202.96.31.78/xlsworkbench/publish?advancedConditionString=%5B%7B%22conditionValue%22%3A%22YU%22%2C%22queryValue%22%3A%22%E5%B0%8F%E5%85%AB%E7%BE%A9%22%2C%22queryConditionField%22%3A%22TIMING%22%7D%5D&orderProperty=PU_CHA_BIAN_HAO&orderWay=asc{% else %}http://202.96.31.78/xlsworkbench/publish?advancedConditionString=%5B%7B%22conditionValue%22%3A%22YU%22%2C%22queryValue%22%3A%22%E5%A4%A7%E5%85%AB%E7%BE%A9%22%2C%22queryConditionField%22%3A%22TIMING%22%7D%5D&orderProperty=PU_CHA_BIAN_HAO&orderWay=asc{% endif %}
+{% endfor -%}
