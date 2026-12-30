@@ -1,23 +1,33 @@
 ---
 layout: default
 title: 两部《八义》的版本与馆藏
-description: 《夸住宅》用本附表。比对两种回数，翻看中原书局本第三十三回和第四十八回，查 11 家机构的 17 条古籍普查著录。
+description: 《夸住宅》用本附表。对照周顺去过的两间书房，在两部书的一百四十六回里查词，查 11 家机构的 17 条古籍普查著录。
 permalink: /research/kua-zhuzhai/books/
 lang: zh-CN
 categories: [research]
 image: /assets/research/kua-zhuzhai/da33.jpg
+terms:
+  - [屏門, 屏门]
+  - [懶凳, 懒凳]
+  - [廣亮大門, 广亮大门]
+  - [齊莊中正, 齐庄中正]
+  - [齋莊中正, 斋庄中正]
+  - [整齊嚴肅, 整齐严肃]
+  - [文房四寶, 文房四宝]
+  - [掛鐘, 挂钟]
 ---
 {% assign essay = '/research/kua-zhuzhai/' | relative_url %}
 {% assign files = '/assets/research/kua-zhuzhai/' | relative_url %}
 {% assign big = site.data.bayi | where: "book", "大八義" %}
 {% assign small = site.data.bayi | where: "book", "小八義" %}
-<link rel="stylesheet" href="{{ files }}books.css?v=1">
-<script defer src="{{ files }}books.js?v=1"></script>
+<link rel="stylesheet" href="{{ files }}books.css?v=2">
+<script defer src="{{ files }}books.js?v=2"></script>
 <article class="sources rail">
   <div class="intro">
     <a class="back" href="{{ essay }}#editions">← 《夸住宅》是怎么拼起来的？</a>
     <h1>两部《八义》的版本与馆藏</h1>
-    <p>《大八义》有几回？我读的那本，四十一回。换一本，正集五十六回。再拿两本《小八义》来对，巧了，也差十五回。</p>
+    <nav class="within" aria-label="用本附表目录"><a href="#lengths">对回数</a><a href="#desks">看书房</a><a href="#phrases">逐回查词</a><a href="#holdings">查馆藏</a></nav>
+    <p id="lengths">《大八义》有几回？我读的那本，四十一回。换一本，正集五十六回。再拿两本《小八义》来对，巧了，也差十五回。</p>
     <figure class="lengths">
       <div>
         <h2>《大八义》</h2>
@@ -46,7 +56,9 @@ image: /assets/research/kua-zhuzhai/da33.jpg
       </a>
       <figcaption>框线标出回数。两回都没走到祝家河。<a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NCL-004758341_繡像正續英雄大八義_v.4.pdf#page=10">翻到下一页 ↗</a></figcaption>
     </figure>
+    <p>倒是从第三十三回往前翻两页，又看见了广梁大门、影壁，还有四个人坐在门洞里。这回是人家来找苗庆。<a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=7">再往下读半页</a>，苗庆一出来，来人赶紧转过身去，假装看影壁上的砖刻，好让苗庆瞧不见他的脸。</p>
     <p>《小八义》也得小心。<a href="https://upload.wikimedia.org/wikipedia/commons/1/1e/Shenbao_1895-07-11.pdf#page=1">1895 年 7 月 11 日《申报》</a>说观澜阁主人请图书集成局用“新铅字排印”。<a href="#b-330000-1710-0007272">同年三条馆藏记录</a>都写上海观澜阁书局，版别一栏却都填了石印本。要看卷首、版心和正文才能进一步核对。醉仙楼里那串钟表，暂且只按<a href="https://upload.wikimedia.org/wikipedia/commons/0/0f/SSID-12697775_小八義.pdf#page=149">手上读到的印页</a>来引。</p>
+    {% include kua-concordance.html %}
   </div>
   <section class="holdings" aria-labelledby="holdings-title" id="holdings">
     <div class="catalog-top">

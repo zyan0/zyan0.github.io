@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+﻿{%- assign data = site.data.bayi_chapters -%}
+{% for pair in data.first %}{{ pair[0] }}{% unless forloop.last %},{% endunless %}{% endfor %}
+{% for row in data -%}
+{% for pair in row %}{{ pair[1] }}{% unless forloop.last %},{% endunless %}{% endfor %}
+{% endfor -%}

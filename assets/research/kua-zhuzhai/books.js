@@ -1,4 +1,18 @@
 (() => {
+  const chart = document.querySelector('.index-terms');
+  const picker = chart.querySelector('[role="group"]');
+  const terms = [...picker.querySelectorAll('button')];
+  const plots = [...chart.querySelectorAll('.query')];
+  function choose(which) {
+    plots.forEach((plot, i) => {
+      plot.hidden = i !== which;
+      terms[i].setAttribute('aria-pressed', String(i === which));
+    });
+  }
+  terms.forEach((term, i) => term.addEventListener('click', () => choose(i)));
+  choose(0);
+  picker.hidden = false;
+
   const section = document.querySelector('.sources .holdings');
   const tools = section.querySelector('.tools');
   const input = tools.querySelector('input');

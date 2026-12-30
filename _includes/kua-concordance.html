@@ -1,0 +1,86 @@
+{% assign print = 'https://upload.wikimedia.org/wikipedia/commons/0/0f/SSID-12697775_小八義.pdf#page=' %}
+<section class="study-rooms" aria-labelledby="desks">
+  <h2 id="desks">换了书房，摆设换了吗？</h2>
+  <p>先是梁忠领周顺去见岳父。后来，梁滚带他<a href="{{ print }}30">进了花园</a>。换了个地方，连瓶子里插的东西都没换。挑八样，照书里出现的顺序排好。</p>
+  <figure>
+    <table>
+      <thead><tr><th scope="col">摆设</th><th scope="col"><a href="{{ print }}25">第二回 · 第 9 页 ↗</a></th><th scope="col"><a href="{{ print }}31">第三回 · 第 16 页 ↗</a></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">天棚</th><td>纸糊，像雪景</td><td>纸糊，像雪洞</td></tr>
+        <tr><th scope="row">方砖</th><td>满地铺平</td><td>铺得光亮</td></tr>
+        <tr><th scope="row">茶盘</th><td>茶碗、暖茶钟</td><td>茶碗、暖茶缸</td></tr>
+        <tr><th scope="row">文房四宝</th><td>压着书册</td><td>和书柬摆在一起</td></tr>
+        <tr><th scope="row">穿衣镜</th><td>三尺多高</td><td>三尺</td></tr>
+        <tr><th scope="row">插瓶</th><td>分在两旁</td><td>一对，分在两旁</td></tr>
+        <tr><th scope="row">孔雀尾</th><td>插在金瓶里</td><td>插在金瓶里</td></tr>
+        <tr><th scope="row">屏风</th><td>二尺多高八扇屏</td><td>八扇围屏在中央</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">后来呢？</th><td><a href="{{ print }}26">拿笔写退婚文约 ↗</a></td><td><a href="{{ print }}31">梁滚端来断魂汤 ↗</a></td></tr></tfoot>
+    </table>
+    <figcaption>据昆仑出版社 2001 年本摘述。两段中间还穿插了椅子、条桌、书和乐器等。点页码看原文。</figcaption>
+  </figure>
+  <p>两间书房都照这套次序摆了一遍。到<a href="{{ print }}149">第三十三回</a>，穿衣镜和文房四宝又一起出现了。这回穿衣镜跑到了文房四宝前头，人也坐到了酒楼里。</p>
+  <a class="back" href="{{ essay }}#tea">← 回到断魂汤那一段</a>
+</section>
+<section class="concordance" aria-labelledby="phrases">
+  <h2 id="phrases">搜到两处“屏门”，几处真是门？</h2>
+  <p>在《小八义》里搜“屏门”，能翻到第四十三回、第五十五回。先看第一处。</p>
+  <div class="split-line">
+    <a href="https://zh.wikisource.org/zh-hans/小八義/043"><small>第四十三回 ↗</small>对着郑翠<mark>屏门</mark>眉打来</a>
+    <a href="https://zh.wikisource.org/zh-hans/小八義/055"><small>第五十五回 ↗</small>四扇<mark>屏门</mark>油翠绿</a>
+  </div>
+  <p>郑翠屏是人名。妖僧的珠子直冲她脸上打来。两处挨着写的“屏门”，只剩葛家那一处真是门。</p>
+  <figure class="index-terms">
+    <div role="group" aria-label="查两本书里的字句" hidden>
+      {% for term in page.terms %}<button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ term[1] }}</button>{% endfor %}
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      {% assign names = '大八義,小八義' | split: ',' %}
+      {% for term in page.terms %}
+      <section class="query">
+        <h3>查“{{ term[1] }}”</h3>
+        {% for name in names %}
+          {% assign chapters = site.data.bayi_chapters | where: "書名", name %}
+          {% assign total = 0 %}{% assign n = 0 %}
+          {%- capture marks -%}
+            {%- for ch in chapters -%}
+              {%- assign count = ch[term.first] | plus: 0 -%}
+              {%- if count > 0 -%}
+                {%- assign total = total | plus: count -%}
+                {%- assign n = n | plus: 1 -%}
+                <i style="--index:{{ ch['回'] }}"></i>
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          <div class="book-strip">
+            <div><b>{{ name | replace: '義','义' }}</b><small>{{ chapters.size }} 回中，{{ n }} 回出现，合计 {{ total }} 次</small></div>
+            <div class="track" aria-hidden="true" style="--size:{{ chapters.size }}">{{ marks | strip }}</div>
+            {% if total > 0 %}<div class="locations">
+              {%- for ch in chapters -%}
+                {%- assign count = ch[term.first] | plus: 0 -%}
+                {%- if count > 0 -%}
+                  <a href="{{ ch['連結'] }}&amp;variant=zh-hans" aria-label="{{ name | replace: '義','义' }}第 {{ ch['回'] }} 回，{{ count }} 次">第 {{ ch['回'] }} 回{% if count > 1 %} × {{ count }}{% endif %}</a>
+                {%- endif -%}
+              {%- endfor -%}
+            </div>{% endif %}
+          </div>
+        {% endfor %}
+        <p>{% case term.first %}
+          {% when '屏門' %}图里保留了郑翠屏这一次。搜的是相邻的字。要知道它们是不是一个词，还得接着读。
+          {% when '懶凳' %}八主贤王府、丁银龙住的店、祝家河、葛家，四处都有。王府说到懒凳，接着写当差的人站着。祝家河的仆人坐在凳子上。
+          {% when '廣亮大門' %}《大八义》第三十三回，苗庆头一回瞧见大门，往西去了酒铺。第二回提到大门，苗庆已经进了庄。这回才看见“四方阵”那块匾。
+          {% when '齊莊中正' %}葛家的屏门、李家的斗方，开头都写“齐”。换成“斋”再查查。
+          {% when '齋莊中正' %}这一回的“斋庄中正”在下联。葛家屏门上那个读音相同的字，转录用“齐”。
+          {% when '整齊嚴肅' %}两处都在开门以前读到。换成相声里的“严肃整齐”，这两份转录里就都找不到了。
+          {% when '文房四寶' %}《小八义》第二回连用两次。头一回周顺往桌上看，第二回他开口叫人拿笔墨。
+          {% when '掛鐘' %}醉仙楼这句，网页作“坐钟挂钟纸儿表”。昆仑本作“座钟挂钟纸儿表”。算字数之前得先挑好本子。
+        {% endcase %}</p>
+      </section>
+      {% endfor %}
+    </div>
+    <figcaption>一格一回，从左往右。蓝格表示有这串字，点下方回数看对应版本，× 表示同回出现的次数。</figcaption>
+  </figure>
+  <p class="method">据维基文库的<a href="https://zh.wikisource.org/zh-hans/大八義">《大八义》</a>和<a href="https://zh.wikisource.org/zh-hans/小八義">《小八义》</a>。只取每回正文，去掉排版标签、注释和空白，保留标点，按繁体原字连续查找，图上用简体标示。“齐”和“斋”分开计。数字只适用于这两份转录。</p>
+  <p class="method"><a href="{{ files }}chapters.csv" download="两部八义-逐回查词.csv">下载 146 回的 22 组字词计数和原文版本号 ↓</a></p>
+  <a class="back" href="{{ essay }}#editions">← 回到用本说明</a>
+</section>
