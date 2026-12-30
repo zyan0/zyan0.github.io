@@ -9,7 +9,12 @@ layout: default
       {% include byline.html entry=feature featured=true %}
       <h1><a class="spread" href="{{ feature.url | relative_url }}">{% if feature.cover_break %}<span>{{ feature.cover_break | escape }}</span>{{ feature.title | remove_first: feature.cover_break | escape }}{% else %}{{ feature.title | escape }}{% endif %}</a></h1>
       <p>{{ feature.deck | default: feature.excerpt | strip_html | strip | truncate: 78 }}</p>
-      <span class="read-on" aria-hidden="true">阅读全文 {% include arrow.html %}</span>
+      <div class="cover-actions">
+        <span class="read-on" aria-hidden="true">阅读全文 {% include arrow.html %}</span>
+        {% if feature.exhibits %}{% assign first = feature.exhibits | first %}
+        <a class="first-look" href="{{ feature.url | relative_url }}#{{ first.at }}">{% include exhibit-icon.html icon=first.icon %}{{ first.label | escape }}</a>
+        {% endif %}
+      </div>
     </div>
     {% if feature.plate %}<img class="plate-art cover-art" src="{{ '/assets/covers/' | append: feature.plate | append: '.webp' | relative_url }}" alt="" width="1600" height="901" fetchpriority="high"
         {% if feature.plate == 'court' %}srcset="{{ '/assets/covers/court-small.webp' | relative_url }} 896w, {{ '/assets/covers/court.webp' | relative_url }} 1600w" sizes="(max-width: 760px) 96vw, (max-width: 1200px) 58vw, 696px"{% endif %}>{% endif %}

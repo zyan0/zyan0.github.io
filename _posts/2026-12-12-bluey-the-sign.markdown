@@ -1,6 +1,19 @@
 ---
 topic: 动画
 plate: horse
+finding: 《淮南子》里的老人反问了三回。农夫多答的那一声 We’ll see，能在英文流传的故事里找到。
+artifact: bluey/huainanzi-18-6b.jpg
+facsimile: { width: 1384, height: 2424, view: "463 1550 908 537", x: 1028, y: 1642, w: 88, h: 356 }
+lookup:
+  - [farmer, 塞翁失马, 淮南子, 塞翁]
+  - [note14, 注14, 瓦茨]
+  - [versions, 马茨, 苏勒]
+  - [sources, 访谈, 布鲁姆]
+exhibits:
+  - { label: 读《淮南子》书影, at: farmer, icon: book }
+  - { label: 找第 14 条注, at: note14, icon: note }
+  - { label: 对读六个文本, at: versions, icon: compare }
+  - { label: 听编剧访谈, at: sources, icon: sound }
 layout: research
 farmer: true
 title: 《布鲁伊》里的农夫，真是塞翁吗？

@@ -10,6 +10,22 @@ sitemap: false
     "topic": {{ p.topic | default: '随笔' | jsonify }},
     "alternate": {{ p.short_title | default: '' | jsonify }},
     "date": {{ p.date | date: '%Y.%m.%d' | jsonify }},
+    {% if p.exhibits %}
+    "exhibits": {{ p.exhibits | jsonify }},
+    "lookup": {{ p.lookup | jsonify }},
+    {% comment %}
+      Keep the full text once. For each published anchor, a short piece of the
+      following prose locates it in the normalized text, including nested notes.
+    {% endcomment %}
+    "anchors": [
+      {%- assign parts = p.content | split: ' id="' -%}
+      {%- for part in parts offset:1 -%}
+        {%- assign name = part | split: '"' | first -%}
+        {%- capture fragment -%}<span id="{{ part }}>{%- endcapture -%}
+        [{{ name | jsonify }},{{ fragment | strip_html | normalize_whitespace | slice: 0, 26 | jsonify }}]{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+    {% endif %}
     "body": {{ p.content | strip_html | normalize_whitespace | jsonify }}
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}

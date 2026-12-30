@@ -8,21 +8,56 @@ function prepareSearch(dialog) {
   const lower = text => text.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
   const clean = text => text.replace(/&amp;/g, '&').replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  // When a name appears throughout an essay, prefer the source note devoted
+  // to it. Other queries go to the nearest named passage, including details.
+  function prepare(entry) {
+    const body = clean(entry.body);
+    const prose = lower(body);
+    const aliases = entry.url.split('/').filter(Boolean).pop().replace(/\.html$/, '').replace(/-/g, ' ');
+    const featured = new Map();
+    for (const [id,...keys] of entry.lookup || []) {
+      keys.forEach(key => featured.set(lower(String(key)), id));
+    }
+    for (const {at,label} of entry.exhibits || []) featured.set(lower(label), at);
+    const index = lower([entry.title,entry.alternate,aliases,entry.topic,entry.date,body].join(' '));
+    const sections = [];
+    let last = 0, container;
+    for (const [id, phrase] of entry.anchors || []) {
+      if (!phrase) { container = id; continue; }
+      const start = body.indexOf(clean(phrase), last);
+      if (start < 0) continue;
+      sections.push({ start, id:container || id });
+      last = start;
+      container = null;
+    }
+    return { ...entry, body, prose, featured, index, sections };
+  }
   function render() {
     if (!articles) return;
     const query = lower(field.value.trim());
-    const hits = articles.filter(a => a.index.includes(query));
+    const key = query.replace(/^[《「]|[》」]$/g, '');
+    const hits = articles.filter(a => a.index.includes(query) || a.featured.has(key));
     status.textContent = !query ? '全部文章' : hits.length ? '找到 ' + hits.length + ' 篇文章' : '没找到相符的文章，试试别的词。';
     results.replaceChildren();
     for (const a of hits) {
       const link = document.createElement('a');
       const meta = document.createElement('small');
       const title = document.createElement('b');
+      let index = a.prose.indexOf(query);
+      const preferred = a.featured.get(key);
+      const section = preferred ? a.sections.find(item => item.id === preferred) :
+        a.sections.filter(item => item.start <= index).pop();
+      if (preferred && section) {
+        const located = a.prose.indexOf(query, section.start);
+        if (located >= 0) index = located;
+      }
       link.href = a.url;
-      meta.textContent = a.topic + '　' + a.date;
+      const at = preferred || (query && !lower(a.title).includes(query) && section?.id);
+      if (at) link.hash = encodeURIComponent(at);
+      const part = a.exhibits?.find(item => item.at === at);
+      meta.textContent = a.topic + '　' + a.date + (part ? '　·　' + part.label : '');
       title.textContent = a.title;
       link.append(meta, title);
-      const index = lower(a.body).indexOf(query);
       if (query && index !== -1) {
         const note = document.createElement('span');
         const match = document.createElement('mark');
@@ -32,7 +67,7 @@ function prepareSearch(dialog) {
           match, a.body.slice(end, end + 35) + (end + 35 < a.body.length ? '…' : ''));
         link.append(note);
         // Let supporting browsers take the reader directly to a matching passage.
-        if (!lower(a.title).includes(query) && query.length < 90 && 'fragmentDirective' in document) {
+        if (!at && !lower(a.title).includes(query) && query.length < 90 && 'fragmentDirective' in document) {
           link.hash = ':~:text=' + encodeURIComponent(match.textContent).replace(/-/g, '%2D');
         }
       }
@@ -49,11 +84,7 @@ function prepareSearch(dialog) {
     try {
       const response = await fetch(dialog.dataset.index);
       if (!response.ok) throw new Error();
-      articles = (await response.json()).map(a => {
-        const body = clean(a.body);
-        const aliases = a.url.split('/').filter(Boolean).pop().replace(/\.html$/, '').replace(/-/g, ' ');
-        return { ...a, body, index: lower([a.title, a.alternate, aliases, a.topic, a.date, body].join(' ')) };
-      });
+      articles = (await response.json()).map(prepare);
       render();
     } catch {
       status.textContent = '暂时无法载入文章，请从归档浏览。';
@@ -106,7 +137,9 @@ function makeContents(nav) {
   function switchLayout() { details.open = wide.matches; }
   switchLayout();
   wide.addEventListener('change', switchLayout);
-  list.addEventListener('click', () => { if (!wide.matches) details.open = false; });
+  nav.addEventListener('click', event => {
+    if (event.target.closest('a') && !wide.matches) details.open = false;
+  });
   let selected = -1, pending = false;
   function track() {
     pending = false;

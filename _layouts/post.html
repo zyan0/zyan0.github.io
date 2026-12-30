@@ -17,6 +17,13 @@ layout: default
       <details>
         <summary>{% if page.lang == 'en' %}Contents{% else %}文章目录{% endif %}</summary>
         <ol></ol>
+        {% if page.exhibits %}
+        <ul class="quick-links" aria-label="图解与原件">
+          {% for part in page.exhibits %}
+          <li><a href="#{{ part.at }}">{% include exhibit-icon.html icon=part.icon %}{{ part.label | escape }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
         <a href="#top">{% if page.lang == 'en' %}Back to top{% else %}回到篇首{% endif %} ↑</a>
       </details>
     </nav>
@@ -24,7 +31,8 @@ layout: default
   </div>
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
   <nav class="afterword" aria-label="继续阅读" lang="zh-CN">
-    <a href="{{ '/archive/' | relative_url }}">← 全部文章</a>
+    {% if page.exhibits %}<a href="{{ '/research/' | relative_url }}">← 研究目录</a>{% endif %}
+    <a href="{{ '/archive/' | relative_url }}">{% unless page.exhibits %}← {% endunless %}全部文章</a>
     <a href="#top">回到篇首 ↑</a>
   </nav>
 </article>

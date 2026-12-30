@@ -1,6 +1,7 @@
 import * as T from './lib/three.module.min.js';
 import { OrbitControls } from './lib/OrbitControls.js';
-import { buildHouse, buildAwning } from './architecture.js';
+import { buildHouse, buildAwning } from './architecture.js?v=3';
+import { buildParlour } from './parlour.js?v=1';
 import { addGarden } from './garden.js?v=2';
 
 export function createViewer(stage,names,embedded,failed,jump) {
@@ -47,11 +48,11 @@ export function createViewer(stage,names,embedded,failed,jump) {
     canvas.addEventListener('touchstart',()=>{controls.enableZoom=true;},{passive:true});
     canvas.addEventListener('touchend',()=>{controls.enableZoom=false;},{passive:true});
   }
-  let view, pins=[], frame=0, lost=false;
+  let room, active=scene, view, pins=[], frame=0, lost=false;
   function paint() {
     frame=0;
     if (!view || lost) return;
-    renderer.render(scene,camera);
+    renderer.render(active,camera);
     const used=[];
     for(const [point,tag] of pins){
       const q=point.clone().project(camera);
@@ -91,7 +92,15 @@ export function createViewer(stage,names,embedded,failed,jump) {
   });
   function show(next,awning,labels){
     view=next;
-    if(canopy.visible!==awning || !s.map){
+    const indoors=view[0]==='屋里';
+    if(indoors && !room) room=buildParlour();
+    const world=indoors?room:scene;
+    controls.minAzimuthAngle=indoors?-.69:-Infinity;
+    controls.maxAzimuthAngle=indoors ? .69 : Infinity;
+    controls.minPolarAngle=indoors ? .66 : 0;
+    controls.maxDistance=indoors?11:125;
+    if(active!==world || canopy.visible!==awning || !s.map){
+      active=world;
       canopy.visible=awning;
       renderer.shadowMap.needsUpdate=true;
     }

@@ -8,15 +8,16 @@
   {% feed_meta %}
   <link rel="icon" href="{{ '/assets/z.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=2">
-  <script defer src="{{ '/assets/journal.js' | relative_url }}?v=1"></script>
+  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=3">
+  <script defer src="{{ '/assets/journal.js' | relative_url }}?v=2"></script>
 </head>
 <body id="top">
   <a href="#main" class="skip" lang="zh-CN">跳至正文</a>
   <header class="masthead rail" lang="zh-CN">
-    <a class="brand" href="{{ '/' | relative_url }}" rel="author"><img width="33" height="33" src="{{ '/assets/z.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
+    <a class="brand" aria-label="{{ site.title | escape }} 首页" href="{{ '/' | relative_url }}" rel="author"><img width="33" height="33" src="{{ '/assets/z.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
     <nav aria-label="主导航">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>首页</a>
+      <a class="home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>首页</a>
+      <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% elsif page.categories contains 'research' %} aria-current="location"{% endif %}>研究</a>
       <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>归档</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>关于</a>
       <span class="nav-rule"></span>
@@ -38,7 +39,7 @@
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </nav>
   </footer>
-  <dialog id="search" aria-label="搜索文章" lang="zh-CN" data-index="{{ '/articles.json' | relative_url }}">
+  <dialog id="search" aria-label="搜索文章" lang="zh-CN" data-index="{{ '/articles.json' | relative_url }}?v=2">
     <div role="search">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5.5 5.5"/></svg>
       <input type="search" autocomplete="off" aria-label="搜索标题或正文" placeholder="搜索标题或正文" autofocus>

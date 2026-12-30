@@ -12,7 +12,7 @@ function random() {
   state = Math.imul(1664525, state) + 1013904223 >>> 0;
   return state / 4294967296;
 }
-function panel(w, h, draw) {
+export function panel(w, h, draw) {
   const canvas = document.createElement('canvas');
   canvas.width = w;
   canvas.height = h;
@@ -103,7 +103,7 @@ function brickPattern() {
 }
 
 // Share geometry and material across the whole compound, including tiled roofs.
-function workshop(parent) {
+export function workshop(parent) {
   const cube = new T.BoxGeometry(), post = new T.CylinderGeometry(1,1,1,10);
   const sphere = new T.SphereGeometry(1,14,9), flat = new T.PlaneGeometry();
   const solid = new T.MeshStandardMaterial({roughness: .91});

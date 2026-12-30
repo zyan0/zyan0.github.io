@@ -1,6 +1,17 @@
 ---
 topic: 植物
 plate: maple
+finding: 横滨的苗圃和美国农业部，用了一模一样的八个词写大盃的秋色。可美国人收到树苗的时候，才三月。
+artifact: osakazuki/cat-40.jpg
+facsimile: { width: 1547, height: 2220, view: "137 1200 1060 631", x: 185, y: 1496, w: 198, h: 48 }
+lookup:
+  - [name, 大阪, 酒杯, 断词]
+  - [atlas, 目录, 横滨, 引种簿, 98116]
+exhibits:
+  - { label: 翻横滨苗圃目录, at: atlas, icon: book }
+  - { label: 拆开 Osakazuki, at: name, icon: note }
+  - { label: 看第七号枫叶, at: 第七号有两片叶子, icon: leaf }
+  - { label: 比两批树, at: 同一个名字两样树, icon: compare }
 layout: research
 title: 一百年前的日本枫「大盃」，和今天买到的一样吗？
 date: 2026-12-12 20:44:00 -0800
@@ -28,7 +39,7 @@ excerpt: Osakazuki 跟大阪有什么关系？把这串字母换个地方断开�
 
 我盯着那串字母看了一会儿。头五个字母，确实正好拼成 Osaka。可要是把它们全给了大阪，酒杯就没了。
 
-<figure class="word-cut">
+<figure class="word-cut" id="name">
   <div class="split" aria-label="容易误读成大阪。把 Ōsaka 和 zuki 分开。">
     <small>容易误读</small>
     <span lang="ja-Latn">Ō<mark>saka</mark><i></i>zuki</span>
