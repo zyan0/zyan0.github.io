@@ -202,3 +202,33 @@ html:lang(en) .watch-history :is(td,th) { overflow-wrap:anywhere; }
 .watch-spade mark { color:#472f00; background:#ffe9a7; border-radius:3px; }
 .watch-spade b { color:var(--blue); font-weight:700; }
 .research .watch-spade figcaption { margin:.6em auto 0; text-align:left; }
+
+/* Two leaves at five columns of ten characters per side. */
+.research .watch-fit[hidden] { display:none; }
+.research .watch-fit {
+  --record:#2b63c7; --borrowed:#7b8fa9; --watch:#d27a08;
+  max-width:466px; margin:1.4em auto; font-family:var(--sans); font-variant-numeric:tabular-nums;
+}
+.research .watch-fit figcaption { text-align:center; font-size:14px; font-weight:600; color:var(--ink); }
+.fit-choices { display:flex; padding:4px; border-radius:11px; margin:10px 0 20px; background:var(--paper); }
+.fit-choices button {
+  flex:1; padding:4px 1px; border:0; border-radius:8px; min-height:42px; font:550 clamp(13px,3.5vw,15px)/1.2 var(--sans);
+  background:transparent; color:#354864; cursor:pointer;
+}
+.fit-choices button[aria-pressed=true] { background:var(--blue); color:white; }
+.fit-choices button[aria-pressed=false]:hover { background:#e5ecf8; }
+.fit-paper { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:clamp(6px,2vw,14px); text-align:center; }
+.fit-paper > div > div {
+  display:grid; grid-template-columns:repeat(5,1fr); grid-template-rows:repeat(10,1fr); grid-auto-flow:column;
+  direction:rtl; gap:clamp(1.5px,.52vw,3px); padding:10%; border:1px solid var(--line); border-radius:6px;
+}
+.fit-paper i { aspect-ratio:1; border-radius:2px; background:#e5eaf0; }
+.fit-paper .record,.fit-key span:first-child::before { background:var(--record); }
+.fit-paper .borrowed,.fit-key span:nth-child(2)::before { background:var(--borrowed); }
+.fit-paper .watch,.fit-key span:last-child::before { background:var(--watch); }
+.fit-paper small,.fit-method,.fit-key { font:400 13px/1.6 var(--sans); color:#526079; }
+.fit-result { margin:.7em 0 .3em; font:650 clamp(15px,4vw,19px)/1.55 var(--sans); text-align:center; }
+.fit-key { display:flex; justify-content:center; gap:1.25em; flex-wrap:wrap; }
+.fit-key span::before { content:""; display:inline-block; width:.75em; height:.75em; border-radius:2px; margin-right:.4em; }
+@media (max-width:390px) { .fit-key,.fit-paper small { font-size:12px; } .fit-key { gap: .75em; } }
+@media (forced-colors:active) { .fit-choices [aria-pressed=true] { outline:2px solid ButtonText; } }

@@ -1,0 +1,38 @@
+{% assign english = false %}{% if page.lang == 'en' %}{% assign english = true %}{% endif %}
+<details class="source-leaf watch-note" id="fit">
+  <summary>{% if english %}Could the whole list fit on two leaves?{% else %}只有两叶纸，整张宝物单写得下吗？{% endif %}</summary>
+  {% if english %}
+  <p>Here’s a way to try it. The <a href="https://fsntts.ihp.sinica.edu.tw/ttscgi/ttsweb?@0:0:1:fsndb2">catalogue entry for C15-151</a> describes two leaves, five columns of ten characters per side. Give the singer all four sides. That makes 200 spaces.</p>
+  <p>The extract stops at 窖, “pit,” its 72nd character. Suppose we keep going from the same word on <a href="{{ watch_path }}yan-752.webp" data-watch-scan aria-label="Yan ying ju, p. 752. Count from the character after 窖">page 752 of <i>Yan ying ju</i></a>, writing one character in each space without breaks.</p>
+  {% else %}
+  <p>拿<a href="https://fsntts.ihp.sinica.edu.tw/ttscgi/ttsweb?@0:0:1:fsndb2">馆目里的 C15-151</a> 试一试。两叶纸算四面，每面五行，每行十字。假定正反都写满，能排 200 字。</p>
+  <p>馆目摘到“窖”字，正好 72 字。假如从这儿接上<a href="{{ watch_path }}yan-752.webp" data-watch-scan aria-label="《燕影剧》第 752 页，从窖的下一个字起数">《燕影剧》第 752 页</a>同一个“窖”字后面的词，一字一格，中间不留空，会在哪儿写满？</p>
+  {% endif %}
+  <figure class="watch-fit" data-fit hidden>
+    <figcaption>{% if english %}Trial layout · 50 per side, columns run right to left{% else %}试排 · 每面 50 格，从右往左竖排{% endif %}</figcaption>
+    <div class="fit-choices" role="group" aria-label="{% if english %}Fill the spaces up to{% else %}试排到哪一句{% endif %}">
+      <button type="button" data-end="72" aria-pressed="false">{% if english %}The pit{% else %}刨到窖{% endif %}</button>
+      <button type="button" data-end="133" aria-pressed="false">{% if english %}Watches{% else %}数到表{% endif %}</button>
+      <button type="button" data-end="171" aria-pressed="true">{% if english %}Last item{% else %}报完数{% endif %}</button>
+      <button type="button" data-end="270" aria-pressed="false">{% if english %}The end{% else %}唱到底{% endif %}</button>
+    </div>
+    <div class="fit-paper" aria-hidden="true">
+      {% for side in (1..4) %}<div><div></div><small>{{ forloop.index0 | times: 50 | plus: 1 }}–{{ side | times: 50 }}</small></div>{% endfor %}
+    </div>
+    <div class="fit-result" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div class="fit-key">
+      <span>{% if english %}Catalogue{% else %}馆目摘文{% endif %}</span>
+      <span>{% if english %}From p. 752{% else %}借接的词{% endif %}</span>
+      <span>{% if english %}Watches{% else %}表那七字{% endif %}</span>
+    </div>
+  </figure>
+  {% if english %}
+  <p><strong>The watches fit. So does the rest of the treasure.</strong> The seven characters about the watches occupy spaces 127–133. The last ingot comes at 171. The dreamer has 29 spaces left to worry about all that money and wake up. On the printed page he takes 99.</p>
+  <p>That puts us 70 characters over. A shorter ending alone could save those 70 spaces and keep every watch. We’d have to see the leaves to know whether that’s what happened.</p>
+  <p class="fit-method">I counted each of the three character codes in the library extract as one character. Reading the print from right to left after 窖, I get 8 + 27 + 28 + 27 + 27 + 26 + 28 + 27 = 198. Add the first 72 for a total of 270.</p>
+  {% else %}
+  <p><strong>写得下。连最后那堆金元宝也写得下。</strong>“六十六個子兒表”占第 127 至 133 格。等他一口气报完三万三千三百三十三个金元宝，用到第 171 格。还剩 29 格，得让他发完愁，做完梦，挨完蝎子蜇。《燕影剧》说这几件事，用了 99 字。</p>
+  <p>这么接，末了会多出 70 字。光把结尾说短点，就能省够这 70 字，表一只也不用动。抄本有没有这么说，还得看原叶。</p>
+  <p class="fit-method">馆目摘文有三处以字码代字，各算一字。印本从“窖”下一字起，自右往左逐栏数，8 + 27 + 28 + 27 + 27 + 26 + 28 + 27，共 198 字。加前面的 72 字，合 270 字。</p>
+  {% endif %}
+</details>

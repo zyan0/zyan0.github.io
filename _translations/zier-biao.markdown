@@ -3,7 +3,7 @@ alternate: "/research/zier-biao/"
 layout: research
 title: "What Happened to the Two Missing Watches?"
 date: 2026-12-31 07:00:00 +0000
-last_modified_at: 2026-12-31 09:01:00 +0000
+last_modified_at: 2026-12-31 09:16:00 +0000
 lang: "en"
 categories: research
 permalink: "/en/research/zier-biao/"
@@ -17,6 +17,7 @@ artifact: zier-biao/giles-1892.jpg
 facsimile: { width: 820, height: 353, view: "0 0 650 353", x: 34, y: 148, w: 579, h: 72 }
 watch: true
 lookup:
+  - [fit, 试排, 兩葉, 两叶, 200 格, 270, 198, 试算, two leaves, 200 spaces, trial layout, overflow]
   - [spade, CD440, C12-124, C15-151, 做夢刨財, 刨財, 傅斯年, 元宝窖, 元寶窖, 一刨, two records, Fu Ssu-nien, pit of ingots]
   - [manuscript, 577, 455, Field Museum, Berkeley, Princeton, Box 55, Manuscript of Shadow Plays, 史语所, 菲尔德, 伯克利, 普林斯顿, 作夢發財, 手稿, 55 箱, 校样, 校樣, 库恩, 慕尼黑, Kuhn, Munich, proofs, 3504010, 7584, 577 册]
   - [watch, 子儿表, 子兒表, 怀表, 女表, 翟理斯, 华英字典, 四声联珠, 徐五, 国语辞典, "pocket watch", "Giles", "zier biao", "zǐr biǎo", "dictionary"]
@@ -147,6 +148,8 @@ That’s where the [library excerpts](https://lib.ihp.sinica.edu.tw/3-1-2.php) s
 Does the pit have to contain watches? In [song 96 of a 1928 collection of Beiping folk songs](https://upload.wikimedia.org/wikipedia/commons/0/02/NLC416-17jh007517-103416_%E5%8C%97%E5%B9%B3%E6%AD%8C%E8%AC%A0%E9%9B%86.pdf#page=67), he digs up the pit of ingots and finds coral, pearls and agate. The very next line is “Buy a house? It might burn down.” [By the end of the dream](https://upload.wikimedia.org/wikipedia/commons/0/02/NLC416-17jh007517-103416_%E5%8C%97%E5%B9%B3%E6%AD%8C%E8%AC%A0%E9%9B%86.pdf#page=68) he’s clutching a tobacco pipe, convinced it’s a bar of gold. Not a single watch gets a mention.
 
 **Another songbook could give us sixty-four in Chinese. To find out how many Krebs saw, we need the manuscript he worked from.**
+
+{% include watch-fit.html %}
 
 {% include watch-witness.html %}
 

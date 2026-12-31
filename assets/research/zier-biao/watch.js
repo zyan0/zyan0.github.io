@@ -3,6 +3,33 @@
   const english = document.documentElement.lang === 'en';
   const story = document.querySelector('.research');
   if (!story) return;
+  const fit = story.querySelector('[data-fit]');
+  if (fit) {
+    // A length test. Only the first 72 characters come from the catalogue.
+    const spaces = [];
+    for (const side of fit.querySelectorAll('.fit-paper > div > div')) {
+      for (let i = 0; i < 50; i++) spaces.push(side.appendChild(document.createElement('i')));
+    }
+    const steps = [...fit.querySelectorAll('button[data-end]')];
+    function fillTo(button) {
+      const count = Number(button.dataset.end);
+      const left = spaces.length - count;
+      steps.forEach(step => step.setAttribute('aria-pressed', String(step === button)));
+      spaces.forEach((space, i) => {
+        const pos = i + 1;
+        space.className = pos > count ? '' : pos <= 72 ? 'record'
+          : pos >= 127 && pos <= 133 ? 'watch' : 'borrowed';
+      });
+      const tail = left < 0
+        ? (english ? `${-left} over` : `超出 ${-left} 字`)
+        : (english ? `${left} spaces left` : `还剩 ${left} 格`);
+      fit.querySelector('.fit-result').textContent =
+        (english ? `${count} characters` : `排到第 ${count} 字`) + ' · ' + tail;
+    }
+    steps.forEach(button => button.addEventListener('click', () => fillTo(button)));
+    fillTo(steps.find(step => step.getAttribute('aria-pressed') === 'true'));
+    fit.hidden = false;
+  }
   const choices = [...story.querySelectorAll('#ledger [data-picker] button')];
   choices.forEach((button, i) => {
     button.addEventListener('keydown', event => {
