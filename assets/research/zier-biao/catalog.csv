@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+燕影剧篇号,燕影剧印页,总目题名,总目原题,总目分部,总目印页,右起栏数,起句节录,其他参照页,对读说明,网页书影
+{% for e in site.data.yan_index -%}
+{{ e.section }},{{ e.page }},"{{ e.title | replace: '"', '""' }}","{{ e.original | replace: '"', '""' }}",{{ e.division }},{{ e.catalog }},{{ e.column }},"{{ e.opening | replace: '"', '""' }}","{{ e.extra }}","{{ e.note | replace: '"', '""' }}",{{ '/research/zier-biao/catalog/' | absolute_url }}#p{{ e.page }}
+{% endfor -%}

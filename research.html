@@ -1,7 +1,7 @@
 ---
 title: 研究
 permalink: /research/
-description: 读考据文章，逛《夸住宅》三维宅院，对照《淮南子》书影，翻看横滨苗圃目录。
+description: 逛《夸住宅》的三维宅院，查《燕影剧》的子儿表，对读《淮南子》书影，翻看横滨苗圃目录。
 layout: default
 ---
 <section class="studies rail">
@@ -9,7 +9,9 @@ layout: default
     <h1>研究</h1>
     <a href="{{ '/archive/' | relative_url }}">全部归档 {% include arrow.html %}</a>
   </div>
-  {% assign studies = site.categories.research | sort: 'featured' | reverse %}
+  {% assign featured = site.categories.research | where: 'featured', true %}
+  {% assign rest = site.categories.research | where_exp: 'p', 'p.featured != true' %}
+  {% assign studies = featured | concat: rest %}
   {% for entry in studies %}
   <article class="study">
     {% assign exhibit = entry.exhibits | first %}

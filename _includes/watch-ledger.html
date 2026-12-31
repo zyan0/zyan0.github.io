@@ -1,0 +1,32 @@
+<figure class="watch-ledger" id="ledger" data-compare data-start="3" aria-labelledby="watch-caption">
+  <figcaption id="watch-caption">从金刚钻到元宝，六处报数 <small>点书影看整页</small></figcaption>
+  <div data-picker role="group" aria-label="选择财宝，对照中德两页" hidden>
+    {% for entry in site.data.watch_ledger %}<button type="button">{{ entry.label }}</button>{% endfor %}
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    {% for entry in site.data.watch_ledger %}
+    <div data-sheet>
+      <div class="watch-pair">
+        <a data-watch-scan href="{{ watch_path }}yan-752.webp" aria-label="查看中文《燕影剧》第 752 页，{{ entry.cn }}">
+          <span class="watch-meta">中文本 <small>752 页</small></span>
+          <span class="watch-lens watch-cn">
+            {% for line in entry.right %}{% include watch-strip.html line=line %}{% endfor %}
+          </span>
+          <span class="watch-transcript">{{ entry.cn }}</span>
+        </a>
+        <a data-watch-scan href="{{ watch_path }}traum-440.webp" aria-label="查看德译本第 440 页，{{ entry.de }}">
+          <span class="watch-meta">德译本 <small>440 页</small></span>
+          <span class="watch-lens watch-de">
+            {% for line in entry.lines %}
+            {% unless forloop.first %}<small>{% if entry.same_line %}同一行末尾{% else %}接下一行{% endif %}</small>{% endunless %}
+            {% include watch-strip.html line=line german=true %}
+            {% endfor %}
+          </span>
+          <span class="watch-transcript" lang="de">{{ entry.de }}</span>
+        </a>
+      </div>
+      <div class="watch-result"><b>{{ entry.count }}</b><span>{{ entry.note }}</span></div>
+    </div>
+    {% endfor %}
+  </div>
+</figure>

@@ -1,0 +1,165 @@
+---
+layout: research
+title: 六十六个子儿表，怎么少了两个？
+date: 2026-12-31 07:00:00 +0000
+lang: zh-CN
+categories: research
+permalink: /research/zier-biao/
+topic: 曲艺
+plate: pocket-watch
+image: /assets/covers/pocket-watch.webp
+deck: 本雅明讲的中国故事里，有人做梦刨出六十四只女表。翻回中文，表换了个名字，还多了两只。
+excerpt: 考证相声《夸住宅》的来路，找到了本雅明广播稿里的一段数来宝。六十四只女表，中文原来是六十六个子儿表。
+finding: 本雅明广播稿里的六十四只女表，能在《燕影剧》里找到。翻到中文那一页，表却多了两只。
+artifact: zier-biao/giles-1892.jpg
+facsimile: { width: 820, height: 353, view: "0 0 650 353", x: 34, y: 148, w: 579, h: 72 }
+watch: true
+lookup:
+  - [watch, 子儿表, 子兒表, 怀表, 女表, 翟理斯, 华英字典, 四声联珠, 徐五, 国语辞典]
+  - [bride, 嫁妆, 女士表, Damenuhr, 钟表]
+  - [ledger, 66, 64, 自鸣钟, 金刚钻, 猫眼珍珠, 金条, 报数]
+  - [number, 六十四, 夏礼辅, 劳弗, 德译, 本雅明, 胡桑, 广州戏院大火, 德语, Krebs, Benjamin]
+  - [hu-note, 译注, 汉语原文, 说话的老人, Der Traum, Ein Traum]
+  - [silver, 元宝, Silber, 金银]
+  - [type, 排字, 铅字, 七十二, 勘误]
+  - [dig, 做梦刨财, 作梦刨财, 作夢刨財, 赶板, 北平俗曲略, 李家瑞]
+  - [catalog, 燕影剧, 燕影劇, 说来宝, 数来宝, 昨夜晚, 中国俗曲总目稿, 查目]
+exhibits:
+  - { label: 翻两本老字典, at: watch, icon: book }
+  - { label: 对读六笔数, at: ledger, icon: compare }
+  - { label: 数四回元宝, at: silver, icon: note }
+  - { label: 查《燕影剧》, at: catalog, icon: book }
+---
+
+有个人躺在炕上，越想越不服气。老天爷肯下雨，肯下雪，怎么就不肯下元宝呢？
+
+好容易睡着了，梦见庄南有宝。他抄起家伙去刨，果然刨出一大窖。掀开蒲包一看，好家伙，光女表就有六十四只。
+
+这是德国作家本雅明写给孩子们的[广播稿](https://projekt-gutenberg.org/authors/walter-benjamin/books/rundfunkarbeiten/chapter/26/?gl_reading_mode=1)里的一段中国故事。2017 年，胡桑翻译[《广州戏院大火》](#hu-note)，在一条横跨两页的译注里，列出了故事的德文出处。写到中文，只剩一句。
+
+> 所据汉语原文不详。
+
+我查相声《夸住宅》的来路时，正为[《小八义》里那块“纸儿表”]({{ '/research/kua-zhuzhai/' | relative_url }}#inn-clocks)发愁。换成相声里说的“子儿表”去找，竟找到了这个梦。
+
+[《燕影剧》](https://upload.wikimedia.org/wikipedia/commons/7/7d/NDL926009_燕影劇_part4.pdf#page=84)里收了一批北京皮影戏班的本子。中文第 752 页有一段数来宝，正好对上胡桑注里提到的德文《梦》。两本书摊开来，数到表，中文多了两只。
+
+{% assign watch_path = '/assets/research/zier-biao/' | relative_url %}
+{% include watch-ledger.html %}
+
+从七八袋金刚钻数到三万三千三百三十三个元宝，连“七八袋”这么个没准儿的数，两边都一样。**六处报数，只有表对不上。** 再看元宝，数目倒是一个没少，金的变成了银的。
+
+## 老爷揣的也是女表吗？
+{: #watch }
+
+先认认这块表。1886 年，一本教人说北京话的课本里，有人坐车走在河南道儿上。前不着村，后不着店，又是风又是雨，灯笼怎么也点不着。跟班的问老爷，野地里怎么有一团一团的火？
+
+老爷划了根洋火，看了一眼表。
+
+{% include watch-word.html %}
+
+[翟理斯的《华英字典》](https://dglb01.ninjal.ac.jp/iiif/gilesfirst/014/tiff/gce1014-014.tiff/full/1900,/0/default.jpg)把“子儿”和“子儿表”挨着排。上一行是个小男孩。下一行，*a small watch*，小的是表。[《国语辞典》](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC511-023031404023129-9520_國語辭典._第六冊.pdf#page=13)说得更细，**子儿表是一种小而厚的怀表**。
+
+那“女”字是哪儿来的？从第 752 页往前翻一百八十九页，正赶上一位姑娘管爹要嫁妆。
+
+{% include watch-bride.html %}
+
+姑娘要一只，德文是 *Damenuhr*。庄南刨出一堆，德文是 *Damenuhren*。两段译文都署了夏礼辅（Emil Krebs）的名字。
+
+当时德国钟表行里还按大小分男女表。[1923 年一本钟表教材](https://uhrenliteraturshop.de/__uhreninfos/Sander_Format_K.pdf#page=3)讲怀表，把表盘外径约三十毫米以内的小表归在女表一边。这给夏礼辅的译法提供了一条线索。教材出得稍晚，这个尺寸也不能套给中文的“子儿表”。
+
+至于谁揣着它，除了那位老爷，[《刘公案》里还有个徐五](https://www.shicihui.com/book/liugongan/22336.html)，腰里系着褡包，早晚拿子儿表看时辰。
+
+## 六十四是谁先说的？
+{: #number }
+
+会不会是本雅明给孩子们讲故事，顺口把数说岔了？他讲到的一个数，跟德译本还真不一样。往金刚钻前头看，蒲包底下还有一棵珊瑚树。
+
+{% include watch-counts.html %}
+
+说到树高，夏礼辅写的是 *dreißig Fuß*。到了[本雅明笔下](https://projekt-gutenberg.org/authors/walter-benjamin/books/rundfunkarbeiten/chapter/26/?gl_reading_mode=1)，成了十五米。表呢？**早在本雅明之前，德译本第 440 页就已经是六十四只。** 连旁边那堆银元宝，也同是三万三千三百三十三个。
+
+**有意思的是，德文那一页也印着个六十六。** 它写作 LXVI，印在篇名《梦》前头。拿这个篇号去翻中文，开头怨天不下元宝，末了醒来，手里的元宝原来是块火镰。两边连醒法都一样。
+
+那么，是夏礼辅把“六十六”看成了“六十四”？
+
+[德译本的序]({{ watch_path }}vorwort-v.webp)里，编者劳弗说，1901 年他在北京从影戏班手里收了十九册抄本。他在 1915 年 8 月 24 日[给序言落款]({{ watch_path }}vorwort-vi.webp)时，中文本已经印好了。
+
+主持中文付印的，恰好就是译这段梦的夏礼辅。
+
+要说他对着第 752 页，把六十六译成了六十四，先得有这一页摊在他面前。可这一页中文也经过他的手。**他动笔翻译时，眼前那份稿子上究竟写着几？** 只凭这两页，连哪边先变了数都说不准。也可能是中文后来多了两只。
+
+<details class="source-leaf watch-note" id="type" markdown="1">
+<summary>会不会是把一个 6 排成了 4？</summary>
+
+要拣错一枚铅字，先得假定交给印厂的稿子上写着两个阿拉伯数字。看看同一位译者手里的两个“七十二”。
+
+{% include watch-type.html %}
+
+隔了五页，同一个数，有时用字母拼，有时用数字排。只看印好的 64，还原不出交印稿的写法。中文本倒有[一页勘误](https://upload.wikimedia.org/wikipedia/commons/7/78/NDL926009_燕影劇_part1.pdf#page=7)，只提了第 17、220 页。
+
+</details>
+
+<details class="source-leaf watch-note" id="silver" markdown="1">
+<summary>一场梦里提了四回元宝，哪一回说了是金的？</summary>
+
+{% include watch-silver.html %}
+
+中文只在数财宝时写了一个“金”。德文从头到尾认准了银，倒把旁边七十二根金条的“金”留住了。再往下读一句，“得的金银无处搁。”一金一银，正好配得上。译者有没有这样想过，书里没说。
+
+</details>
+
+要是让我上台念，我倒喜欢六十六。
+
+> 三十三架自鸣钟，六十六个子儿表。
+
+三十三翻一番，正好六十六。可要换成六十四，板眼照打，句末的“表”也照样跟“筲”“帽”“套”“包”押韵。靠耳朵还真判不了。
+
+## 再找一份中文，能不能数清？
+{: #dig }
+
+1933 年，李家瑞编的[《北平俗曲略》](https://upload.wikimedia.org/wikipedia/commons/7/7b/NLC511-03010307-70159_北平俗曲略.pdf#page=176)也印六十六。可题下还有四个小字，**“据燕影剧”**。同一笔账，不能算两回。
+
+倒是李家瑞顺手记下的一个名字有用。北平人管这个故事叫“做梦刨财”。照这个名字去翻前一年的[《中国俗曲总目稿》](https://www1.ihp.sinica.edu.tw/Publications/Book/585)，有两处值得折个角。
+
+[补遗第 1088 页](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=1094)，这一段叫《說來寶》。出处写着“燕影劇”。绕了一圈，还是开头那一页。
+
+[正编第 481 页](https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485)，真有一份《作夢刨財》。北平抄本，两页，唱赶板。开头换了，先愁“想不出個生財之道”，跟着又怨老天不下元宝。等他也做起梦来，也抄起家伙，目录摘到这儿。
+
+{% include watch-dig.html %}
+
+[编目录的规矩](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5)，每曲只抄开头两行。**读到了下铲，没读到出土。** [《俗文学丛刊》的索引](https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125)还著录了一份同名赶板，在第 577 册第 455 页。我没见到那一页，连是不是这份抄本，还得对过开头才知道。
+
+这趟没能把少的两只表追回来，倒可以给胡桑那条注续上一句了。
+
+> 与《梦》对应的中文，见《燕影剧》第六十六段，数来宝板，第 752 页。
+
+翻开[这两页](https://upload.wikimedia.org/wikipedia/commons/7/7d/NDL926009_燕影劇_part4.pdf#page=84)，记得看右边。左边也是个梦。那个人一觉醒来，竟骑在一只苍蝇上。
+
+{% include watch-catalog.html %}
+
+<details class="source-leaf watch-note" id="hu-note" markdown="1">
+<summary>胡桑那条译注里，还有一位老人</summary>
+
+胡桑译《广州戏院大火》，载《批评理论》2017 年第 1 卷第 1 期，第 102–107 页。注 1 从第 104 页接到第 105 页，给出篇名 *Der Traum*。第 105 页正文印着“64 只女士表”。[期刊原页](https://www.wsp-publishing.com/cn/article/22246809)和[原刊 PDF](https://www.wsp-publishing.com/rc-pub/front/front-article/download/22246809/lowqualitypdf/%E5%B9%BF%E5%B7%9E%E6%88%8F%E9%99%A2%E5%A4%A7%E7%81%AB.pdf#page=4)目前有时会拒绝访问。
+
+注里还谈到，“说话的是一位老人”该不该算在篇名里。把德文影戏本连翻两页，倒有个巧合。
+
+* [第 440 页]({{ watch_path }}traum-440.webp)是 *Der Traum*，题下交代伴着板声快说。
+* [第 441 页]({{ watch_path }}ein-traum-441.webp)是 *Ein Traum*，题下才写着一位老人唱这支歌。
+
+[本雅明的广播稿](https://www.kritiknetz.de/images/stories/texte/walter-benjamin-gesammelte-schriften-vii.pdf#page=226)里，老人开口讲的是第一场梦。他的老人是不是从隔壁那一页走过来的，还缺证据。
+
+</details>
+
+<details class="source-leaf watch-note" id="sources" markdown="1">
+<summary>书影、版本和页码</summary>
+
+* 本雅明，[德文广播稿](https://projekt-gutenberg.org/authors/walter-benjamin/books/rundfunkarbeiten/chapter/26/?gl_reading_mode=1)，参看《本雅明全集》[第 228–229 页](https://www.kritiknetz.de/images/stories/texte/walter-benjamin-gesammelte-schriften-vii.pdf#page=226)及[校记第 605 页](https://www.kritiknetz.de/images/stories/texte/walter-benjamin-gesammelte-schriften-vii.pdf#page=629)。这里对照的是刊出的文字，未据此推定播出日期。清单对读只计从金刚钻到元宝明说的件数、袋数和筐数，树高另列。
+* [《燕影剧》中文扉页](https://upload.wikimedia.org/wikipedia/commons/7/78/NDL926009_燕影劇_part1.pdf#page=4)，兖州天主教印书局，日本国立国会图书馆藏。影印本[第 563 页](https://upload.wikimedia.org/wikipedia/commons/8/89/NDL926009_燕影劇_part3.pdf#page=89)在左，[第 752 页](https://upload.wikimedia.org/wikipedia/commons/7/7d/NDL926009_燕影劇_part4.pdf#page=84)在右。德文本 [*Chinesische Schattenspiele*](https://publikationen.badw.de/de/003209080)，Wilhelm Grube、Emil Krebs 译，Berthold Laufer 编。序第 V–VI 页，译者署名见[第 329 页]({{ watch_path }}aussteuer-329.webp)和[第 440 页]({{ watch_path }}traum-440.webp)脚注。胡桑注中的版本年份印作 1995。本文比对的两本书，扉页都题 1915 年，[德累斯顿馆藏目录](https://katalog.slub-dresden.de/id/0-1071773011)另记德本实际出版于 1917 年。站内提供单页书影。另有[德本原书 PDF](https://publikationen.badw.de/de/003209080/003209080.pdf#page=464)，约 532 MB。
+* 福岛安正编[《自迩集平仄编四声联珠》第九卷](https://ndlsearch.ndl.go.jp/en/books/R100000039-I993244)，[明治十九年刊](https://dl.ndl.go.jp/pid/993236/1/2)，第十七章[《野地住宿》](https://dl.ndl.go.jp/pid/993244/1/24)，[第二十四叶背](https://dl.ndl.go.jp/pid/993244/1/25)。图出日本国立国会图书馆，编号 993244。[1902 年博文馆本](https://dl.ndl.go.jp/pid/869311/1/378)第 726–727 页也可读到这句话。
+* 翟理斯，[《华英字典》](https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=gilesfirst)，1892 年，第 1214 页，条号 12317。[1912 年第二版](https://archive.org/download/chineseenglishdi03gile/chineseenglishdi03gile.pdf#page=351)第 1525 页沿用此释。中国辞典编纂处编[《国语辞典》第六册](https://upload.wikimedia.org/wikipedia/commons/5/5d/NLC511-023031404023129-9520_國語辭典._第六冊.pdf#page=13)，商务印书馆，第 3357 页。W. Sander 著，M. Loeske 增订，[*Uhrenlehre*](https://uhrenliteraturshop.de/__uhreninfos/Sander_Format_K.pdf#page=3)，莱比锡，1923 年，第 8 页。
+* 刘复、李家瑞等编[《中国俗曲总目稿》](https://www1.ihp.sinica.edu.tw/Publications/Book/585)，1932 年，正编第 481 页，补遗第 1060、1088 页。李家瑞编[《北平俗曲略》](https://upload.wikimedia.org/wikipedia/commons/7/7b/NLC511-03010307-70159_北平俗曲略.pdf#page=176)，1933 年，第 164 页。另查波鸿鲁尔大学[《俗文学丛刊》目录第 7584 条](https://res-oaw.ruhr-uni-bochum.de/drupal/web/?page=75)。
+* [芝加哥菲尔德博物馆](https://libguides.fieldmuseum.org/c.php?g=1260677&p=9240819)藏劳弗档案。[目录第 22 页](https://cdm17032.contentdm.oclc.org/digital/api/collection/p17032coll3/id/1494/download#page=22)列有第 55 箱，题作 *Manuscript of Shadow Plays*。目录没有写明语言，也没有列出篇目，尚不能确定里面有这场梦。
+* 德本书影取自[巴伐利亚科学院](https://publikationen.badw.de/de/003209080)，《华英字典》初版书影取自[日本国立国语研究所](https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=gilesfirst)，均据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。书影有裁切和缩放，色框为本文所加。封面怀表为示意图。
+
+</details>

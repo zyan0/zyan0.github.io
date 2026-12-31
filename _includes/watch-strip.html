@@ -1,0 +1,10 @@
+<svg viewBox="{{ include.line[0] }}" aria-hidden="true" focusable="false">
+  {% if include.german %}
+  <image href="{{ watch_path }}traum-lines.webp" x="920" y="1950" width="1940" height="350"/>
+  {% else %}
+  <image href="{{ watch_path }}yan-752.webp" width="1114" height="1459"/>
+  {% endif %}
+  {% for rect in include.line offset:1 %}
+  <rect x="{{ rect[0] }}" y="{{ rect[1] }}" width="{{ rect[2] }}" height="{{ rect[3] }}"/>
+  {% endfor %}
+</svg>

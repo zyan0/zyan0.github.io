@@ -239,3 +239,33 @@
 @media (max-width:430px) {
   .research .same-road table { font-size:clamp(13px,4vw,16px); }
 }
+
+/* Leave space between each item, not between characters of one item. */
+.research .inn-clocks { max-width:596px; margin-inline:auto; }
+.inn-pair { background:#f1f5fc; padding:clamp(8px,2.8vw,18px); border-radius:12px; }
+.research .inn-pair a {
+  display:grid; align-items:center; gap:clamp(5px,1.8vw,12px);
+  grid-template-columns:minmax(0,2.55fr) 2fr 2fr 3fr; color:var(--type); text-decoration:none;
+}
+.inn-pair small { font:550 clamp(12px,3.4vw,15px)/1.5 var(--sans); color:#445772; text-align:center; }
+.inn-pair span {
+  font:600 clamp(18px,5.15vw,31px)/1.45 "Songti SC","Noto Serif CJK SC",serif;
+  text-align:center; letter-spacing:.19em; text-indent:.19em;
+  background:white; padding-block:.32em;
+}
+.inn-pair b { font-weight:inherit; color:var(--blue); }
+.inn-pair a+a span { border-top:1px solid var(--line); }
+.inn-pair a:is(:hover,:focus) small { color:var(--blue); text-decoration:underline; }
+.inn-clocks figcaption { margin:.65em 0 .3em; }
+.inn-clocks summary { font-size:.9em; cursor:pointer; color:var(--seal); }
+.inn-proof { display:grid; grid-template-columns:1fr 1fr; margin-top:.8em; border:1px solid var(--line); border-radius:10px; }
+.research .inn-proof a { display:flex; align-items:center; justify-content:center; gap:1em; padding:1.2em .55em; font-size:.85em; line-height:1.7; text-align:center; }
+.inn-proof a+a { flex-direction:column; border-left:1px solid var(--line); }
+.inn-proof img { display:block; height:auto; }
+.inn-proof a:first-child img { width:41px; }
+.inn-proof a:last-child img { width:min(92%,210px); }
+@media(max-width:525px) {
+  .research .inn-proof a { flex-direction:column; font-size:13px; }
+  .inn-proof a:first-child img { width:34px; }
+  .inn-pair span { letter-spacing:.11em; text-indent:.11em; }
+}

@@ -92,6 +92,13 @@ a,button { -webkit-tap-highlight-color:rgba(21,86,230,.08); }
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
   gap:48px clamp(20px,2.15vw,28px); padding:0 0 74px;
 }
+@media (min-width:901px) {
+  .stories:has(> .story:nth-child(4):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:1080px) {
+  .stories:has(> .story:nth-child(4):last-child) { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .stories:has(> .story:nth-child(4):last-child) h3 { font-size:clamp(17px,1.6vw,20px); }
+}
 .story .preview { border-radius:16px; overflow:hidden; aspect-ratio:16/9; margin-bottom:19px; }
 .story .plate-art { height:100%; object-fit:cover; }
 .story h3 {
