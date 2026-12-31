@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+Number,Book page,Title,Original title,Division,Catalogue page,Column from right,Opening,Chinese opening,Related pages,Note,Scans
+{% for e in site.data.yan_index -%}
+{{ e.section }},{{ e.page }},"{{ e.title_en | replace: '"', '""' }}","{{ e.original }}",{% if e.division == '补遗' %}Supplement{% else %}Main{% endif %},{{ e.catalog }},{{ e.column }},"{{ e.opening_en | replace: '"', '""' }}","{{ e.opening }}","{{ e.extra }}","{{ e.note_en | replace: '"', '""' }}",{{ '/en/research/zier-biao/catalog/' | absolute_url }}#p{{ e.page }}
+{% endfor -%}

@@ -18,7 +18,18 @@
       note: section.querySelector('span').textContent
     }
   ]));
-  const insights = {
+  const english = document.documentElement.lang.startsWith('en');
+  const labels = JSON.parse(root.dataset.labels || '{}');
+  const labelFor = beat => labels[beat] || beat;
+  const insights = english ? {
+    'fang long': 'Follow the five green lines. Ma Sanli does turns three to seven of Chang Baofang’s act, in order. Both get to a penalty. Then one heads for Flower-Fruit Mountain, the other into the Wangs’ home.',
+    'kun tong': 'Sleeping Dragon Ridge crosses Grand View Garden. After the oath Chang gets the house wrong again. Tong is already describing Father’s study. Both end up burying Father.',
+    'tong long': 'What’s smaller than your privy? Tong says Grand View Garden. Ma says the garden of the Lady of West Lake. Both have it seating more than a hundred people.',
+    'jing long': 'Ma Jingbo makes four wrong turns, then swears an oath about a balloon. Ma Sanli adds the Lady of West Lake and an argument over a fine. Both go inside and wind up moving a clock shop.',
+    'bookKua long': 'In print the nickname Wang Half-the-Street takes us straight to the gate. The recording takes a detour from about 09:55 to 17:44. Nearly eight minutes between two lines.',
+    'bookAn bookKua': 'Same book, two routes. From Lord Guan’s temple to Flower-Fruit Mountain, or from Wang Half-the-Street to the clock shop. No overlap among these selections.',
+    'jing jingLive': 'Same partners. In print, “get in a car” leads straight to the house. On tape, he has to be hit by a toy car and then by a truck.'
+  } : {
     'fang long': '顺着五条青线看。常宝方从第三番到第七番，马三立全说了，次序也一样。再往下，同样说到罚，一边去了花果山，一边进了王家。',
     'kun tong': '卧龙岗这条线穿过了大观园。常宝堃赌完咒还要夸错，佟有为已经说到爸爸的书房。再往下，两边都把爸爸埋了。',
     'tong long': '哪儿还不如您家茅房大？佟有为说大观园，马三立说《西湖主》里的园子。两边连能容下一百多人的玩笑都一样。',
@@ -27,7 +38,16 @@
     'bookAn bookKua': '同一部选集，两篇各走各的。一篇从关帝庙到花果山，一篇从王半街到钟表铺。图里选的这些情节，没有一处重合。',
     'jing jingLive': '同一对搭档。书里刚把撞车换成坐车，就开始夸宅子。录音还要撞小孩玩的汽车，接着又换了卡车。'
   };
-  const tips = {
+  const tips = english ? {
+    '说罚': 'Chang offers dinner if he gets it wrong again. Ma has already got it wrong and offers to pay a fine.',
+    '比茅房': 'This is the privy compared to a garden or palace. The privy in the west side court comes later.',
+    '撞气球': 'An oath. The balloon becomes a car. Some get into the car. Others get their partner involved.',
+    '进宅子': 'At last, the partner’s home. The gateway, second gate, yard and furnishings count as one step here.',
+    '王半街': 'Father’s houses take up half the street. See how many famous places can fit between his nickname and the gate.',
+    '西湖主': 'The garden in Strange Tales. Wang recognizes another wrong turn when Ma gets to the swing.',
+    '吕蒙正夸官': 'Include the temple and bathhouse and we have eight turns. Flower-Fruit Mountain is the ending.',
+    '关帝庙': 'Chang Baokun calls it the Lord’s temple. The couplet identifies Guan Yu.'
+  } : {
     '说罚': '常宝方怕下一回说错，拿请客打赌。马三立说错在先，要掏钱赔罪。只比两处怎样拿罚开玩笑。',
     '比茅房': '这里只记拿名园或宫殿跟茅房比大小。进宅后数东、西跨院的茅房另算。',
     '撞气球': '先赌咒，再把气球换成汽车。有人改口说坐车，有人又把捧哏的也拉上了。',
@@ -63,16 +83,23 @@
       });
       if (!selected) {
         const reading = insights[ids.join(' ')] || insights[ids.slice().reverse().join(' ')];
-        const title = ids.includes('fang') && ids.includes('long') ? '五番相同，罚法不同' :
-          shared.length ? '有 ' + shared.length + ' 处相照应' : '选出的情节没有重合';
-        describe(title, reading || sides.map(s => s.name + '，' + s.note).join(' '));
+        const five = ids.includes('fang') && ids.includes('long');
+        const title = english
+          ? five ? 'Five shared turns, two penalties' : shared.length ? shared.length + (shared.length === 1 ? ' match' : ' matches') : 'No overlap in these selections'
+          : five ? '五番相同，罚法不同' : shared.length ? '有 ' + shared.length + ' 处相照应' : '选出的情节没有重合';
+        describe(title, reading || sides.map(s => s.name + (english ? '. ' : '，') + s.note).join(' '));
         return;
       }
       const neighbors = sides.map((s,i) => {
         const n = s.beats.indexOf(beat);
+        if (english) {
+          const column = i ? 'Right' : 'Left';
+          if (n < 0) return column + ' skips this. ';
+          return column + (s.beats[n+1] ? ' goes on to “' + labelFor(s.beats[n+1]) + '.” ' : ' ends here. ');
+        }
         return (i ? '右栏' : '左栏') + (n < 0 ? '没有这一处。' : s.beats[n+1] ? '接“' + s.beats[n+1] + '”。' : '到此收尾。');
       });
-      describe(beat, neighbors.join('') + (tips[beat] || ''));
+      describe(labelFor(beat), neighbors.join('') + (tips[beat] || ''));
       for (const side of sides) {
         const seconds = side.cues[beat];
         if (seconds === undefined) continue;
@@ -81,22 +108,23 @@
         target.searchParams.set('t', seconds);
         audio.href = target.href;
         const time = [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
-        audio.textContent = '听' + side.link.textContent.split('、')[0] + '　' + time + ' ↗';
+        const who = english ? 'Hear ' + side.link.textContent.split(' and ')[0] : '听' + side.link.textContent.split('、')[0];
+        audio.textContent = who + '　' + time + ' ↗';
         readout.append(audio);
       }
     }
     sides.forEach((side,i) => {
       const menu = menus[i];
       const label = menu.nextElementSibling;
-      const [speaker, piece] = side.name.split('《');
+      const [speaker, piece] = side.name.split(english ? ' · ' : '《');
       const small = document.createElement('small');
-      small.textContent = '《' + piece;
+      small.textContent = english ? piece : '《' + piece;
       label.replaceChildren(document.createTextNode(speaker), small);
       const link = menu.parentElement.nextElementSibling;
       link.href = side.link.href;
       link.textContent = side.link.textContent + ' ↗';
       const lane = lanes[i];
-      lane.setAttribute('aria-label', side.name + '次序');
+      lane.setAttribute('aria-label', english ? 'Order in ' + side.name : side.name + '次序');
       lane.replaceChildren();
       lane.style.gridTemplateRows = 'repeat(' + height + ', 1fr)';
       side.beats.forEach((beat,index) => {
@@ -105,7 +133,7 @@
         button.type = 'button';
         button.className = group(beat) + (shared.includes(beat) ? ' shared' : '');
         button.dataset.beat = beat;
-        button.textContent = beat;
+        button.textContent = labelFor(beat);
         button.addEventListener('click', () => explain(beat));
         li.append(button);
         lane.append(li);

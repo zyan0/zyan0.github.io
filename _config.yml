@@ -30,6 +30,10 @@ twitter_username: forgetthisuser
 github_username:  zyan0
 
 # Build settings
+# Translations have their own permalinks. Keep one item per story in the original feed.
+collections:
+  translations:
+    output: true
 theme: minima
 plugins:
   - jekyll-feed

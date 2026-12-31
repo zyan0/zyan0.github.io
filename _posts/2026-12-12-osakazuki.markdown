@@ -1,4 +1,5 @@
 ---
+alternate: /en/research/osakazuki/
 topic: 植物
 plate: maple
 finding: 横滨的苗圃和美国农业部，用了一模一样的八个词写大盃的秋色。可美国人收到树苗的时候，才三月。

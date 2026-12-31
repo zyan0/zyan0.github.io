@@ -165,3 +165,25 @@ body:has(.watch-viewer[open]) { overflow:hidden; }
 .watch-viewer div { overflow:auto; background:#e8eaed; overscroll-behavior:contain; }
 .watch-viewer img { margin:auto; display:block; cursor:zoom-in; max-width:100%; height:auto; max-height:77vh; max-height:77dvh; }
 .watch-viewer .large img { cursor:zoom-out; max-width:none; max-height:none; }
+
+.research .watch-evidence { margin:1.5em auto 1em; max-width:536px; }
+.watch-evidence > div { display:grid; grid-template-columns:168fr 526fr; gap:12px; }
+.watch-evidence a { min-width:0; display:block; text-align:center; }
+.watch-evidence svg { border-radius:6px; border:1px solid var(--line); box-sizing:border-box; width:100%; height:auto; display:block; }
+.watch-evidence span { font:500 clamp(11px,2.9vw,14px)/1.55 var(--sans); }
+.watch-evidence rect { fill:#ffd437; fill-opacity:.35; stroke:#b58300; stroke-width:2; }
+.watch-evidence .other { fill:#abb6c4; fill-opacity:.24; stroke:#94a2b1; }
+.watch-evidence figcaption { text-align:center; margin-top:.45em; }
+html:lang(en) .watch-ledger button { padding:.55em .2em; font-size:14px; line-height:1.4; }
+html:lang(en) .watch-word span { font-size:clamp(15px,2vw,18px); }
+html:lang(en) .research :is(.watch-history,.watch-silver) :is(td,th,span) { word-break:normal; }
+html:lang(en) .watch-history th small { white-space:normal; }
+html:lang(en) .watch-history :is(td,th) { overflow-wrap:anywhere; }
+@media (max-width:575px) {
+  html:lang(en) .research .watch-history :is(td,th) { font-size:clamp(12px,3.45vw,15px); }
+  html:lang(en) .watch-history b { display:block; }
+  html:lang(en) .research :is(.watch-history caption,.watch-ledger figcaption) small { float:none; display:block; }
+  html:lang(en) .watch-silver div { grid-template-columns:21% 35% 44%; }
+  html:lang(en) .watch-evidence span { font-size:11px; }
+  html:lang(en) .watch-evidence a:first-child span { white-space:nowrap; }
+}

@@ -1,6 +1,9 @@
 # Coordinates in the original Chinese and German scans. A line is a
 # viewBox followed by the rectangles to highlight, in reading order.
 - label: 金刚钻
+  label_en: "Diamonds"
+  count_en: "7 or 8 / 7 or 8"
+  note_en: "Seven ends the column at right. “Eight sacks” begins the next. In German the dreamer is just as unsure."
   cn: 七八袋金刚钻
   de: sieben bis acht Säcke
   count: 七八 / 七八
@@ -12,6 +15,8 @@
     - ["2273 2011 490 84", [2323,2032,418,41]]
     - ["940 2059 490 84", [974,2079,348,44]]
 - label: 猫眼珍珠
+  label_en: "Cat’s eyes"
+  note_en: "The Chinese measure 筲 is pronounced shāo. The German gives six large baskets. Listen for that same rhyme in the lines to come."
   cn: 猫眼珍珠六大筲
   de: sechs große Körbe
   count: 6 / 6
@@ -21,6 +26,8 @@
   lines:
     - ["1264 2058 490 84", [1338,2077,345,46]]
 - label: 自鸣钟
+  label_en: "Clocks"
+  note_en: "Thirty-three striking clocks in both texts. Look to the right on the German line and you can already see what comes next."
   cn: 三十三架自鸣钟
   de: 33 Schlaguhren
   count: 33 / 33
@@ -30,6 +37,8 @@
   lines:
     - ["2118 2056 490 84", [2215,2075,292,45]]
 - label: 子儿表
+  label_en: "Watches"
+  note_en: "The German word for ladies’ watches breaks over two lines. The number is in one piece, a clear 64."
   cn: 六十六个子儿表
   de: 64 Damenuhren
   count: 66 / 64
@@ -40,6 +49,8 @@
     - ["2267 2054 490 84", [2527,2075,209,42]]
     - ["940 2104 490 84", [975,2123,126,47]]
 - label: 大金条
+  label_en: "Gold bars"
+  note_en: "Past the boots, hats, robes and purses, the two texts agree again on seventy-two bars. Both say gold."
   cn: 七十二根大金条
   de: 72 große Goldbarren
   count: 72 / 72
@@ -49,6 +60,9 @@
   lines:
     - ["1040 2148 490 84", [1092,2167,391,47]]
 - label: 元宝
+  label_en: "Ingots"
+  count_en: "Gold / silver"
+  note_en: "From the foot of one column to the top of the next, the total comes to 33,333 in both versions. But Silber means silver."
   cn: 33,333 个金元宝
   de: 33333 … Silberschuhe
   count: 金 / 银

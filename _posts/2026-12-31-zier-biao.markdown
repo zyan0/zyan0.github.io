@@ -1,7 +1,9 @@
 ---
+alternate: /en/research/zier-biao/
 layout: research
 title: 六十六个子儿表，怎么少了两个？
 date: 2026-12-31 07:00:00 +0000
+last_modified_at: 2026-12-31 08:49:00 +0000
 lang: zh-CN
 categories: research
 permalink: /research/zier-biao/
@@ -15,6 +17,7 @@ artifact: zier-biao/giles-1892.jpg
 facsimile: { width: 820, height: 353, view: "0 0 650 353", x: 34, y: 148, w: 579, h: 72 }
 watch: true
 lookup:
+  - [manuscript, 577, 455, Field Museum, Berkeley, Princeton, Box 55, Manuscript of Shadow Plays, 史语所, 菲尔德, 伯克利, 普林斯顿, 作夢發財, 手稿, 55 箱, 校样, 校樣, 库恩, 慕尼黑, Kuhn, Munich, proofs, 3504010, 7584, 577 册]
   - [watch, 子儿表, 子兒表, 怀表, 女表, 翟理斯, 华英字典, 四声联珠, 徐五, 国语辞典]
   - [bride, 嫁妆, 女士表, Damenuhr, 钟表]
   - [ledger, 66, 64, 自鸣钟, 金刚钻, 猫眼珍珠, 金条, 报数]
@@ -127,7 +130,11 @@ exhibits:
 
 {% include watch-dig.html %}
 
-[编目录的规矩](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5)，每曲只抄开头两行。**读到了下铲，没读到出土。** [《俗文学丛刊》的索引](https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125)还著录了一份同名赶板，在第 577 册第 455 页。我没见到那一页，连是不是这份抄本，还得对过开头才知道。
+[编目录的规矩](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5)，每曲只抄开头两行。**读到了下铲，没读到出土。**
+
+[《俗文学丛刊》的索引](https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125)里，史语所藏的同名赶板抄本，从第 577 册第 455 页起。我还没看到那一页，得先对过开头，才知道是不是同一本。就算抄本里真有六十四只表，也只说明这段词另有一种数法。要追到翻译时那一笔，还得找当年经手的那份稿子。
+
+{% include watch-witness.html %}
 
 这趟没能把少的两只表追回来，倒可以给胡桑那条注续上一句了。
 

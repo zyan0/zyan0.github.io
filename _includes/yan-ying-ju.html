@@ -1,0 +1,79 @@
+{% include edition.html %}
+{% assign copy = site.data.yan_ui[edition] %}
+{% assign en = false %}{% if edition == 'en' %}{% assign en = true %}{% endif %}
+{% assign scans = '/assets/research/zier-biao/' | relative_url %}
+<!doctype html>
+<html lang="{{ edition }}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark">
+{% seo %}
+{% include languages.html %}
+{% include feeds.html %}
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/z.svg' | relative_url }}">
+<link rel="stylesheet" href="{{ scans }}catalog.css?v=2">
+<script src="{{ scans }}catalog.js?v=2" defer></script>
+<noscript><style>main,.quick,.topnav a:nth-child(2){display:none}li{margin:13px 0}</style></noscript>
+</head>
+<body><div class="wrap">
+<header><nav class="topnav"><a href="{{ ui.root | append: 'research/zier-biao/' | relative_url }}">{{ copy.back }}</a><a href="{{ scans }}catalog{% if en %}-en{% endif %}.csv" download>{{ copy.download }}</a>{% include switch.html %}</nav>
+<h1>{{ copy.title }}</h1>
+<p class="dek">{{ copy.question }}<br class="tiny"><a href="https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5" target="_blank" rel="noopener">{{ copy.rule }}</a>{{ copy.answer }}</p>
+<div class="quick" role="group" aria-label="{{ copy.shortcuts }}">
+<button type="button" data-id="62">{{ copy.dig }}</button><button type="button" data-id="46">{{ copy.fly }}</button><button type="button" data-id="47">{{ copy.dowry }}</button><button type="button" data-id="72">{{ copy.chair }}</button><button type="button" data-id="53">{{ copy.same }}</button><button type="button" data-id="42">{{ copy.offset }}</button>
+</div></header>
+<main>
+<aside aria-label="{{ copy.search }}">
+<label class="find"><svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.1"/><path d="m13 13 5 5"/></svg><input id="search" aria-label="{{ copy.find }}" placeholder="{{ copy.placeholder }}" type="search" autocorrect="off" autocapitalize="none" spellcheck="false" autocomplete="off"></label>
+<div class="sort"><span id="count" aria-live="polite"></span><select id="order" aria-label="{{ copy.sort }}"><option value="book">{{ copy.book_order }}</option><option value="catalog">{{ copy.cat_order }}</option></select></div>
+<div id="list" aria-label="{{ copy.matches }}" role="group"></div>
+<select id="picker" aria-label="{{ copy.browse }}"></select>
+</aside>
+<article aria-label="{{ copy.compare }}" id="entry">
+<div class="headline">
+<div><div id="kicker"></div><h2 id="name" aria-live="polite"></h2></div>
+<div class="step"><span id="pos"></span><button type="button" aria-label="{{ copy.prev }}" id="prev">←</button><button type="button" aria-label="{{ copy.next }}" id="next">→</button></div>
+</div>
+<p id="remark"></p>
+<div class="paired">
+<figure><figcaption><b>{{ copy.cat }}</b> <small>1932</small><a id="clink" target="_blank" rel="noopener"></a></figcaption>
+<button type="button" class="photo" aria-label="{{ copy.enlarge_cat }}" id="cut"><img id="cimg" alt=""></button></figure>
+<figure><figcaption><b>{{ copy.book }}</b> <small>1915</small><a id="ylink" target="_blank" rel="noopener"></a></figcaption>
+<button type="button" class="photo" aria-label="{{ copy.enlarge_book }}" id="leaf"><img id="yimg" alt=""></button></figure>
+</div>
+<div class="footline"><div id="sheets" role="group" aria-label="{{ copy.more }}"></div><span>{{ copy.hint }}</span></div>
+<div id="reference"></div>
+</article>
+<section id="none" hidden><h2>{{ copy.no_title }}</h2><p>{{ copy.no_results }}</p><button id="clear" type="button">{{ copy.clear }}</button></section>
+</main>
+<noscript><p>{{ copy.plain }}</p><ol>
+  {% for e in site.data.yan_index %}
+    <li id="p{{ e.page }}"><a href="{{ scans }}pages/mu-{{ e.catalog }}-{{ e.column }}.webp">{% if en %}{{ e.title_en | escape }} · {% endif %}{{ e.title | escape }}</a>
+      · <a href="{{ scans }}pages/yan-{{ e.page }}.webp">{% if en %}No. {{ e.section }}, p. {{ e.page }}{% else %}第 {{ e.section }} 段，{{ e.page }} 页{% endif %}</a>
+      {% assign others = e.extra | split: ' ' %}{% for p in others %} · <a id="p{{ p }}" href="{{ scans }}pages/yan-{{ p }}.webp">{% if en %}p. {{ p }}{% else %}{{ p }} 页{% endif %}</a>{% endfor %}
+      · {{ e.opening | escape }}{% if en %} · {{ e.opening_en | escape }}{% endif %}</li>
+  {% endfor %}
+</ol></noscript>
+<footer>
+<details><summary>{{ copy.why }}</summary>
+<p>{{ copy.source }}</p>
+<p>{{ copy.coverage }}</p>
+<p>{{ copy.method }}</p>
+</details>
+<details><summary>{{ copy.where }}</summary>
+<p>{{ copy.other }}</p>
+<p><a target="_blank" rel="noopener" href="https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485">{{ copy.turn }}</a>　<a target="_blank" rel="noopener" href="https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125">{{ copy.index }}</a></p></details>
+<p><a href="{{ ui.root | append: 'research/zier-biao/' | relative_url }}#catalog">{{ copy.dreams }}</a>　<a href="{{ ui.root | append: 'research/' | relative_url }}">{{ copy.more_stories }}</a></p>
+<p>{{ copy.from }}<a href="https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5" target="_blank" rel="noopener">{{ copy.first }}</a>{{ copy.and }}<a href="https://upload.wikimedia.org/wikipedia/commons/7/78/NDL926009_燕影劇_part1.pdf#page=4" target="_blank" rel="noopener">{{ copy.second }}</a>{{ copy.access }}</p>
+</footer></div>
+<dialog id="viewer" aria-label="{{ copy.scan }}">
+<div class="vt"><b id="vh"></b><div><button id="zoom" type="button">{{ copy.zoom }}</button><button id="close" type="button">{{ copy.close }}</button></div></div>
+<div id="glass" tabindex="0"><img id="big" alt=""></div>
+</dialog>
+<script type="application/json" id="data">
+{
+  "scans": "{{ scans }}pages/",
+  "indexSource": "https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf",
+  "bookParts": ["https://upload.wikimedia.org/wikipedia/commons/7/78/NDL926009_燕影劇_part1.pdf", "https://upload.wikimedia.org/wikipedia/commons/0/0f/NDL926009_燕影劇_part2.pdf", "https://upload.wikimedia.org/wikipedia/commons/8/89/NDL926009_燕影劇_part3.pdf", "https://upload.wikimedia.org/wikipedia/commons/7/7d/NDL926009_燕影劇_part4.pdf"],
+  "entries": {{ site.data.yan_index | jsonify }}
+}
+</script>
+</body></html>

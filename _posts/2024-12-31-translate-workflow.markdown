@@ -1,8 +1,9 @@
 ---
+alternate: /zh/posts/2025/01/01/translate-workflow.html
 lang: en
-topic: 技术
+topic: Technology
 plate: tape
-short_title: 从日语音频到中文字幕
+short_title: From Japanese Audio to Chinese Subtitles
 deck: Transcribe, translate and embed subtitles with Whisper, GPT-4 and FFmpeg.
 layout: post
 title:  "End-to-End Workflow: Transcribe, Generate SRT, and Translate Japanese Audio to Chinese Subtitles"
@@ -63,7 +64,7 @@ def split_audio(input_file: str, chunk_length_minutes: float) -> list[str]:
 
     base_name = os.path.splitext(os.path.basename(input_file))[0]
     directory = os.path.dirname(os.path.abspath(input_file))
-    
+
     chunks = []
     start = 0
     end = len(audio)
@@ -294,11 +295,11 @@ async def async_summarize_two_parts(srt_full_text: str) -> str:
 ###############################################################################
 
 async def async_translate_batch(
-    block_texts: list[str], 
+    block_texts: list[str],
     summary_context: str
 ) -> list[str]:
     """
-    Asynchronously translates a batch of Japanese subtitle blocks into Chinese 
+    Asynchronously translates a batch of Japanese subtitle blocks into Chinese
     using GPT-4o-2024-11-20, with summary_context as background knowledge.
 
     Returns a list of translations, one for each text in block_texts.
@@ -611,4 +612,3 @@ ffmpeg \
 This end-to-end solution leverages **OpenAI Whisper** for **speech-to-text** and **GPT-4o** for **high-quality translations**. By chunking large audio files, generating accurate transcriptions, and translating contextually, you can produce **coherent, accurate subtitles** in Chinese from Japanese video content.
 
 Feel free to adapt these scripts to your workflow. With these tools, you can **localize** Japanese content efficiently!
-

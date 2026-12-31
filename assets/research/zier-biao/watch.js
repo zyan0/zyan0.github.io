@@ -1,5 +1,6 @@
 // Keep each facsimile a real link, including in feed readers.
 (() => {
+  const english = document.documentElement.lang === 'en';
   const story = document.querySelector('.research');
   if (!story) return;
   const choices = [...story.querySelectorAll('#ledger [data-picker] button')];
@@ -20,7 +21,7 @@
   dialog.className = 'watch-viewer';
   dialog.setAttribute('aria-labelledby', 'scan-title');
   dialog.innerHTML = '<form method="dialog"><b id="scan-title"></b>' +
-    '<button type="button" aria-pressed="false">放大</button><button>关闭</button></form>' +
+    '<button type="button" aria-pressed="false">' + (english ? 'Zoom in' : '放大') + '</button><button>' + (english ? 'Close' : '关闭') + '</button></form>' +
     '<div tabindex="0"><img alt=""></div>';
   document.body.append(dialog);
   const title = dialog.querySelector('b');
@@ -30,10 +31,10 @@
   function size(large) {
     frame.classList.toggle('large', large);
     zoom.setAttribute('aria-pressed', String(large));
-    zoom.textContent = large ? '全图' : '放大';
+    zoom.textContent = english ? (large ? 'Fit page' : 'Zoom in') : (large ? '全图' : '放大');
     // Start a full-size page at the passage selected in the figure.
-    const x = Number(frame.dataset.x);
-    const y = Number(frame.dataset.y);
+    const x = Number(frame.dataset.x) / scan.naturalWidth || .5;
+    const y = Number(frame.dataset.y) / scan.naturalHeight || 0;
     frame.scrollLeft = scan.offsetWidth * x - frame.clientWidth / 2;
     frame.scrollTop = scan.offsetHeight * y - frame.clientHeight / 2;
   }
@@ -52,12 +53,11 @@
       event.preventDefault();
       title.textContent = link.getAttribute('aria-label').replace(/^查看/, '');
       const box = link.querySelector('rect');
-      const german = link.href.endsWith('traum-440.webp');
-      const page = german || link.href.endsWith('yan-752.webp');
-      const x = box && page ? box.x.baseVal.value + box.width.baseVal.value / 2 : 0;
-      const y = box && page ? box.y.baseVal.value + box.height.baseVal.value / 2 : 0;
-      frame.dataset.x = x ? x / (german ? 3000 : 1114) : .5;
-      frame.dataset.y = y ? y / (german ? 3249 : 1459) : 0;
+      const image = link.querySelector('svg image');
+      const x = box && image ? box.x.baseVal.value + box.width.baseVal.value / 2 : 0;
+      const y = box && image ? box.y.baseVal.value + box.height.baseVal.value / 2 : 0;
+      frame.dataset.x = x;
+      frame.dataset.y = y;
       scan.alt = title.textContent;
       scan.onload = () => size(false);
       scan.onerror = () => { dialog.close(); location.assign(link.href); };

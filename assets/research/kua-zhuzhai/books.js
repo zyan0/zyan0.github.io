@@ -41,7 +41,9 @@
       node.hidden = (book !== '' && book !== node.dataset.title) || !words.every(w => text.includes(w));
       if (!node.hidden) n++;
     }
-    count.textContent = '共 ' + n + ' 条著录';
+    count.textContent = document.documentElement.lang === 'en'
+      ? n + (n === 1 ? ' record' : ' records')
+      : '共 ' + n + ' 条著录';
     empty.hidden = n !== 0;
   }
   function reset() {

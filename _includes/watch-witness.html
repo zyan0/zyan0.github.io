@@ -1,0 +1,37 @@
+{% assign english = false %}{% if page.lang == 'en' %}{% assign english = true %}{% endif %}
+<details class="source-leaf watch-note" id="manuscript">
+  <summary>{% if english %}Two dreams on page 481. Which one should we ask for?{% else %}同一页上有两个发财梦，该调哪一本？{% endif %}</summary>
+  <figure class="watch-evidence">
+    <div>
+      <a href="{{ watch_path }}suqu-preface-2.webp" data-watch-scan aria-label="{% if english %}Liu Fu’s preface, p. 2. The rule for unmarked copies.{% else %}查看刘复序第 2 页，各家藏本的标记{% endif %}">
+        <svg viewBox="1010 924 168 365" aria-hidden="true">
+          <image href="{{ watch_path }}suqu-preface-2.webp" width="1487" height="1830"/>
+          <rect x="1038" y="962" width="40" height="302"/>
+        </svg>
+        <span>{% if english %}Preface · 2{% else %}序 · 第 2 页{% endif %} ↗</span>
+      </a>
+      <a href="{{ watch_path }}suqu-481.webp" data-watch-scan aria-label="{% if english %}Catalogue p. 481. The manuscript is on the right, the printed song on the left.{% else %}查看正编第 481 页，右起第三栏《作夢刨財》，左边另有《作夢發財》{% endif %}">
+        <svg viewBox="409 488 526 365" aria-hidden="true">
+          <image href="{{ watch_path }}suqu-481.webp" width="1539" height="1850"/>
+          <rect x="816" y="561" width="68" height="173"/>
+          <rect x="451" y="561" width="68" height="173" class="other"/>
+        </svg>
+        <span>{% if english %}Catalogue · 481{% else %}正编 · 第 481 页{% endif %} ↗</span>
+      </a>
+    </div>
+    <figcaption>{% if english %}Read the columns from right to left. Look at the third character in each title.{% else %}从右往左读。隔着一条《言語冒撞》，两个梦只差第三个字。{% endif %}</figcaption>
+  </figure>
+  {% if english %}
+  <p>On the right, 作夢<b>刨</b>財, “<b>Digging</b> for Treasure in a Dream.” The catalogue calls it a two-page manuscript. On the left, 作夢<b>發</b>財, “<b>Getting Rich</b> in a Dream.” That’s a single printed page. It opens with a bachelor climbing onto a roof.</p>
+  <p><a href="https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=4">Liu Fu’s preface</a> explains the tiny marks identifying other collections. An entry without one belongs to the Institute of History and Philology. <a href="https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485">The entry with 刨</a> has no mark. That puts us in the right collection, though the old catalogue has <a href="https://www1.ihp.sinica.edu.tw/storage/w2_file/4603cwYwdtm.pdf#page=18">no modern shelf numbers</a>.</p>
+  <p>In the <a href="https://res-oaw.ruhr-uni-bochum.de/drupal/web/?page=75">Bochum index</a>, entry 7584 starts on p. 455 of vol. 577 of <i>Su wenxue congkan</i>. The next piece starts on p. 461. Look between those two pages for the opening 想不出個生財之道, “I can’t think of a way to get rich.” Print copies are listed at <a href="https://search.library.berkeley.edu/permalink/01UCS_BER/ergbi/alma9913056797906531">Berkeley</a> and <a href="https://catalog.princeton.edu/catalog/99110694713506421">Princeton</a>.</p>
+  <p>To follow the translation itself, look for <i>LXVI. Der Traum</i> in Laufer’s papers at the Field Museum in Chicago. The <a href="https://cdm17032.contentdm.oclc.org/digital/api/collection/p17032coll3/id/1494/download#page=22">finding aid</a> lists a manuscript of shadow plays in Box 55 without naming the pieces. The very next piece in print, <i>Ein Traum</i>, is the dream about the fly.</p>
+  <p>Who saw the proofs? Two days before he <a href="{{ watch_path }}vorwort-vi.webp">signed the preface</a>, Laufer wrote from Chicago to <a href="https://www.journal-argos.org/article/download/4425/3978/7300#page=5">Ernst Kuhn</a>, secretary of the division of the Bavarian Academy that published the book. Munich University Library lists letters dated <a href="https://kalliope-verbund.info/DE-611-HS-3504010">August 22</a>, <a href="https://kalliope-verbund.info/DE-611-HS-3504013">September 7</a> and <a href="https://kalliope-verbund.info/DE-611-HS-3504015">September 8, 1915</a> (Nachl. E. Kuhn 2 Lau 27–29). The catalogue gives the dates. Whether the letters even mention this book is still an open question.</p>
+  {% else %}
+  <p>右边《作夢<b>刨</b>財》，北平抄本，两页。左边《作夢<b>發</b>財》，北平铅印，一页，开头是个光棍上了房。</p>
+  <p><a href="https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=4">刘复的序</a>里有把钥匙。车王府、北平图书馆、故宫的本子各有标记，“不標字的是史語所所藏”。<a href="https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485">刨财这一栏</a>恰好没标字。藏处有了，旧目录里还缺一个能<a href="https://www1.ihp.sinica.edu.tw/storage/w2_file/4603cwYwdtm.pdf#page=18">直接调书的号</a>。</p>
+  <p><a href="https://res-oaw.ruhr-uni-bochum.de/drupal/web/?page=75">波鸿的索引</a>第 7584 条，从《俗文學叢刊》第 577 册第 455 页起。下一篇《兵丁判賞》从第 461 页起。要在这中间找“想不出個生財之道”。<a href="https://search.library.berkeley.edu/permalink/01UCS_BER/ergbi/alma9913056797906531">伯克利</a>和<a href="https://catalog.princeton.edu/catalog/99110694713506421">普林斯顿</a>的馆藏都列了这一册。</p>
+  <p>要追翻译时的数，还得找经手的稿子。芝加哥<a href="https://cdm17032.contentdm.oclc.org/digital/api/collection/p17032coll3/id/1494/download#page=22">劳弗档案第 55 箱</a>题作“影戏手稿”，没列篇名。该找的是 <i>LXVI. Der Traum</i>。再往下一篇 <i>Ein Traum</i>，就骑上苍蝇了。</p>
+  <p>校样还经过谁的手？劳弗在芝加哥<a href="{{ watch_path }}vorwort-vi.webp">给序言落款</a>的前两天，刚给<a href="https://www.journal-argos.org/article/download/4425/3978/7300#page=5">恩斯特·库恩（Ernst Kuhn）</a>写过信。德译本由巴伐利亚科学院的一个学部刊行，库恩正是该学部的秘书。慕尼黑大学图书馆藏有三封信，日期是 1915 年 <a href="https://kalliope-verbund.info/DE-611-HS-3504010">8 月 22 日</a>、<a href="https://kalliope-verbund.info/DE-611-HS-3504013">9 月 7 日</a>和<a href="https://kalliope-verbund.info/DE-611-HS-3504015">9 月 8 日</a>（Nachl. E. Kuhn 2 Lau 27–29）。目录有日期，没附信文。信里提没提这本书，还得翻信才知道。</p>
+  {% endif %}
+</details>

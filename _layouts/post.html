@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<article class="post h-entry{% if page.lang == 'en' %} english{% endif %}" itemscope itemtype="https://schema.org/BlogPosting">
+{% include edition.html %}
+<article class="post h-entry{% if page.layout == 'post' %} tutorial{% endif %}" itemscope itemtype="https://schema.org/BlogPosting">
   <header class="chapter{% unless page.plate %} no-art{% endunless %}">
     <div>
       {% include byline.html entry=page %}
@@ -13,26 +14,28 @@ layout: default
     <img alt="" class="plate-art" src="{{ '/assets/covers/' | append: illustration | append: '.webp' | relative_url }}" width="896" height="505">{% endif %}
   </header>
   <div class="reading">
-    <nav class="contents" aria-label="{% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}" hidden>
+    <nav class="contents" aria-label="{{ ui.toc }}" hidden>
       <details>
-        <summary>{% if page.lang == 'en' %}Contents{% else %}文章目录{% endif %}</summary>
+        <summary>{{ ui.toc }}</summary>
         <ol></ol>
         {% if page.exhibits %}
-        <ul class="quick-links" aria-label="图解与原件">
+        <ul class="quick-links" aria-label="{{ ui.exhibits }}">
           {% for part in page.exhibits %}
           <li><a href="#{{ part.at }}">{% include exhibit-icon.html icon=part.icon %}{{ part.label | escape }}</a></li>
           {% endfor %}
         </ul>
         {% endif %}
-        <a href="#top">{% if page.lang == 'en' %}Back to top{% else %}回到篇首{% endif %} ↑</a>
+        {% include switch.html %}
+        <a href="#top">{{ ui.back }} ↑</a>
       </details>
     </nav>
     <div class="post-content e-content" itemprop="articleBody">{{ content }}</div>
   </div>
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
-  <nav class="afterword" aria-label="继续阅读" lang="zh-CN">
-    {% if page.exhibits %}<a href="{{ '/research/' | relative_url }}">← 研究目录</a>{% endif %}
-    <a href="{{ '/archive/' | relative_url }}">{% unless page.exhibits %}← {% endunless %}全部文章</a>
-    <a href="#top">回到篇首 ↑</a>
+  <nav class="afterword" aria-label="{{ ui.next }}">
+    {% if page.exhibits %}<a href="{{ ui.root | append: 'research/' | relative_url }}">← {{ ui.studies }}</a>{% endif %}
+    <a href="{{ ui.root | append: 'archive/' | relative_url }}">{% unless page.exhibits %}← {% endunless %}{{ ui.all }}</a>
+    {% include switch.html %}
+    <a href="#top">{{ ui.back }} ↑</a>
   </nav>
 </article>

@@ -1,0 +1,5 @@
+{%- assign edition = page.lang | default: site.lang -%}
+{%- assign ui = site.data.ui[edition] -%}
+{%- if include.list -%}
+  {%- assign stories = site.posts | concat: site.translations | where: 'lang', edition | sort: 'date' | reverse -%}
+{%- endif -%}

@@ -93,3 +93,26 @@ footer{margin-top:4px}summary{font-size:.9rem}.vt{padding:9px 10px}.vt button{pa
 }
 @media(max-width:385px){.wrap{padding-left:4vw;padding-right:4vw}.topnav{font-size:.735rem}.sort span{display:none}.step span{display:none}.quick button{font-size:.8rem}#kicker{letter-spacing:0}.vt b{font-size:.78rem}.tiny{display:block}}
 @media print{:root{--ink:#000;--blue:#194596;--dim:#323e4c;--bg:#fff;--height:140mm}.wrap{padding:0}aside,.quick,footer,.step,.topnav a:nth-child(2),.footline{display:none}main{display:block}.paired{grid-template-columns:25% 1fr}.photo img{max-width:100%;max-height:140mm}.photo{height:140mm}a{text-decoration:none}.topnav{height:6mm}.dek{display:none}h1{font-size:20pt;margin:8mm 0 3mm}#reference{margin-top:4mm}}
+
+.topnav .language { border:1px solid var(--line); padding:.4em .9em; border-radius:2em; white-space:nowrap; }
+.topnav a:first-child { margin-right:auto; }
+.topnav .language:hover { background:var(--wash); }
+html:lang(en) #name { font-size:clamp(21px,2.6vw,32px); line-height:1.25; letter-spacing:-.025em; }
+#name small { display:inline-block; margin-left:.55em; color:var(--dim); font:500 .65em/1.55 system-ui,sans-serif; }
+html:lang(en) #kicker,html:lang(en) #list strong { letter-spacing:0; line-height:1.4; }
+html:lang(en) #list strong { padding:3px 7px 3px 2px; }
+html:lang(en) #list button { grid-template-columns:2em minmax(0,1fr) auto; }
+html:lang(en) .quick button { padding:5px 12px; line-height:1.3; height:auto; min-height:38px; }
+html:lang(en) .footline { flex-wrap:wrap; gap:.5rem; }
+html:lang(en) #reference,html:lang(en) #remark { line-height:1.55; }
+html:lang(en) .step { flex-shrink:0; }
+html:lang(en) .find input { font-size:.9rem; }
+@media(max-width:580px) {
+ .topnav { min-height:55px; height:auto; gap:10px; padding:.5em 0; font-size:.79rem; }
+ .topnav .language { padding:.35em .65em; }
+ html:lang(en) .quick { display:grid;grid-template-columns:repeat(3,1fr); }
+ html:lang(en) .quick button { padding:5px; font-size:.82rem; }
+ html:lang(en) .headline { align-items:flex-start; }
+ html:lang(en) .vt div { flex-shrink:0; }
+ html:lang(en) figure figcaption small { display:none; }
+}

@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+Title,Chinese title,Imprint and notes,Original imprint,Year,Institution,Institution (Chinese),Volumes,Surviving parts,Genre,Census ID,Call number,Census query,Checked,Source
+{% for r in site.data.bayi -%}
+"{{ r.title_en }}","{{ r.title }}{% if r.credit %} {{ r.credit }}{% endif %}","{{ r.note_en }}","{{ r.edition }}",{{ r.year }},"{{ r.library_en }}",{{ r.library }},{{ r.size | remove: '册' }},"{{ r.parts }}","{{ r.section }}",{{ r.id }},{{ r.shelf }},{{ r.book }},2026-12-30,https://www.nlc.cn/pcab/zhgjsmsjk/
+{% endfor -%}

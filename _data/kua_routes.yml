@@ -6,6 +6,11 @@
   url: https://www.nianzi.site/大全2011/第一本/对口相声/033_暗八扇/
   beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 大观园, 吕蒙正夸官, 说罚, 花果山]
   note: 吕蒙正之后，许诺下回说错就请客，钱却让对方出。这里取改编的结尾。
+  en:
+    name: "Chang Baofang"
+    title: "An Bashan"
+    source: "As told in the Compendium, vol. 1"
+    note: "After Lü Mengzheng he promises to buy dinner if he gets it wrong again. His partner can pay. This version uses the revised ending."
 - id: kun
   title: 反八扇
   name: 常宝堃
@@ -13,6 +18,11 @@
   url: https://www.nianzi.site/post/1bbecfd6/
   beats: [关帝庙, 铜雀台, 阿房宫, 比茅房, 大观园, 撞气球, 卧龙岗, 爸爸的书房, 下葬]
   note: 开头叫老爷庙。赌完咒还要夸错一回，两个人一块儿说破卧龙岗。
+  en:
+    name: "Chang Baokun"
+    title: "Fan Bashan"
+    source: "Edited by Chang Guitian, 1981"
+    note: "The opening calls it the Lord’s temple. After the oath there’s one more wrong turn. Both men name Sleeping Dragon Ridge together."
 - id: tong
   title: 暗八扇
   name: 佟有为
@@ -20,6 +30,11 @@
   url: https://nianzi.site/post/ac8fcb04/
   beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 大观园, 比茅房, 撞气球, 爸爸的书房, 下葬]
   note: 先说完卧龙岗，再到大观园。赌完咒改夸书香门第，爸爸却不认字。
+  en:
+    name: "Tong Youwei"
+    title: "An Bashan"
+    source: "Tong Youwei and Ma Shuchun, transcript"
+    note: "Sleeping Dragon Ridge comes before Grand View Garden. After the oath he praises the scholarly family. Father can’t read."
 - id: bookAn
   title: 暗八扇
   name: 马三立选本
@@ -27,6 +42,11 @@
   url: https://www.nianzi.site/post/2aec903f/
   beats: [关帝庙, 澡堂子, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 大观园, 吕蒙正夸官, 花果山]
   note: 夸到吕蒙正，又许诺这回准说你家，结果爸爸招呼猴儿兵回山。
+  en:
+    name: "Ma Sanli in print"
+    title: "An Bashan"
+    source: "Selected routines, 2004"
+    note: "At Lü Mengzheng, another promise to get your house right this time. Then Father calls his monkey troops back to the mountain."
 - id: long
   title: 夸住宅
   name: 马三立长版
@@ -35,6 +55,11 @@
   cues: {王半街: 594, 铜雀台: 626, 阿房宫: 677, 卧龙岗: 727, 西湖主: 750, 比茅房: 779, 大观园: 791, 说罚: 968, 进宅子: 1061, 钟表铺搬家: 1177}
   beats: [王半街, 铜雀台, 阿房宫, 卧龙岗, 西湖主, 比茅房, 大观园, 说罚, 进宅子, 钟表铺搬家]
   note: 大观园之后，王家花园说成了黄家花园。两个人抢着挨罚，闹完才到王家大门。
+  en:
+    name: "Ma Sanli on tape"
+    title: "Kua Zhuzhai"
+    source: "Ma Sanli and Wang Fengshan, 19:51"
+    note: "After Grand View Garden he mistakes Huang Family Garden for the Wangs’ garden. They argue over who gets to pay the fine. Only then do they reach the gate."
 - id: jing
   title: 夸住宅
   name: 马敬伯
@@ -42,6 +67,11 @@
   url: https://nianzi.site/post/20695743/
   beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 进宅子, 钟表铺搬家]
   note: 这里写作卧龙冈。赌咒时把撞车换成坐车，接下来就用一块砖比宅子。
+  en:
+    name: "Ma Jingbo in print"
+    title: "Kua Zhuzhai"
+    source: "Ma Jingbo and Wang Baotong, Wuhongtu, 1958"
+    note: "The ridge here is written 卧龙冈. In the oath “hit by a car” becomes “get in a car.” Next he compares the house to a brick."
 - id: liu
   title: 夸住宅
   name: 刘宝瑞
@@ -49,6 +79,11 @@
   url: https://www.nianzi.site/记录稿1960/第二集/2_13_夸住宅/
   beats: [干面胡同, 进宅子, 钟表铺搬家]
   note: 报籍贯，找胡同，烙烧饼。从街上就走到了家门口。
+  en:
+    name: "Liu Baorui"
+    title: "Kua Zhuzhai"
+    source: "As recalled in 1960"
+    note: "Hometown, alley, baking flatbreads. From the street straight to the front door."
 - id: bookKua
   title: 夸住宅
   name: 马三立选本
@@ -56,6 +91,11 @@
   url: https://nianzi.site/post/9893e4cb/
   beats: [王半街, 进宅子, 钟表铺搬家]
   note: 爸爸外号王半街，房子占半条街。顺着这个外号就能进门。
+  en:
+    name: "Ma Sanli in print"
+    title: "Kua Zhuzhai"
+    source: "2004 text with words supplied from audio"
+    note: "Father is called Wang Half-the-Street because his houses take up half a street. His nickname leads straight to the gate."
 - id: zhi
   title: 夸住宅
   name: 马志明
@@ -63,6 +103,11 @@
   url: https://www.nianzi.site/post/f661e590/
   beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 进宅子, 钟表铺搬家]
   note: 这里也赌咒撞气球。转录里说到撞汽车，没写坐汽车。
+  en:
+    name: "Ma Zhiming"
+    title: "Kua Zhuzhai"
+    source: "Ma Zhiming and Huang Zumin, Xiaojiang zaji, 2007"
+    note: "The balloon again. In the transcript a car runs into him. He doesn’t get in."
 - id: jingLive
   title: 夸住宅
   name: 马敬伯录音
@@ -71,3 +116,8 @@
   cues: {铜雀台: 244, 阿房宫: 330, 卧龙岗: 407, 大观园: 515, 撞气球: 579, 玩具车: 626, 卡车: 635, 进宅子: 658, 钟表铺搬家: 892}
   beats: [铜雀台, 阿房宫, 卧龙岗, 大观园, 撞气球, 玩具车, 卡车, 进宅子, 钟表铺搬家]
   note: 坐汽车还不算完，又挑小孩玩的汽车去撞。说到卡车，还得挑车轱辘。
+  en:
+    name: "Ma Jingbo on tape"
+    title: "Kua Zhuzhai"
+    source: "Ma Jingbo and Wang Baotong, undated"
+    note: "After getting in the car he picks a toy car to be hit by. If it has to be a truck, he wants to choose the wheel."

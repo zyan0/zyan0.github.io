@@ -1,0 +1,7 @@
+---
+layout: null
+sitemap: false
+permalink: /en/articles.json
+lang: en
+---
+{% include articles.json %}

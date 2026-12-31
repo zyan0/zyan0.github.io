@@ -1,14 +1,15 @@
 ---
 layout: page
 title: 关于
+alternate: /en/about/
 permalink: /about/
 ---
 
-<div class="portrait" lang="en">
+<div class="portrait">
   <div>
-    <p>Hi, I'm Zheng.</p>
-    <p>I'm a software engineer working on training LLMs.</p>
-    <p>ChatGPT is heavily involved in all the posts here.</p>
+    <p>你好，我是 Zheng。</p>
+    <p>我是软件工程师，做大语言模型训练。</p>
+    <p>这里的每篇文章，ChatGPT 都参与了不少工作。</p>
   </div>
   <img alt="" class="plate-art" src="{{ '/assets/covers/maple.webp' | relative_url }}" width="896" height="505">
 </div>

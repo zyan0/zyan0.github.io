@@ -1,0 +1,5 @@
+{% if page.alternate %}
+  <link rel="alternate" hreflang="{{ edition }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ ui.other }}" href="{{ page.alternate | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{% if edition == site.lang %}{{ page.url | absolute_url }}{% else %}{{ page.alternate | absolute_url }}{% endif %}">
+{% endif %}

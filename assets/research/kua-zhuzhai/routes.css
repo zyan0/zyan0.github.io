@@ -189,3 +189,33 @@
   .research .kua-assembly table { font-size:clamp(.84rem,3.8vw,1rem); }
   .research .kua-assembly :is(td,th) { padding:.65em .1em; }
 }
+
+/* The two columns need room for spoken names in English. */
+html:lang(en) .research .kua-voices p { grid-template-columns:5em 1fr; column-gap:.42em; }
+html:lang(en) .research .views header { display:grid; grid-template-columns:1fr 1.1fr 1fr; text-align:center; gap:.5em; }
+html:lang(en) .views header a { display:grid; gap:2px; }
+html:lang(en) .views header span { gap:.25em; letter-spacing:0; }
+html:lang(en) .splice .sample { grid-template-columns:3.3em minmax(0,1fr) 24% minmax(0,1fr); }
+html:lang(en) .splice .sample span { font-size:.9em; line-height:1.25; }
+html:lang(en) .research .tutors tr>:first-child { width:29%; }
+html:lang(en) .research .tutors th:last-child { width:36%; }
+html:lang(en) .research .tutors small { line-height:1.35; }
+html:lang(en) .research .tutors td b { padding-inline:.1em; }
+html:lang(en) .research .kua-assembly .art li { padding-inline:.14em; }
+html:lang(en) .research .kua-routes .route-lines button { line-height:1.24; }
+@media(max-width:700px) {
+  html:lang(en) .research .kua-assembly .art ol { grid-template-columns:1fr; padding:0 .65em; }
+  html:lang(en) .research .kua-assembly .art li { display:flex; justify-content:space-between; padding:.32em 2%; }
+  html:lang(en) .research .kua-assembly .art li+li { border:0; border-top:1px solid #d6e5dd; }
+  html:lang(en) .research .kua-assembly .art span { padding-left:.35em; }
+  html:lang(en) .views header span:before,html:lang(en) .views header span:after { display:none; }
+  html:lang(en) .views header span { display:block; text-wrap:balance; }
+  html:lang(en) .research .views header { padding:.8em .42em; font-size:clamp(.8rem,3.8vw,1rem); }
+  html:lang(en) .research .views [data-picker] button { font-size:clamp(.72rem,3.25vw,.93rem); letter-spacing:0; padding-inline:1px; }
+  html:lang(en) .research .kua-routes .route-lines button { font-size:clamp(.72rem,3.18vw,.92rem); }
+  html:lang(en) .research .kua-voices p { font-size:.98em; }
+}
+@media(max-width:360px) {
+  html:lang(en) .research #parallels [data-picker] button { font-size:.78rem; padding-inline:2px; }
+  html:lang(en) .research .tutors th { font-size:.78rem; }
+}

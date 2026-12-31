@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+﻿{%- assign data = site.data.bayi_chapters -%}
+Book 書名,Chapter 回,Revision 修訂號,URL 連結,Bench 懶凳,Grand gate 廣亮大門,Tile kiln 瓦窯,Screen wall 影壁,Screen gate 屏門,Dignity (齊) 齊莊中正,Dignity (齋) 齋莊中正,Order and solemnity 整齊嚴肅,Solemnity and order 嚴肅整齊,On the back 背面是,Writing tools 文房四寶,Mirror 穿衣鏡,Vases 插瓶,Peacock tail 孔雀尾,Eight panels 八扇,Beauty 美人圖,Table clock (zuo 1) 坐鐘,Table clock (zuo 2) 座鐘,Wall clock 掛鐘,Paper watch 紙兒表,Tang Bohu 唐伯虎,Mi Yuanzhang 米元章
+{% for row in data -%}
+{% for pair in row %}{% if pair[0] == '書名' %}{% if pair[1] == '大八義' %}Da Bayi{% else %}Xiao Bayi{% endif %}{% else %}{{ pair[1] }}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}
+{% endfor -%}

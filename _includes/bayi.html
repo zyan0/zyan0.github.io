@@ -1,0 +1,80 @@
+{% include edition.html %}
+{% assign copy = site.data.bayi_ui[edition] %}
+{% assign en = false %}{% if edition == 'en' %}{% assign en = true %}{% endif %}
+{% assign essay = ui.root | append: 'research/kua-zhuzhai/' | relative_url %}
+{% assign files = '/assets/research/kua-zhuzhai/' | relative_url %}
+{% assign big = site.data.bayi | where: "book", "大八義" %}
+{% assign small = site.data.bayi | where: "book", "小八義" %}
+<link rel="stylesheet" href="{{ files }}books.css?v=3">
+<script defer src="{{ files }}books.js?v=3"></script>
+<article class="sources rail">
+  <div class="intro">
+    <a class="back" href="{{ essay }}#editions">{{ copy.back }}</a>
+    <h1>{{ copy.title }}</h1>
+    <nav class="within" aria-label="{{ copy.contents }}"><a href="#lengths">{{ copy.sizes }}</a><a href="#desks">{{ copy.rooms }}</a><a href="#phrases">{{ copy.search }}</a><a href="#holdings">{{ copy.catalogue }}</a></nav>
+    <p id="lengths">{{ copy.intro }}</p>
+    <figure class="lengths">
+      <div>
+        <h2>{{ copy.elder }}</h2>
+        <a href="https://zh.wikisource.org/zh-hans/大八義"><span>{{ copy.our }}</span><i style="--chapters:41"></i><b>{{ copy.elderShort }}</b></a>
+        <a href="#b-110000-0101-0051795"><span>{{ copy.oldE }}</span><i style="--chapters:56"></i><b>{{ copy.elderLong }}</b></a>
+      </div>
+      <div>
+        <h2>{{ copy.younger }}</h2>
+        <a href="https://zh.wikisource.org/zh-hans/小八義"><span>{{ copy.our }}</span><i style="--chapters:105"></i><b>{{ copy.youngerShort }}</b></a>
+        <a href="#b-330000-1710-0007272"><span>{{ copy.oldY }}</span><i style="--chapters:120"></i><b>{{ copy.youngerLong }}</b></a>
+      </div>
+      <figcaption>{{ copy.caption }}</figcaption>
+    </figure>
+    <h2>{{ copy.skip }}</h2>
+    <p>{{ copy.first }}<a href="https://zh.wikisource.org/zh-hans/大八義/33">{{ copy.heading }}</a>{{ copy.find }}<a href="https://upload.wikimedia.org/wikipedia/commons/c/cd/NCL-004758338_繡像正續英雄大八義_v.1.pdf#page=7">{{ copy.reprint }}</a>{{ copy.more }}</p>
+    <figure class="find-page">
+      <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=9">
+        <span><img src="{{ files }}da33.jpg" width="478" height="286" alt="{{ copy.altA }}"></span>
+        <strong>{{ copy.labelA }}</strong>
+        {{ copy.descriptionA }}
+      </a>
+      <a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NCL-004758341_繡像正續英雄大八義_v.4.pdf#page=9">
+        <span><img src="{{ files }}da48.jpg" width="478" height="286" alt="{{ copy.altB }}"></span>
+        <strong>{{ copy.labelB }}</strong>
+        {{ copy.descriptionB }}
+      </a>
+      <figcaption>{{ copy.boxes }}<a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NCL-004758341_繡像正續英雄大八義_v.4.pdf#page=10">{{ copy.turn }}</a></figcaption>
+    </figure>
+    <p>{{ copy.earlier }}<a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/NCL-004758340_繡像正續英雄大八義_v.3.pdf#page=7">{{ copy.read }}</a>{{ copy.half }}</p>
+    <p>{{ copy.care }}<a href="https://upload.wikimedia.org/wikipedia/commons/1/1e/Shenbao_1895-07-11.pdf#page=1">{{ copy.ad }}</a>{{ copy.type }}<a href="#b-330000-1710-0007272">{{ copy.three }}</a>{{ copy.copies }}<a href="https://upload.wikimedia.org/wikipedia/commons/0/0f/SSID-12697775_小八義.pdf#page=149">{{ copy.page }}</a>{{ copy.cite }}</p>
+    {% if en %}{% include en/kua-concordance.html %}{% else %}{% include kua-concordance.html %}{% endif %}
+  </div>
+  <section class="holdings" aria-labelledby="holdings-title" id="holdings">
+    <div class="catalog-top">
+      <h2 id="holdings-title">{{ copy.holdings }}</h2>
+      <a href="{{ files }}bayi{% if en %}-en{% endif %}.csv" download="{% if en %}bayi-library-records.csv{% else %}两部八义-古籍普查.csv{% endif %}">{{ copy.download }}</a>
+    </div>
+    <p>{{ copy.method }}</p>
+    <div class="tools" hidden>
+      <div role="group" aria-label="{{ copy.filter }}">
+        <button type="button" data-book="" aria-pressed="true">{% if en %}All {{ site.data.bayi | size }}{% else %}全部 {{ site.data.bayi | size }}{% endif %}</button>
+        <button type="button" data-book="大八義" aria-pressed="false">{% if en %}Da Bayi {{ big.size }}{% else %}大八义 {{ big.size }}{% endif %}</button>
+        <button type="button" data-book="小八義" aria-pressed="false">{% if en %}Xiao Bayi {{ small.size }}{% else %}小八义 {{ small.size }}{% endif %}</button>
+      </div>
+      <input type="search" aria-label="{{ copy.find }}" placeholder="{{ copy.placeholder }}" autocomplete="off">
+    </div>
+    <p class="counter" role="status" hidden></p>
+    <div class="records">
+      {% for book in site.data.bayi %}
+        <div class="entry" data-title="{{ book.book }}" id="b-{{ book.id }}">
+          <div class="when"><b>{% if en %}{{ book.year | default: 'n.d.' }}{% else %}{{ book.year | default: '未详' }}{% endif %}</b><small>{% if en %}{{ book.size | remove: '册' }} {% if book.size == '1册' %}vol.{% else %}vols.{% endif %}{% else %}{{ book.size }}{% endif %}</small></div>
+          <div class="imprint">
+            <h3>{% if en %}{{ book.title_en }}{% else %}{{ book.title }}{% endif %}</h3>
+            {% if en %}<p>{{ book.note_en }}</p><p class="citation" lang="zh-Hant">{{ book.title }}</p>{% endif %}
+            <p lang="zh-Hant">{% if book.credit and book.credit != '（□）□□撰' %}{{ book.credit }}　{% endif %}{{ book.edition }}{% if book.parts %} · {{ book.parts }}{% endif %}{% if book.section %} · {{ book.section | split: "/" | last }}{% endif %}</p>
+          </div>
+          <div class="shelf">{% if en %}<b>{{ book.library_en }}</b><span lang="zh-Hant">{{ book.library }}</span>{% else %}<b>{{ book.library }}</b>{% endif %}<span>{% if en %}Call no. {{ book.shelf }}{% else %}索书号 {{ book.shelf }}{% endif %}</span><a href="#b-{{ book.id }}" aria-label="{% if en %}Go to census ID {{ book.id }}{% else %}定位到普查编号 {{ book.id }}{% endif %}">{{ book.id }}</a></div>
+        </div>
+      {% endfor %}
+    </div>
+    <div class="clear-filter" hidden>{{ copy.none }}<button type="button">{{ copy.clear }}</button></div>
+    <p class="basis">{{ copy.date }}<a href="https://www.nlc.cn/pcab/zhgjsmsjk/">{{ copy.census }}</a>{% if en %} as an external reader, using advanced search and entering 大八義 and 小八義 separately in the title and author field. The {{ site.data.bayi | size }} records cover {{ site.data.bayi | map: 'library' | uniq | size }} institutions. Copies described only under other titles are excluded. The records locate books. Checking the words still takes a page-by-page comparison.{% else %}，选馆外用户、高级检索，在“题名著者”栏分查“大八義”和“小八義”。共 {{ site.data.bayi | size }} 条，涉及 {{ site.data.bayi | map: 'library' | uniq | size }} 家收藏单位。表中不列只用别名著录的书。书目能证明馆藏情况，具体唱词还须逐页比读。{% endif %}</p>
+    <a class="back" href="{{ essay }}#editions">{{ copy.return }}</a>
+  </section>
+</article>

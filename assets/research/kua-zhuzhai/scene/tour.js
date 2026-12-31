@@ -23,11 +23,35 @@
   ];
   const canopy = ['天棚','夏景天，高搭天棚','说到“吉星高照”，院子上空又多了一层。这里把天棚画成苇席，取“三丈六”的高敞之意，高度未按尺折算。',
       [10,13.5,22],[0,5,1],42,60,[['吉星高照',0,9.18,4.8]]];
+  const english = document.documentElement.lang === 'en';
+  // Camera settings and annotation positions stay shared across editions.
+  if (english) {
+    const descriptions = [
+      ['Overview', 'From the street to the house', 'The house is on the north side of the street. Follow the central path from the screen wall. Try “Gate 2” and “Look back” to read both sides.'],
+      ['Wall', 'Look across the street', 'The two wings of the screen wall angle in toward you, like the strokes of 八. Turn around to face the front gate.'],
+      ['Gate 1', 'Four scholar trees, two benches', 'Outside, stones for mounting and dismounting and a post to tie up a horse. Look below the two electric lamps for the benches.'],
+      ['Gate 2', '斋庄中正 · Dignity and uprightness', 'Four green panels, flecked with gold. Read the squares from right to left. Xiao Bayi writes the first character 齐, also pronounced zhāi here.'],
+      ['Look back', '严肃整齐 · Solemnity and order', 'Read right to left. In Da Bayi, Li Cui sees the same words in reverse order, 整齐严肃. The waiter hasn’t even opened the gate yet.'],
+      ['Court', 'Square paving, plants in pairs', 'Five bays to the north, a wing on either side. Select “Garden” to face the east wing and see three things named in one breath.'],
+      ['Plan', 'Which side gets the kitchen?', 'North starts at the top. Ma Jingbo and Wang Baotong put the kitchen east, the privy west. The study at the south end faces north.'],
+      ['Garden', 'Pomegranate, fish tank, oleander', 'Left to right, just as the comic lists them. A Record of the Seasons in Beijing says to put the fish tank between the two plants.'],
+      ['Inside', 'A study for receiving guests', 'A square hardwood table and two rosewood chairs. Then writing tools, paintings and clocks. I chose where to put the clocks and illustrated the subjects of the paintings.'],
+      ['Awning', 'Raise the summer awning', '“A lucky star shines above.” A reed mat canopy goes up over the court. The recital gives a height of 3 zhang and 6 chi. The model suggests the height without reproducing it to scale.']
+    ];
+    [...stops, canopy].forEach((stop, i) => stop.splice(0, 3, ...descriptions[i]));
+  }
   const params = new URLSearchParams(location.search);
   const initial=Number(params.get('view'));
   let index = stops[initial] ? initial : 0, roof=false, labels=true, model;
   const embedded = window.self !== window.top;
-  $('open').hidden=!embedded;
+  const localPage = english ? './en.html' : './';
+  const otherPage = english ? './' : './en.html';
+  if (!embedded) {
+    $('open').removeAttribute('target');
+    $('open').textContent = english ? '中文' : 'English';
+    $('open').hreflang = english ? 'zh-CN' : 'en';
+    $('open').lang = $('open').hreflang;
+  }
   const buttons = stops.map(([name],i)=>{
     const btn = document.createElement('button');
     btn.textContent=name;
@@ -40,13 +64,15 @@
     index=(i+stops.length)%stops.length;
     roof=showRoof;
     const view=roof?canopy:stops[index];
-    $('open').href='./?view='+index+(roof?'&awning=1':'');
+    const query = '?view='+index+(roof?'&awning=1':'');
+    $('open').href=(embedded ? localPage : otherPage) + query;
+    const current = new URL(localPage + query, location.href);
     // Standalone links preserve the viewpoint when copied or reloaded.
-    if (!embedded && location.protocol.startsWith('http') && location.href!==$('open').href) {
-      history.replaceState(history.state,'',$('open').href);
+    if (!embedded && location.protocol.startsWith('http') && location.href!==current.href) {
+      history.replaceState(history.state,'',current.href);
     }
     if(!model) $('poster').src='views/'+(roof?7:index===7?'flowers':index)+'.jpg?v=2';
-    $('poster').alt=view[1]+'。'+view[2];
+    $('poster').alt=view[1]+(english?'. ':'。')+view[2];
     $('title').textContent=view[1];
     $('copy').textContent=view[2];
     buttons.forEach((btn,i)=>{
@@ -55,11 +81,11 @@
     });
     // The static views work while the 3D module loads. Only the model has labels.
     $('labels').hidden=!model;
-    $('awning').hidden=view[0]==='屋里';
+    $('awning').hidden=view===stops[8];
     $('toggles').hidden=$('awning').hidden && $('labels').hidden;
     $('awning').setAttribute('aria-pressed',roof);
-    $('awning').textContent=roof?'收天棚':'搭天棚';
-    if (model) model.show(view,roof,labels);
+    $('awning').textContent=english ? (roof?'Fold awning':'Awning') : (roof?'收天棚':'搭天棚');
+    if (model) model.show(view,roof,labels,view===stops[8]);
   }
   $('next').onclick=()=>go(index+1);
   $('prev').onclick=()=>go(index-1);
@@ -73,12 +99,12 @@
     $('names').replaceChildren();
     $('tools').hidden=true;
     $('poster').hidden=false;
-    $('guide').textContent='静态视图 · 点下方切换';
+    $('guide').textContent=english ? 'Still views · Choose below' : '静态视图 · 点下方切换';
     go(index,roof);
   }
   $('awning').onclick=()=>go(index,!roof);
   go(index,params.get('awning')==='1');
-  import('./viewer.js?v=3').then(({createViewer})=>{
+  import('./viewer.js?v=4').then(({createViewer})=>{
     const links = {'正房':5,'正房五间':5,'二门':3,'大门':2,'街门':2,'八字影壁':1,'倒座书房':8};
     const jump = {};
     for (const [name,id] of Object.entries(links)) jump[name]=()=>{
@@ -95,7 +121,8 @@
       $('labels').setAttribute('aria-pressed',labels);
       $('names').hidden=!labels;
     };
-    $('guide').textContent=matchMedia('(pointer:coarse)').matches?'拖动旋转 · 双指缩放':'拖动旋转 · 点按缩放';
+    const touch = matchMedia('(pointer:coarse)').matches;
+    $('guide').textContent=english ? (touch?'Drag · Pinch':'Drag · Zoom ±') : (touch?'拖动旋转 · 双指缩放':'拖动旋转 · 点按缩放');
     go(index,roof);
     $('poster').hidden=true;
   }).catch(error=>{

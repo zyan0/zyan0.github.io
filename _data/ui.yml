@@ -1,0 +1,64 @@
+zh-CN:
+  root: /
+  feed: /zh/feed.xml
+  feed_label: 中文
+  other: en
+  switch: English
+  switch_hint: Read in English
+  home: 首页
+  nav: 主导航
+  skip: 跳至正文
+  research: 研究
+  archive: 归档
+  about: 关于
+  search: 搜索文章
+  query: 搜索标题或正文
+  close: 关闭搜索
+  subscribe: 订阅 RSS
+  social: 站外链接
+  browse: 浏览全部文章
+  read: 阅读全文
+  more: 更多文章
+  all: 全部文章
+  archives: 全部归档
+  heading: 文章归档
+  featured: 精选文章
+  updated: 增订
+  other_topic: 随笔
+  toc: 文章目录
+  exhibits: 图解与原件
+  back: 回到篇首
+  next: 继续阅读
+  studies: 研究目录
+en:
+  root: /en/
+  feed: /en/feed.xml
+  feed_label: English
+  other: zh-CN
+  switch: 中文
+  switch_hint: 阅读中文版
+  home: Home
+  nav: Main navigation
+  skip: Skip to content
+  research: Research
+  archive: Archive
+  about: About
+  search: Search articles
+  query: Search titles or text
+  close: Close search
+  subscribe: Subscribe via RSS
+  social: Elsewhere
+  browse: Browse all articles
+  read: Read story
+  more: More stories
+  all: All articles
+  archives: Full archive
+  heading: Archive
+  featured: Featured
+  updated: Updated
+  other_topic: Essays
+  toc: Contents
+  exhibits: Figures and sources
+  back: Back to top
+  next: Keep reading
+  studies: Research

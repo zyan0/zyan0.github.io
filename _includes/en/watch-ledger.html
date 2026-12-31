@@ -1,0 +1,32 @@
+<figure class="watch-ledger" id="ledger" data-compare data-start="3" aria-labelledby="watch-caption">
+  <figcaption id="watch-caption">Six counts, from diamonds to ingots <small>Open a scan for the full page</small></figcaption>
+  <div data-picker role="group" aria-label="Choose a treasure to compare the Chinese and German texts" hidden>
+    {% for entry in site.data.watch_ledger %}<button type="button">{{ entry.label_en }}</button>{% endfor %}
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    {% for entry in site.data.watch_ledger %}
+    <div data-sheet>
+      <div class="watch-pair">
+        <a data-watch-scan href="{{ watch_path }}yan-752.webp" aria-label="Chinese, page 752. {{ entry.cn }}">
+          <span class="watch-meta">Chinese <small>p. 752</small></span>
+          <span class="watch-lens watch-cn">
+            {% for line in entry.right %}{% include watch-strip.html line=line %}{% endfor %}
+          </span>
+          <span class="watch-transcript" lang="zh">{{ entry.cn }}</span>
+        </a>
+        <a data-watch-scan href="{{ watch_path }}traum-440.webp" aria-label="German, page 440. {{ entry.de }}">
+          <span class="watch-meta">German <small>p. 440</small></span>
+          <span class="watch-lens watch-de">
+            {% for line in entry.lines %}
+            {% unless forloop.first %}<small>{% if entry.same_line %}End of the same line{% else %}Next line{% endif %}</small>{% endunless %}
+            {% include watch-strip.html line=line german=true %}
+            {% endfor %}
+          </span>
+          <span class="watch-transcript" lang="de">{{ entry.de }}</span>
+        </a>
+      </div>
+      <div class="watch-result"><b>{{ entry.count_en | default: entry.count }}</b><span>{{ entry.note_en }}</span></div>
+    </div>
+    {% endfor %}
+  </div>
+</figure>

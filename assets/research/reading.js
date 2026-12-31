@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const resume = document.createElement('button');
   resume.type = 'button';
   resume.className = 'return-link';
-  resume.textContent = '回到刚才那句';
+  resume.textContent = document.documentElement.lang === 'en' ? 'Back to where I was' : '回到刚才那句';
   resume.hidden = true;
   document.body.append(resume);
   let origin;

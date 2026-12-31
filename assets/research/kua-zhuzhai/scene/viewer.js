@@ -7,7 +7,15 @@ import { addGarden } from './garden.js?v=2';
 export function createViewer(stage,names,embedded,failed,jump) {
   const renderer = new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});
   const canvas=renderer.domElement;
-  canvas.setAttribute('aria-label','可拖动旋转的宅院模型。用左右方向键切换视角。');
+  const english = document.documentElement.lang === 'en';
+  const namesEn = {
+    '正房':'Main house', '正房五间':'Five bays', '大门':'Gate 1', '街门':'Gate 1', '二门':'Gate 2',
+    '八字影壁':'Screen wall', '懒凳':'Bench', '拴马桩':'Hitching post', '石榴树':'Pomegranate',
+    '养鱼缸':'Fish tank', '西厢房':'West wing', '东厢房':'East wing', '茅房':'Privy', '厨房':'Kitchen',
+    '倒座书房':'Study', '夹竹桃':'Oleander', '笔墨纸砚':'Writing tools', '座钟':'Table clock',
+    '挂钟':'Wall clock', '美人图':'Beauty', '山水':'Landscape', '吉星高照':'A lucky star shines above'
+  };
+  canvas.setAttribute('aria-label', english ? 'Drag to turn the house. Change views with the left and right arrow keys.' : '可拖动旋转的宅院模型。用左右方向键切换视角。');
   canvas.tabIndex=0;
   stage.prepend(canvas);
   const scene=new T.Scene(), camera=new T.PerspectiveCamera(45,1,.06,220);
@@ -57,7 +65,7 @@ export function createViewer(stage,names,embedded,failed,jump) {
     for(const [point,tag] of pins){
       const q=point.clone().project(camera);
       const x=(1+q.x)*stage.clientWidth/2,y=(1-q.y)*stage.clientHeight/2;
-      const half=tag.textContent.length*(stage.clientWidth<621?6:7)+(stage.clientWidth<621?6:10);
+      const half=tag.textContent.length*(stage.clientWidth<621?(english?3.4:6):(english?4.2:7))+(stage.clientWidth<621?7:11);
       tag.hidden= Math.abs(q.z)>1 || x<half || x>stage.clientWidth-half || y<40 ||
         y>stage.clientHeight-46 || used.some(([a,b,w])=>Math.abs(a-x)<half+w && Math.abs(b-y)<(stage.clientWidth<621?25:34));
       if(tag.hidden) continue;
@@ -90,9 +98,8 @@ export function createViewer(stage,names,embedded,failed,jump) {
     controls.dispose();
     failed();
   });
-  function show(next,awning,labels){
+  function show(next,awning,labels,indoors){
     view=next;
-    const indoors=view[0]==='屋里';
     if(indoors && !room) room=buildParlour();
     const world=indoors?room:scene;
     controls.minAzimuthAngle=indoors?-.69:-Infinity;
@@ -107,12 +114,13 @@ export function createViewer(stage,names,embedded,failed,jump) {
     names.replaceChildren();
     names.hidden=!labels;
     pins=view[7].map(([label,...coords])=>{
+      const text = english ? namesEn[label] : label;
       const tag=document.createElement(jump[label]?'button':'span');
       if(jump[label]){
         tag.onclick=jump[label];
-        tag.setAttribute('aria-label','去看'+label);
+        tag.setAttribute( 'aria-label',(english?'See ':'去看')+text);
       }
-      tag.textContent=label;
+      tag.textContent=text;
       names.append(tag);
       return [new T.Vector3(...coords),tag];
     });

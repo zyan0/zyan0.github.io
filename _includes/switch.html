@@ -1,0 +1,3 @@
+{%- if page.alternate -%}
+  <a class="language" href="{{ page.alternate | relative_url }}" hreflang="{{ ui.other }}" lang="{{ ui.other }}" aria-label="{{ ui.switch_hint }}" title="{{ ui.switch_hint }}">{{ ui.switch }}</a>
+{%- endif -%}

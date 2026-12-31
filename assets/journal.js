@@ -1,3 +1,5 @@
+const inEnglish = document.documentElement.lang === 'en';
+
 // Keep the article index off the reading path. Search runs entirely in the browser.
 function prepareSearch(dialog) {
   const trigger = document.querySelector('.open-search');
@@ -19,7 +21,7 @@ function prepareSearch(dialog) {
       keys.forEach(key => featured.set(lower(String(key)), id));
     }
     for (const {at,label} of entry.exhibits || []) featured.set(lower(label), at);
-    const index = lower([entry.title,entry.alternate,aliases,entry.topic,entry.date,body].join(' '));
+    const index = lower([entry.title,entry.otherTitle,entry.alternate,aliases,entry.topic,entry.date,body].join(' '));
     const sections = [];
     let last = 0, container;
     for (const [id, phrase] of entry.anchors || []) {
@@ -37,7 +39,9 @@ function prepareSearch(dialog) {
     const query = lower(field.value.trim());
     const key = query.replace(/^[《「]|[》」]$/g, '');
     const hits = articles.filter(a => a.index.includes(query) || a.featured.has(key));
-    status.textContent = !query ? '全部文章' : hits.length ? '找到 ' + hits.length + ' 篇文章' : '没找到相符的文章，试试别的词。';
+    status.textContent = inEnglish
+      ? (!query ? 'All articles' : hits.length ? hits.length + (hits.length === 1 ? ' article' : ' articles') : 'No matches. Try another word.')
+      : !query ? '全部文章' : hits.length ? '找到 ' + hits.length + ' 篇文章' : '没找到相符的文章，试试别的词。';
     results.replaceChildren();
     for (const a of hits) {
       const link = document.createElement('a');
@@ -80,14 +84,14 @@ function prepareSearch(dialog) {
     field.focus();
     field.select();
     if (articles) return;
-    status.textContent = '正在载入文章…';
+    status.textContent = inEnglish ? 'Loading articles…' : '正在载入文章…';
     try {
       const response = await fetch(dialog.dataset.index);
       if (!response.ok) throw new Error();
       articles = (await response.json()).map(prepare);
       render();
     } catch {
-      status.textContent = '暂时无法载入文章，请从归档浏览。';
+      status.textContent = inEnglish ? 'Couldn’t load the index. Browse the archive instead.' : '暂时无法载入文章，请从归档浏览。';
     }
   }
   trigger.hidden = false;
@@ -163,3 +167,42 @@ function makeContents(nav) {
 }
 const contents = document.querySelector('.contents');
 if (contents) makeContents(contents);
+
+// Each edition is a full page. Preserve a shared target (even inside a
+// collapsed note) or follow the section the reader has scrolled to.
+function pairEditions() {
+  const links = document.querySelectorAll('a.language');
+  if (!links.length) return;
+  const story = document.querySelector('.post-content');
+  const headings = story ? [...story.querySelectorAll('.research > h2, :scope > h1, :scope > h2')] : [];
+  function setHash(hash) {
+    for (const link of links) link.hash = hash;
+  }
+  function update() {
+    let target;
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); }
+    catch { /* An invalid fragment should never prevent switching editions. */ }
+    let section;
+    for (const heading of headings) {
+      if (heading.getBoundingClientRect().top > innerHeight * 0.28) break;
+      section = heading;
+    }
+    if (target && target !== document.body) {
+      const rect = target.getBoundingClientRect();
+      if (!section || (rect.top < innerHeight && rect.bottom > 0)) {
+        setHash(location.hash);
+        return;
+      }
+    }
+    setHash(section ? '#' + encodeURIComponent(section.id) : '');
+  }
+  for (const link of links) {
+    link.addEventListener('pointerenter', update);
+    link.addEventListener('focus', update);
+    link.addEventListener('click', update);
+  }
+  addEventListener('hashchange', update);
+  addEventListener('pageshow', update);
+  update();
+}
+pairEditions();

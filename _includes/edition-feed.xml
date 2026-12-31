@@ -1,0 +1,22 @@
+{%- include edition.html list=true -%}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ edition }}">
+  <title>{{ site.title | xml_escape }} · {{ ui.feed_label | xml_escape }}</title>
+  <id>{{ ui.feed | absolute_url }}</id>
+  <link rel="self" type="application/atom+xml" href="{{ ui.feed | absolute_url }}"/>
+  <link rel="alternate" type="text/html" href="{{ ui.root | absolute_url }}"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <author><name>Zheng</name></author>
+  {% for story in stories limit:20 %}
+  {% assign url = story.url | absolute_url %}
+  <entry xml:base="{{ url }}">
+    <title>{{ story.title | xml_escape }}</title>
+    <id>{{ url }}</id>
+    <link rel="alternate" type="text/html" hreflang="{{ edition }}" href="{{ url }}"/>
+    {% if story.alternate %}<link rel="alternate" type="text/html" hreflang="{{ ui.other }}" href="{{ story.alternate | absolute_url }}"/>{% endif %}
+    <published>{{ story.date | date_to_xmlschema }}</published>
+    <updated>{{ story.last_modified_at | default: story.date | date_to_xmlschema }}</updated>
+    <summary>{{ story.deck | default: story.excerpt | strip_html | normalize_whitespace | xml_escape }}</summary>
+    <content type="html">{{ story.content | xml_escape }}</content>
+  </entry>
+  {% endfor %}
+</feed>

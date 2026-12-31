@@ -1,3 +1,4 @@
+{% include edition.html %}
 <!doctype html>
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 <head>
@@ -5,49 +6,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   {% seo %}
-  {% feed_meta %}
+  {% include languages.html %}
+  {% include feeds.html %}
   <link rel="icon" href="{{ '/assets/z.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=4">
-  <script defer src="{{ '/assets/journal.js' | relative_url }}?v=2"></script>
+  <link rel="stylesheet" href="{{ '/assets/journal.css' | relative_url }}?v=6">
+  <script defer src="{{ '/assets/journal.js' | relative_url }}?v=5"></script>
 </head>
 <body id="top">
-  <a href="#main" class="skip" lang="zh-CN">跳至正文</a>
-  <header class="masthead rail" lang="zh-CN">
-    <a class="brand" aria-label="{{ site.title | escape }} 首页" href="{{ '/' | relative_url }}" rel="author"><img width="33" height="33" src="{{ '/assets/z.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
-    <nav aria-label="主导航">
-      <a class="home-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>首页</a>
-      <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% elsif page.categories contains 'research' %} aria-current="location"{% endif %}>研究</a>
-      <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>归档</a>
-      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>关于</a>
+  <a href="#main" class="skip">{{ ui.skip }}</a>
+  <header class="masthead rail">
+    <a class="brand" aria-label="{{ site.title | escape }} {{ ui.home }}" href="{{ ui.root | relative_url }}" rel="author"><img width="33" height="33" src="{{ '/assets/z.svg' | relative_url }}" alt="">{{ site.title | escape }}</a>
+    <nav aria-label="{{ ui.nav }}">
+      {% assign research_url = ui.root | append: 'research/' %}
+      {% assign archive_url = ui.root | append: 'archive/' %}
+      {% assign about_url = ui.root | append: 'about/' %}
+      <a class="home-link" href="{{ ui.root | relative_url }}"{% if page.url == ui.root %} aria-current="page"{% endif %}>{{ ui.home }}</a>
+      <a href="{{ ui.root | append: 'research/' | relative_url }}"{% if page.url == research_url %} aria-current="page"{% elsif page.categories contains 'research' %} aria-current="location"{% endif %}>{{ ui.research }}</a>
+      <a href="{{ ui.root | append: 'archive/' | relative_url }}"{% if page.url == archive_url %} aria-current="page"{% endif %}>{{ ui.archive }}</a>
+      <a href="{{ ui.root | append: 'about/' | relative_url }}"{% if page.url == about_url %} aria-current="page"{% endif %}>{{ ui.about }}</a>
+      {% include switch.html %}
       <span class="nav-rule"></span>
-      <button class="open-search" type="button" aria-label="搜索文章" aria-haspopup="dialog" title="搜索文章 (/)" hidden>
+      <button class="open-search" type="button" aria-label="{{ ui.search }}" aria-haspopup="dialog" title="{{ ui.search }} (/)" hidden>
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5.5 5.5"/></svg>
       </button>
-      <a class="nav-rss" href="{{ '/feed.xml' | relative_url }}" aria-label="订阅 RSS" title="RSS">
+      <a class="nav-rss" href="{{ ui.feed | relative_url }}" aria-label="{{ ui.subscribe }}" title="RSS">
         <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="4.8" cy="19.2" r="1.9" fill="currentColor" stroke="none"/><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" stroke-width="2.1"/></svg>
       </a>
     </nav>
   </header>
   <main id="main">{{ content }}</main>
-  <footer class="colophon rail" lang="zh-CN">
+  <footer class="colophon rail">
     <span>© {{ site.time | date: '%Y' }} Zheng</span>
-    <nav aria-label="站外链接">
+    <nav aria-label="{{ ui.social }}">
       <a href="mailto:{{ site.email | escape }}">Email</a>
       <a href="https://github.com/{{ site.github_username | escape }}" rel="me">GitHub</a>
       <a href="https://x.com/{{ site.twitter_username | escape }}" rel="me">X</a>
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      <a href="{{ ui.feed | relative_url }}">RSS</a>
     </nav>
   </footer>
-  <dialog id="search" aria-label="搜索文章" lang="zh-CN" data-index="{{ '/articles.json' | relative_url }}?v=3">
+  <dialog id="search" aria-label="{{ ui.search }}" data-index="{{ ui.root | append: 'articles.json' | relative_url }}?v=6">
     <div role="search">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5.5 5.5"/></svg>
-      <input type="search" autocomplete="off" aria-label="搜索标题或正文" placeholder="搜索标题或正文" autofocus>
-      <button aria-label="关闭搜索" type="button"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M4 16 16 4"/></svg></button>
+      <input type="search" autocomplete="off" aria-label="{{ ui.query }}" placeholder="{{ ui.query }}" autofocus>
+      <button aria-label="{{ ui.close }}" type="button"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M4 16 16 4"/></svg></button>
     </div>
     <p role="status"></p>
     <div class="results"></div>
-    <a class="index-link" href="{{ '/archive/' | relative_url }}">浏览全部文章 →</a>
+    <a class="index-link" href="{{ ui.root | append: 'archive/' | relative_url }}">{{ ui.browse }} →</a>
   </dialog>
 </body>
 </html>

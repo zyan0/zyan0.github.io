@@ -63,3 +63,21 @@ p { font-size:15px; line-height:1.65; margin:0 }
   #tools button+button { border-top:none }
 }
 @media print { #tools,#toggles,#guide,#open { display:none } }
+
+:lang(en) #tour button { font-size:clamp(12px,1.9vw,15px); letter-spacing:0; white-space:normal; line-height:1.1; }
+:lang(en) #head { letter-spacing:0; }
+:lang(en) #names :is(span,button) { font-family:system-ui,sans-serif; }
+@media(max-width:660px) {
+  :lang(en) #tour { display:grid; grid-template-columns:repeat(5,1fr); }
+  :lang(en) #tour button { min-height:36px; padding:4px 2px; }
+  :lang(en) #tour button:last-child { grid-column:span 2; }
+  :lang(en) #card { padding-block:8px; min-height:139px; }
+  :lang(en) #card p { font-size:13px; line-height:1.45; }
+  :lang(en) #card h1 { font-size:15px; line-height:1.25; }
+  :lang(en) #guide { font-size:11px; padding-inline:4px; }
+  :lang(en) #toggles button { font-size:12px; padding-inline:6px; }
+}
+@media(max-height:490px) {
+  :lang(en) #card { min-height:0; }
+  :lang(en) #card p { line-height:1.3; font-size:12px; }
+}

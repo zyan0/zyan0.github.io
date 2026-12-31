@@ -3,42 +3,6 @@ title: 研究
 permalink: /research/
 description: 逛《夸住宅》的三维宅院，查《燕影剧》的子儿表，对读《淮南子》书影，翻看横滨苗圃目录。
 layout: default
+alternate: /en/research/
 ---
-<section class="studies rail">
-  <div class="section-cap">
-    <h1>研究</h1>
-    <a href="{{ '/archive/' | relative_url }}">全部归档 {% include arrow.html %}</a>
-  </div>
-  {% assign featured = site.categories.research | where: 'featured', true %}
-  {% assign rest = site.categories.research | where_exp: 'p', 'p.featured != true' %}
-  {% assign studies = featured | concat: rest %}
-  {% for entry in studies %}
-  <article class="study">
-    {% assign exhibit = entry.exhibits | first %}
-    {% if exhibit and entry.artifact %}
-    <a class="object-link" href="{{ entry.url | relative_url }}#{{ exhibit.at }}">
-      {% if entry.facsimile %}
-      {% assign scan = entry.facsimile %}
-      <svg class="page-detail" viewBox="{{ scan.view }}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <image href="{{ '/assets/research/' | append: entry.artifact | relative_url }}" width="{{ scan.width }}" height="{{ scan.height }}"/>
-        <rect x="{{ scan.x }}" y="{{ scan.y }}" width="{{ scan.w }}" height="{{ scan.h }}"/>
-      </svg>
-      {% else %}
-      <img class="object-{{ entry.plate }}" src="{{ '/assets/research/' | append: entry.artifact | relative_url }}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}>
-      {% endif %}
-      <span>{% include exhibit-icon.html icon=exhibit.icon %}{{ exhibit.label | escape }}</span>
-    </a>
-    {% endif %}
-    <div>
-      {% include byline.html entry=entry %}
-      <h2><a href="{{ entry.url | relative_url }}">{% include title-phrases.html title=entry.title %}{% include arrow.html %}</a></h2>
-      <p>{{ entry.finding | default: entry.excerpt | strip_html | strip | escape }}</p>
-      <ul class="quick-links">
-        {% for part in entry.exhibits offset:1 %}
-        <li><a href="{{ entry.url | relative_url }}#{{ part.at }}">{% include exhibit-icon.html icon=part.icon %}{{ part.label | escape }}</a></li>
-        {% endfor %}
-      </ul>
-    </div>
-  </article>
-  {% endfor %}
-</section>
+{% include research.html %}

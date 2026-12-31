@@ -1,4 +1,5 @@
 ---
+alternate: /en/research/kua-zhuzhai/
 topic: 曲艺
 plate: court
 finding: 相声里的一架屏门，在两本《八义》里各找着一面。可两面怎么都是正面？
@@ -305,7 +306,7 @@ excerpt: 把《大八义》和《小八义》都翻到第三十三回。一本�
   <summary><b>站在二门里，回头能看见什么？</b><small>三维宅院、倒座书房和《燕京岁时记》里的鱼缸</small></summary>
 
 <figure class="courtyard" id="courtyard">
-  <iframe title="跟着《夸住宅》逛一趟宅院，可旋转、缩放、切换视角" src="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}?view=3&amp;v=4" width="960" height="660" loading="lazy"></iframe>
+  <iframe title="跟着《夸住宅》逛一趟宅院，可旋转、缩放、切换视角" src="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}?view=3&amp;v=5" width="960" height="660" loading="lazy"></iframe>
   <figcaption>照马敬伯、王宝童本搭的<a href="{{ '/assets/research/kua-zhuzhai/scene/' | relative_url }}" target="_blank" rel="noopener">三维宅院</a>。选“回头”看屏门背面，选“花木”看鱼缸，选“屋里”看字画和钟表。<a href="#eight">回到两本《八义》对读题字 ↑</a><br>房间数、跨院用途和题字依台词，鱼缸参照<a href="https://upload.wikimedia.org/wikipedia/commons/7/7d/NLC892-GBZX0301015772-297274_%E7%87%95%E4%BA%AC%E6%AD%B2%E6%99%82%E8%A8%98_%E4%B8%80%E5%8D%B7.pdf#page=38">《燕京岁时记》原页</a>摆在当中。方位、尺寸和样式有推想。条案前的桌椅照台词摆。两轴画按题材另绘，钟表的位置是我选的。<br>跟着马敬伯、王宝童听一遍　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=720">二门 12:00</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=731">天棚 12:11</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=764">鱼缸 12:44</a>　<a href="https://www.bilibili.com/video/BV1Y2JizxErw/?p=167&amp;t=839">字画 13:59</a></figcaption>
 </figure>
 

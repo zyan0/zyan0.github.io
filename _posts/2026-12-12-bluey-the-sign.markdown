@@ -1,4 +1,5 @@
 ---
+alternate: /en/research/bluey-the-sign/
 topic: 动画
 plate: horse
 finding: 《淮南子》里的老人反问了三回。农夫多答的那一声 We’ll see，能在英文流传的故事里找到。
