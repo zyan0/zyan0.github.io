@@ -187,3 +187,18 @@ html:lang(en) .watch-history :is(td,th) { overflow-wrap:anywhere; }
   html:lang(en) .watch-evidence span { font-size:11px; }
   html:lang(en) .watch-evidence a:first-child span { white-space:nowrap; }
 }
+
+.research .watch-spade { max-width:500px; margin:1.55em auto; }
+.watch-spade > div { background:var(--paper); border-radius:12px; padding:0 clamp(10px,4vw,26px); }
+.watch-spade > div > div { display:flex; align-items:center; justify-content:space-between; gap:.5rem; padding:14px 0; }
+.watch-spade > div > div + div { border-top:1px solid var(--line); }
+.watch-spade > div > div > span { font:500 clamp(14px,4vw,17px)/1.4 var(--sans); white-space:nowrap; }
+.watch-spade small { display:block; font:400 12px/1.55 var(--sans); font-variant-numeric:tabular-nums; color:#53617a; }
+.watch-spade strong {
+  width:8.8em; font:500 clamp(16px,5.15vw,29px)/1.55 var(--sans);
+  letter-spacing:.1em; color:var(--type); white-space:nowrap;
+}
+.watch-spade strong span { margin-inline-start:1.1em; }
+.watch-spade mark { color:#472f00; background:#ffe9a7; border-radius:3px; }
+.watch-spade b { color:var(--blue); font-weight:700; }
+.research .watch-spade figcaption { margin:.6em auto 0; text-align:left; }

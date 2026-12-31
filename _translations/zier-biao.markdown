@@ -3,7 +3,7 @@ alternate: "/research/zier-biao/"
 layout: research
 title: "What Happened to the Two Missing Watches?"
 date: 2026-12-31 07:00:00 +0000
-last_modified_at: 2026-12-31 08:49:00 +0000
+last_modified_at: 2026-12-31 09:01:00 +0000
 lang: "en"
 categories: research
 permalink: "/en/research/zier-biao/"
@@ -17,6 +17,7 @@ artifact: zier-biao/giles-1892.jpg
 facsimile: { width: 820, height: 353, view: "0 0 650 353", x: 34, y: 148, w: 579, h: 72 }
 watch: true
 lookup:
+  - [spade, CD440, C12-124, C15-151, 做夢刨財, 刨財, 傅斯年, 元宝窖, 元寶窖, 一刨, two records, Fu Ssu-nien, pit of ingots]
   - [manuscript, 577, 455, Field Museum, Berkeley, Princeton, Box 55, Manuscript of Shadow Plays, 史语所, 菲尔德, 伯克利, 普林斯顿, 作夢發財, 手稿, 55 箱, 校样, 校樣, 库恩, 慕尼黑, Kuhn, Munich, proofs, 3504010, 7584, 577 册]
   - [watch, 子儿表, 子兒表, 怀表, 女表, 翟理斯, 华英字典, 四声联珠, 徐五, 国语辞典, "pocket watch", "Giles", "zier biao", "zǐr biǎo", "dictionary"]
   - [bride, 嫁妆, 女士表, Damenuhr, 钟表]
@@ -25,12 +26,13 @@ lookup:
   - [hu-note, 译注, 汉语原文, 说话的老人, Der Traum, Ein Traum]
   - [silver, 元宝, Silber, 金银, "silver", "ingots"]
   - [type, 排字, 铅字, 七十二, 勘误]
-  - [dig, 做梦刨财, 作梦刨财, 作夢刨財, 赶板, 北平俗曲略, 李家瑞, "digging", "Zuomeng paocai", "manuscript"]
+  - [dig, 北平歌谣集, 北平歌謠集, 1928, 烟袋, Beiping folk songs, tobacco pipe, 做梦刨财, 作梦刨财, 作夢刨財, 赶板, 北平俗曲略, 李家瑞, "digging", "Zuomeng paocai", "manuscript"]
   - [catalog, 燕影剧, 燕影劇, 说来宝, 数来宝, 昨夜晚, 中国俗曲总目稿, 查目, "Yan ying ju", "Yanyingju", "catalogue", "catalog", "index"]
 exhibits:
   - { label: "Two dictionaries", at: watch, icon: book }
   - { label: "Check the numbers", at: ledger, icon: compare }
   - { label: "Count the ingots", at: silver, icon: note }
+  - { label: "Seven more characters", at: spade, icon: compare }
   - { label: "Browse the index", at: catalog, icon: book }
 ---
 
@@ -128,13 +130,23 @@ Li did leave a useful clue. People in Beiping, as Beijing was then called, knew 
 
 On [page 1088 of the supplement](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=1094) it’s called *Shuo lai bao* (說來寶), after the opening words. The catalogue names its source. We’re right back at *Yan ying ju*.
 
-On [page 481 of the main catalogue](https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485) there really is a *Zuomeng paocai* (作夢刨財), “Digging for Treasure in a Dream.” Two pages, handwritten in Beiping, to be sung at a brisk *ganban* tempo. The opening is different. He can’t think of a way to get rich, then complains that it never rains ingots. He too has a dream, grabs his tools and gets this far.
+On [page 481 of the main catalogue](https://upload.wikimedia.org/wikipedia/commons/8/87/NLC416-10jh003463-50364_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=485) there really is a *Zuomeng paocai* (作夢刨財), “Digging for Treasure in a Dream.” A Beiping manuscript catalogued as two pages, to be sung at a brisk *ganban* tempo. The opening is different. He can’t think of a way to get rich, then complains that it never rains ingots. He too has a dream, grabs his tools and gets this far.
 
 {% include en/watch-dig.html %}
 
 The [rules of the catalogue](https://upload.wikimedia.org/wikipedia/commons/8/85/NLC511-023031404030358-37629_%E4%B8%AD%E5%9C%8B%E4%BF%97%E6%9B%B2%E7%B8%BD%E7%9B%AE%E7%A8%BF.pdf#page=5) allow just two opening lines per song. **We see the spade go in. We don’t see what comes out.**
 
-[The index to the Institute of History and Philology’s collection of popular literature](https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125) lists a handwritten song with the same title and tune in volume 577, starting on page 455. I haven’t seen the opening yet. Even if the song turns out to have sixty-four watches, that would give us another reading in Chinese. To tell where the number changed in translation, we’d still need a draft of this particular dream.
+In the [Fu Ssu-nien Library’s old catalogue](https://fsntts.ihp.sinica.edu.tw/ttscgi/ttsweb?@0:0:1:fsndb2), I tried leaving out the first half of the title. There are two ways to write “to dream,” 作夢 and 做夢. I searched for just 刨財, “dig for treasure.” **Two records came up.**
+
+{% include watch-spade.html %}
+
+Stop at the end of the first line and you might think he’s dug up a single ingot. The last character in the second entry changes the picture. Now it’s a whole pit of ingots. Back in *Yan ying ju* we find the same word, 元寶窖, a pit of ingots.
+
+That’s where the [library excerpts](https://lib.ihp.sinica.edu.tw/3-1-2.php) stop. Neither reaches the watches. The [index to *Su wenxue congkan*](https://www.oaw.ruhr-uni-bochum.de/mam/gc/content/ansicht.pdf#page=125) lists the title with 作 in volume 577, starting on page 455. I haven’t seen the facsimile. That one character can’t tell us which manuscript the editors chose.
+
+Does the pit have to contain watches? In [song 96 of a 1928 collection of Beiping folk songs](https://upload.wikimedia.org/wikipedia/commons/0/02/NLC416-17jh007517-103416_%E5%8C%97%E5%B9%B3%E6%AD%8C%E8%AC%A0%E9%9B%86.pdf#page=67), he digs up the pit of ingots and finds coral, pearls and agate. The very next line is “Buy a house? It might burn down.” [By the end of the dream](https://upload.wikimedia.org/wikipedia/commons/0/02/NLC416-17jh007517-103416_%E5%8C%97%E5%B9%B3%E6%AD%8C%E8%AC%A0%E9%9B%86.pdf#page=68) he’s clutching a tobacco pipe, convinced it’s a bar of gold. Not a single watch gets a mention.
+
+**Another songbook could give us sixty-four in Chinese. To find out how many Krebs saw, we need the manuscript he worked from.**
 
 {% include watch-witness.html %}
 
